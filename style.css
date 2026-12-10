@@ -48,3 +48,9 @@
 /* Keep the main response controls in the first screen on shorter tablets. */
 .giulia-caption{max-height:6.5em;overflow:auto}.giulia-board .heading{margin-bottom:4px}.giulia-board .lesson-card{min-height:145px;gap:12px}.giulia-board .voice-toggle{min-height:66px}
 @media (min-width:700px) and (orientation:landscape) and (max-height:750px){.shell:has(.giulia-classroom){padding-top:16px}.shell:has(.giulia-classroom) .top{margin-bottom:14px}.giulia-classroom{gap:16px}.giulia-board{gap:8px}.giulia-board .heading h1{font-size:clamp(24px,3vw,34px);line-height:1.12}.giulia-board .heading .flag{margin-bottom:5px}.giulia-board .panel{padding:14px;gap:10px}.giulia-board .lesson-card{min-height:105px;gap:8px}.giulia-board .lesson-card h2{font-size:clamp(24px,3vw,32px)}.giulia-board .voice-toggle{min-height:56px;font-size:22px}.giulia-board .safe-note{font-size:12px}.giulia-board .voice-field select{min-height:44px;padding:8px}}
+
+/* V1.5.2 : ne modifier que la zone des lèvres ; éviter les changements brusques de portrait. */
+.giulia-pose[data-pose=small]{clip-path:ellipse(7.5% 4.7% at 52% 45.5%);transition:opacity 135ms ease-in-out}
+.giulia-avatar[data-motion=on][data-state=talk] .giulia-picture{animation:none}
+.giulia-avatar[data-motion=on][data-state=feedback] .giulia-picture{animation:none}
+@media(prefers-reduced-motion:reduce){.giulia-pose[data-pose=small]{transition:none!important}}

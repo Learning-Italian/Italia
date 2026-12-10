@@ -1,6 +1,6 @@
 // ITALIA — publier tous les fichiers avant de changer VERSION. Pas d'activation forcée.
 importScripts('./audit-compat.js','./solidity-core.js','./study-core.js','./planner-core.js','./free-core.js','./voice-core.js','./listening-core.js','./shadowing-core.js','./practice-core.js','./written-core.js','./library-core.js','./activities-core.js');
-const VERSION='v1.5.1';
+const VERSION='v1.5.2';
 const BASE=self.registration.scope, PREFIX='italia:'+BASE+':', CACHE=PREFIX+VERSION;
 const url=p=>new URL(p,BASE).href;
 const CORE=['./','index.html','app.js','autonomy.js','autonomy-ui.js','style.css','print.css','manifest.json','solidity-core.js','solidity.js','audit-compat.js','study-core.js','planner-core.js','free-core.js','voice-core.js','voice.js','avatar-core.js','avatar.js','assets/giulia.webp','assets/giulia-small.webp','assets/giulia-open.webp','assets/giulia-round.webp','assets/giulia-blink.webp','daily.js','library-core.js','library.js','activities-core.js','activities.js','conversation-scenarios.js','listening-core.js','listening.js','shadowing-core.js','shadowing.js','practice-core.js','practice.js','written-core.js','written.js','data/courses.json','data/library.json','data/lessons.json','data/voice-tests.json','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png'].map(url);
