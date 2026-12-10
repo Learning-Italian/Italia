@@ -7,6 +7,6 @@
  function frameAt(frames,ms){if(!frames.length)return 'rest';let lo=0,hi=frames.length;while(lo<hi){const mid=(lo+hi)>>1;if(frames[mid].at<=ms)lo=mid+1;else hi=mid;}return ms>frames.at(-1).at+180?'rest':frames[Math.max(0,lo-1)].pose;}
  function visible(route,mode,settings,simulation=false){return !simulation&&settings?.avatar!==false&&(route==='settings'||mode==='screen'&&['daily','voice','practice','listening','shadowing'].includes(route));}
  function subtitle(route,text,settings){return settings?.avatarSubtitles!==false&&['daily','voice','practice','shadowing','settings'].includes(route)?String(text||''):'';}
- function status(phase){const p=String(phase||'').toLowerCase();return /pause|interruption|arrêt/.test(p)?'pause':/micro|à vous|écoute de votre/.test(p)?'listen':/correction|résultat|retour|reconnue/.test(p)?'feedback':'ready';}
+ function status(phase){const p=String(phase||'').toLowerCase();return /pause|interruption|arrêt/.test(p)?'pause':/ouverture du micro|prépare ta réponse/.test(p)?'waiting':/micro|à vous|écoute de votre/.test(p)?'listen':/correction|résultat|retour|reconnue/.test(p)?'feedback':'ready';}
  const api={poses,pose,timeline,frameAt,visible,subtitle,status};if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.ItaliaAvatarCore=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
