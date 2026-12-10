@@ -1,0 +1,21 @@
+#lib-print{display:none}
+@page{size:A4 portrait;margin:15mm 16mm 16mm}
+@media print{
+ :root{color-scheme:light!important;background:#fff!important;color:#000!important;font:11pt Arial,sans-serif!important}
+ html,body{background:#fff!important;color:#000!important;margin:0!important;padding:0!important;min-height:0!important}
+ body:has(#lib-print) .shell{margin:0!important;padding:0!important;max-width:none!important;display:block!important}
+ body:has(#lib-print) .shell>.top,body:has(#lib-print) .shell>.navigation,body:has(#lib-print) .shell>footer,body:has(#lib-print) #content>:not(#lib-print),body:has(#lib-print)>.skip,body:has(#lib-print)>.notice{display:none!important}
+ body:has(#lib-print) #content{display:block!important;margin:0!important;padding:0!important}
+ #lib-print{display:block!important;color:#000!important;background:#fff!important;line-height:1.35;overflow:visible!important}
+ #lib-print *{color:#000!important;background:transparent!important;box-shadow:none!important;text-shadow:none!important;overflow-wrap:break-word}
+ #lib-print h1{font-size:23pt;line-height:1.15;letter-spacing:0;margin:3mm 0 2mm}
+ #lib-print h3{font-size:13pt;margin:3mm 0 1.5mm;break-after:avoid;page-break-after:avoid}
+ #lib-print p{margin:1mm 0 2mm;line-height:1.4}
+ #lib-print small,#lib-print .safe-note{font-size:9pt}
+ #lib-print .print-header{border-bottom:1pt solid #000;padding-bottom:3mm;margin-bottom:4mm;break-inside:avoid}
+ #lib-print .print-entry{border-bottom:.5pt solid #888;padding:0 0 3mm;margin:0 0 3mm;break-inside:avoid;page-break-inside:avoid}
+ #lib-print table{border-collapse:collapse;width:100%;margin:2mm 0 4mm;table-layout:auto;font-size:10pt}
+ #lib-print th,#lib-print td{border:.5pt solid #777;padding:2mm 2.5mm;text-align:left;vertical-align:top}
+ #lib-print thead{display:table-header-group}#lib-print tr{break-inside:avoid;page-break-inside:avoid}
+ #lib-print .print-group{margin-top:5mm}#lib-print button,#lib-print input,#lib-print nav{display:none!important}
+}

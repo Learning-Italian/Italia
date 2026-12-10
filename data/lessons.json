@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "lessons": [
+    {"id":"demo-01","day":1,"number":1,"title":"Première séance","minutes":15,"steps":[{"title":"Début de séance","text":"Écran de démonstration. Appuyez sur Suivant pour vérifier la navigation."},{"title":"Étape intermédiaire","text":"Fermez l’application à cette étape, puis relancez-la et utilisez Continuer."},{"title":"Fin de séance","text":"Validez cette séance de démonstration pour tester l’historique."}]},
+    {"id":"demo-02","day":1,"number":2,"title":"Deuxième séance","minutes":15,"steps":[{"title":"Début de séance","text":"Contenu provisoire : aucun cours réel n’est encore intégré."},{"title":"Étape intermédiaire","text":"Vérifiez que la reprise fonctionne pour cette seconde séance."},{"title":"Fin de séance","text":"Validez pour tester la progression quotidienne."}]},
+    {"id":"demo-03","day":1,"number":3,"title":"Troisième séance","minutes":15,"steps":[{"title":"Début de séance","text":"Ce parcours sert uniquement à tester l’interface."},{"title":"Étape intermédiaire","text":"La progression est enregistrée automatiquement."},{"title":"Fin de séance","text":"Validez pour ajouter cette séance à votre historique de test."}]},
+    {"id":"demo-04","day":1,"number":4,"title":"Quatrième séance","minutes":15,"steps":[{"title":"Début de séance","text":"Dernière séance provisoire du premier jour."},{"title":"Étape intermédiaire","text":"Vous pouvez exporter votre progression depuis les réglages."},{"title":"Fin de séance","text":"Validez pour terminer le parcours de démonstration."}]}
+  ]
+}

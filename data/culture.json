@@ -1,0 +1,1226 @@
+{
+  "version_format": 1,
+  "activites": [
+    {
+      "id": "CULT-A1-003-01",
+      "niveau": "A1",
+      "apres": "A1-003",
+      "titre": "Un caffè al bar",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez une petite scène au café. Il s’agit d’un exemple fictif, sans note.",
+      "texte_it": [
+        {
+          "it": "Buongiorno! Sono Giulia. Sono al bar."
+        },
+        {
+          "it": "Vorrei un caffè e un bicchiere d'acqua, per favore."
+        },
+        {
+          "it": "Grazie. Il conto, per favore. Arrivederci!"
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Giulia vuole un caffè o un tè?",
+          "consigne_fr": "Giulia veut-elle un café ou un thé ?",
+          "reponses_it": [
+            "Un caffè",
+            "Caffè"
+          ],
+          "choix_it": [
+            "Un tè",
+            "Un caffè"
+          ],
+          "explication_fr": "Elle demande un café avec vorrei, une formule polie déjà rencontrée dans la leçon Au café."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A1-016-01",
+      "niveau": "A1",
+      "apres": "A1-016",
+      "titre": "La famille et les salutations",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez une scène familiale fictive, sans note. Les formules ciao et buongiorno illustrent deux façons de saluer selon le contexte.",
+      "texte_it": [
+        {
+          "it": "Ciao! Mi chiamo Anna. Questa è mia madre. Lei si chiama Laura."
+        },
+        {
+          "it": "Buongiorno, signora! Piacere."
+        },
+        {
+          "it": "Questo è mio fratello. Si chiama Luca. Ciao, Luca! Come stai?"
+        },
+        {
+          "it": "Sto bene, grazie. E tu?"
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Come si chiama la madre di Anna?",
+          "consigne_fr": "Comment s’appelle la mère d’Anna ?",
+          "reponses_it": [
+            "Laura",
+            "Si chiama Laura"
+          ],
+          "choix_it": [
+            "Laura",
+            "Giulia",
+            "Anna"
+          ],
+          "explication_fr": "Anna présente sa mère : si chiama Laura."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A1-029-01",
+      "niveau": "A1",
+      "apres": "A1-029",
+      "titre": "Les fêtes et les saisons",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez pour le plaisir. Aucune note. Les mots culturels nouveaux ne sont pas à mémoriser.",
+      "texte_it": [
+        {
+          "it": "In Italia ci sono quattro stagioni: primavera, estate, autunno e inverno."
+        },
+        {
+          "it": "Il venticinque dicembre è Natale. Il primo gennaio è Capodanno."
+        },
+        {
+          "it": "Il quindici agosto è Ferragosto. Molte persone sono in vacanza."
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "CULT-A1-034-01",
+      "niveau": "A1",
+      "apres": "A1-034",
+      "titre": "Rome et ses transports",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez pour le plaisir. Aucune note. Les mots culturels nouveaux ne sont pas à mémoriser.",
+      "texte_it": [
+        {
+          "it": "Roma è la capitale d’Italia. La città ha autobus, tram e metropolitana."
+        },
+        {
+          "it": "Roma Termini è una grande stazione ferroviaria."
+        },
+        {
+          "it": "In centro ci sono piazze, strade e monumenti. Molte persone visitano Roma a piedi."
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "CULT-A1-038-01",
+      "niveau": "A1",
+      "apres": "A1-038",
+      "titre": "Les étapes d’un repas italien",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez pour le plaisir. Aucune note. Les mots culturels nouveaux ne sont pas à mémoriser.",
+      "texte_it": [
+        {
+          "it": "Al ristorante il menu può avere un antipasto, un primo, un secondo e un dolce."
+        },
+        {
+          "it": "La pasta è spesso un primo. Il secondo può essere carne o pesce."
+        },
+        {
+          "it": "Non è necessario ordinare tutte le portate. Si può prendere solo un primo o un altro piatto."
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "CULT-A1-048-01",
+      "niveau": "A1",
+      "apres": "A1-048",
+      "titre": "Découvrir Florence",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez pour le plaisir. Aucune note. Les mots culturels nouveaux ne sont pas à mémoriser.",
+      "texte_it": [
+        {
+          "it": "Firenze è una città della Toscana. In centro ci sono molte piazze e molti musei."
+        },
+        {
+          "it": "Il Ponte Vecchio è un ponte sul fiume Arno. Il Duomo è un monumento famoso."
+        },
+        {
+          "it": "A Firenze si può camminare, visitare un museo e prendere un caffè al bar."
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "CULT-A2-009-01",
+      "niveau": "A2",
+      "apres": "A2-009",
+      "titre": "Les paysages de la Toscane",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "La Toscana è una regione dell'Italia centrale."
+        },
+        {
+          "it": "Firenze e Siena sono due città toscane."
+        },
+        {
+          "it": "In campagna si possono vedere colline e piccoli paesi."
+        },
+        {
+          "it": "Immagina un viaggio: sabato arriviamo a Firenze, domenica facciamo una gita in campagna."
+        },
+        {
+          "it": "Abbiamo già visitato un museo e vogliamo scattare delle fotografie."
+        },
+        {
+          "it": "La prossima tappa è Siena."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quali città sono nominate?",
+          "consigne_fr": "Quelles villes sont citées ?",
+          "reponses_it": [
+            "Firenze e Siena",
+            "Siena e Firenze"
+          ],
+          "explication_fr": "Réponse dans le texte : Firenze e Siena. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A2-018-01",
+      "niveau": "A2",
+      "apres": "A2-018",
+      "titre": "Les logements et les villages italiens",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "In Italia si trovano case molto diverse: appartamenti in città, case in campagna e abitazioni nei piccoli paesi."
+        },
+        {
+          "it": "In questo esempio, una famiglia vive in un appartamento nel centro storico."
+        },
+        {
+          "it": "Ha un balcone, ma non ha un giardino."
+        },
+        {
+          "it": "I negozi sono vicini e la famiglia va al mercato a piedi."
+        },
+        {
+          "it": "Un'altra famiglia preferisce una casa con un giardino fuori dal centro."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Come va al mercato la prima famiglia?",
+          "consigne_fr": "Comment la première famille va-t-elle au marché ?",
+          "reponses_it": [
+            "A piedi"
+          ],
+          "explication_fr": "Réponse dans le texte : A piedi. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A2-027-01",
+      "niveau": "A2",
+      "apres": "A2-027",
+      "titre": "Les habitudes de vacances",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "Agosto è un mese estivo."
+        },
+        {
+          "it": "Alcune persone in Italia scelgono il mare, altre la montagna o una città d'arte."
+        },
+        {
+          "it": "Immaginiamo tre amici: Lucia preferisce partire a giugno, Marco vorrebbe andare al mare in agosto, e Anna organizzerà un viaggio a settembre."
+        },
+        {
+          "it": "Decidono di passare insieme un fine settimana a luglio."
+        },
+        {
+          "it": "Non tutti hanno gli stessi gusti o lo stesso programma."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "In quale mese partirà Anna?",
+          "consigne_fr": "En quel mois Anna voyagera-t-elle ?",
+          "reponses_it": [
+            "A settembre",
+            "Settembre",
+            "In settembre"
+          ],
+          "explication_fr": "Réponse dans le texte : A settembre. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A2-032-01",
+      "niveau": "A2",
+      "apres": "A2-032",
+      "titre": "L'artisanat italien",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "Un artigiano lavora con le mani e con gli strumenti del suo mestiere."
+        },
+        {
+          "it": "In Italia si possono incontrare artigiani che lavorano il legno, la pelle o la ceramica."
+        },
+        {
+          "it": "Immaginiamo una bottega: prima il cliente spiega che cosa desidera, poi l'artigiano prepara il lavoro."
+        },
+        {
+          "it": "Alla fine il cliente torna per vedere il risultato."
+        },
+        {
+          "it": "In questo dialogo, una cliente ha ordinato una tazza di ceramica."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa ha ordinato la cliente?",
+          "consigne_fr": "Qu'a commandé la cliente ?",
+          "reponses_it": [
+            "Una tazza di ceramica",
+            "Una tazza"
+          ],
+          "explication_fr": "Réponse dans le texte : Una tazza di ceramica. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A2-037-01",
+      "niveau": "A2",
+      "apres": "A2-037",
+      "titre": "Les traditions culinaires régionales",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "La cucina italiana comprende molte specialità regionali."
+        },
+        {
+          "it": "Il pesto è legato alla tradizione ligure; in Puglia si conoscono le orecchiette, un tipo di pasta."
+        },
+        {
+          "it": "Immagina una cena tra amici: preparano la pasta, aggiungono dell'olio e del sale e parlano delle ricette delle loro famiglie."
+        },
+        {
+          "it": "Ognuno può avere una ricetta diversa."
+        },
+        {
+          "it": "Per chiedere una ricetta, puoi dire: come si prepara questo piatto?"
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale tipo di pasta è nominato?",
+          "consigne_fr": "Quel type de pâtes est cité ?",
+          "reponses_it": [
+            "Le orecchiette",
+            "Orecchiette"
+          ],
+          "explication_fr": "Réponse dans le texte : Le orecchiette. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-A2-045-01",
+      "niveau": "A2",
+      "apres": "A2-045",
+      "titre": "Venise et son patrimoine",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez ce texte culturel original. Les questions sont facultatives, sans note. Les scènes de voyage sont fictives.",
+      "texte_it": [
+        {
+          "it": "Venezia è una città della laguna veneta."
+        },
+        {
+          "it": "Il centro storico è famoso per i canali e i ponti."
+        },
+        {
+          "it": "Piazza San Marco e il Ponte di Rialto sono due luoghi conosciuti della città."
+        },
+        {
+          "it": "Immaginiamo una visita: la mattina andiamo a piedi verso Rialto, poi prendiamo un vaporetto."
+        },
+        {
+          "it": "La sera torniamo in albergo."
+        },
+        {
+          "it": "È utile controllare gli orari dei trasporti prima di partire."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quali due luoghi sono nominati?",
+          "consigne_fr": "Quels deux lieux sont cités ?",
+          "reponses_it": [
+            "Piazza San Marco e il Ponte di Rialto",
+            "San Marco e Rialto"
+          ],
+          "explication_fr": "Réponse dans le texte : Piazza San Marco e il Ponte di Rialto. Réécoutez le passage si nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "CULT-B1-006-01",
+      "niveau": "B1",
+      "apres": "B1-006",
+      "titre": "L'histoire et les traditions de l'Italie contemporaine",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Il due giugno è una data importante nella storia italiana. Nel 1946 gli elettori furono chiamati a scegliere tra monarchia e repubblica. Vinse la repubblica. Nello stesso giorno si votò anche per eleggere l'Assemblea Costituente, incaricata di preparare la nuova Costituzione. Oggi la Festa della Repubblica è un'occasione per ricordare questa scelta e riflettere sul significato della vita democratica. Immaginiamo di parlare con una persona italiana durante un viaggio: potremmo chiederle quali ricordi conserva delle feste nazionali e come le vive oggi. Non tutti festeggiano nello stesso modo. Ascoltare le esperienze personali è un buon modo per conoscere il paese senza ridurlo a un elenco di date."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale scelta fecero gli italiani nel 1946?",
+          "consigne_fr": "Quel choix les Italiens ont-ils fait en 1946 ?",
+          "reponses_it": [
+            "Scelsero la repubblica",
+            "La repubblica"
+          ],
+          "explication_fr": "Réponse de référence : Scelsero la repubblica. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 58
+    },
+    {
+      "id": "CULT-B1-018-01",
+      "niveau": "B1",
+      "apres": "B1-018",
+      "titre": "Les différences entre les régions italiennes",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Quando si parla dell'Italia, è utile ricordare che non esiste un solo paesaggio. Al nord si trovano le Alpi; lungo gran parte della penisola si estendono gli Appennini. Ci sono inoltre grandi isole, come la Sicilia e la Sardegna. Queste differenze geografiche offrono molti temi di conversazione: il clima, i prodotti locali, i mezzi di trasporto e le attività del tempo libero. Immaginiamo due persone che organizzano una vacanza. Una vorrebbe fare escursioni in montagna, l'altra preferirebbe il mare. Potrebbero confrontare i loro desideri e scegliere un itinerario che comprenda entrambe le possibilità. Per conoscere una regione, è meglio informarsi sui singoli luoghi invece di attribuire le stesse abitudini a tutti i suoi abitanti."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quali due grandi isole sono nominate?",
+          "consigne_fr": "Quelles deux grandes îles sont citées ?",
+          "reponses_it": [
+            "La Sicilia e la Sardegna",
+            "Sicilia e Sardegna"
+          ],
+          "explication_fr": "Réponse de référence : La Sicilia e la Sardegna. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 62
+    },
+    {
+      "id": "CULT-B1-028-01",
+      "niveau": "B1",
+      "apres": "B1-028",
+      "titre": "La presse et la radio italiennes",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Per esercitarsi con l'italiano contemporaneo, si possono alternare giornali, interviste e programmi radiofonici. La radio offre un vantaggio particolare: bisogna seguire le informazioni senza vedere il testo. Un articolo, invece, permette di tornare indietro e rileggere una frase. Immaginiamo di ascoltare un breve notiziario e poi di leggere una notizia sullo stesso argomento. Prima cerchiamo il tema principale; poi confrontiamo i dettagli e controlliamo chi ha fornito l'informazione. Non è necessario capire tutte le parole. Se un termine ricorre più volte, vale la pena cercarne il significato. L'obiettivo è imparare a distinguere una notizia da un'opinione, e a riconoscere quando manca una fonte precisa. Queste strategie sono utili anche durante un viaggio."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale vantaggio offre un articolo scritto?",
+          "consigne_fr": "Quel avantage offre un article écrit ?",
+          "reponses_it": [
+            "Permette di rileggere una frase",
+            "Si può rileggere"
+          ],
+          "explication_fr": "Réponse de référence : Permette di rileggere una frase. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 61
+    },
+    {
+      "id": "CULT-B1-031-01",
+      "niveau": "B1",
+      "apres": "B1-031",
+      "titre": "Le sport dans la société italienne",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Immaginiamo un'associazione sportiva italiana che organizza una giornata aperta a tutti. Alcuni partecipanti giocano a pallavolo, altri provano il canottaggio o fanno una passeggiata. Non occorre vincere una gara: lo scopo dell'incontro è conoscere persone e scoprire un'attività. Un volontario spiega come funziona l'associazione e invita i visitatori a fare domande sugli orari e sulle condizioni di iscrizione. In italiano si può parlare di una squadra, di un allenatore, di una gara o di una società sportiva. Per un visitatore, un incontro di questo tipo può essere un'occasione per praticare la lingua in una situazione concreta. Naturalmente, le modalità di iscrizione e le attività disponibili dipendono dalla singola associazione."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Qual è lo scopo dell'incontro immaginario?",
+          "consigne_fr": "Quel est le but de cette rencontre fictive ?",
+          "reponses_it": [
+            "Conoscere persone e scoprire un'attività",
+            "Conoscere nuove persone e scoprire uno sport"
+          ],
+          "explication_fr": "Réponse de référence : Conoscere persone e scoprire un'attività. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 59
+    },
+    {
+      "id": "CULT-B1-033-01",
+      "niveau": "B1",
+      "apres": "B1-033",
+      "titre": "Le patrimoine culturel italien",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Il centro storico di Firenze conserva importanti testimonianze dell'arte e dell'architettura. Una visita può cominciare in piazza del Duomo e continuare verso il Ponte Vecchio. Chi è interessato alla pittura può programmare una visita alla Galleria degli Uffizi. Ma conoscere il patrimonio non significa soltanto entrare in un museo. Si può osservare una piazza, chiedere spiegazioni a una guida o leggere il testo che accompagna un'opera. Immaginiamo di avere una sola giornata a disposizione: sarebbe utile scegliere alcune tappe invece di cercare di vedere tutto. Prima della partenza conviene controllare gli orari e le eventuali condizioni di accesso sui siti ufficiali. In questo modo la visita diventa anche un esercizio di lingua e di organizzazione."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale galleria è nominata per chi ama la pittura?",
+          "consigne_fr": "Quelle galerie est citée pour les amateurs de peinture ?",
+          "reponses_it": [
+            "La Galleria degli Uffizi",
+            "Gli Uffizi"
+          ],
+          "explication_fr": "Réponse de référence : La Galleria degli Uffizi. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 63
+    },
+    {
+      "id": "CULT-B1-036-01",
+      "niveau": "B1",
+      "apres": "B1-036",
+      "titre": "Les modes de vie en Italie",
+      "mode": "vocal",
+      "consigne_fr": "Écoute culturelle originale, sans note. Les questions sont facultatives. Les situations inventées sont indiquées dans le texte.",
+      "texte_it": [
+        {
+          "it": "Durante un soggiorno in Italia si possono incontrare abitudini molto diverse, anche all'interno della stessa città. Una famiglia può preferire fare la spesa al mercato, un'altra al supermercato. Chi vive vicino al lavoro può spostarsi a piedi, mentre chi abita lontano deve trovare un mezzo di trasporto adatto. Immaginiamo un visitatore che vuole conoscere meglio il quartiere dove alloggia. Potrebbe chiedere a un abitante dove comprare il pane, quali mezzi prendere e dove passeggiare. Le risposte dipenderanno dalle esigenze e dall'esperienza di quella persona. Confrontare due modi di vivere non significa decidere quale sia migliore in assoluto. Significa capire che cosa conta per ciascuno: il tempo, il costo, lo spazio o la vicinanza ai servizi."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa bisogna considerare quando si confrontano due modi di vivere?",
+          "consigne_fr": "Que faut-il considérer lorsqu'on compare deux modes de vie ?",
+          "reponses_it": [
+            "Le esigenze di ciascuno",
+            "Il tempo, il costo, lo spazio e la vicinanza ai servizi"
+          ],
+          "explication_fr": "Réponse de référence : Le esigenze di ciascuno. Réécoutez le passage correspondant pour vérifier."
+        }
+      ],
+      "duree_audio_secondes_estimee": 63
+    },
+    {
+      "id": "CULT-B2-005-01",
+      "niveau": "B2",
+      "apres": "B2-005",
+      "titre": "Le récit et la mémoire",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In una biblioteca italiana si potrebbe organizzare un laboratorio di memoria locale. Immaginiamo che i partecipanti portino una fotografia e raccontino un episodio legato al luogo in cui vivono. Uno stesso edificio può evocare ricordi diversi: per qualcuno era una scuola, per altri il luogo di una festa. Le testimonianze personali non sono sempre sufficienti a ricostruire un fatto storico, ma aiutano a capire come le persone abbiano vissuto un cambiamento. Chi raccoglie i racconti dovrebbe distinguere ciò che il testimone ricorda da ciò che è documentato. Un archivio ben costruito conserva le voci senza trasformare ogni ricordo in una certezza."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale distinzione è importante?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Tra ricordi e fatti documentati"
+          ],
+          "choix_it": [
+            "Tra fotografie grandi e piccole",
+            "Tra ricordi e fatti documentati",
+            "Tra libri nuovi e vecchi"
+          ],
+          "explication_fr": "Réponse de référence : Tra ricordi e fatti documentati. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 47
+    },
+    {
+      "id": "CULT-B2-015-01",
+      "niveau": "B2",
+      "apres": "B2-015",
+      "titre": "Le comune et ses services",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In Italia il comune è un ente locale. Quando si cerca un'informazione amministrativa, può essere utile individuare l'ufficio competente anziché rivolgersi a un servizio qualsiasi. Immaginiamo una persona che debba chiedere informazioni sulla biblioteca o sulla raccolta dei rifiuti. Prima di recarsi allo sportello, controlla il sito del proprio comune per verificare orari, recapiti e modalità di accesso. Queste modalità possono variare da un territorio all'altro. In caso di dubbio, una domanda precisa permette di capire se occorra un appuntamento o se basti inviare una richiesta. In un contesto formale è opportuno usare formule di cortesia e spiegare chiaramente il motivo del contatto."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa conviene controllare prima di recarsi allo sportello?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Orari recapiti e modalità di accesso"
+          ],
+          "choix_it": [
+            "Il prezzo dei libri",
+            "Orari recapiti e modalità di accesso",
+            "La squadra di calcio"
+          ],
+          "explication_fr": "Réponse de référence : Orari recapiti e modalità di accesso. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 48
+    },
+    {
+      "id": "CULT-B2-025-01",
+      "niveau": "B2",
+      "apres": "B2-025",
+      "titre": "Les associations locales",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Un'associazione di quartiere può offrire occasioni di incontro, ma le attività dipendono dagli obiettivi e dalle risorse del gruppo. Immaginiamo un'associazione che organizza un corso di italiano per nuovi abitanti. Alcuni volontari si occupano dei materiali, altri dell'accoglienza. Prima di avviare un nuovo corso, discutono con i partecipanti per capire quali orari siano più adatti. Non tutti hanno le stesse disponibilità, perciò cercano un compromesso. La scelta finale non deve rispecchiare soltanto le preferenze di chi organizza. Questo esempio mostra come la partecipazione richieda ascolto, coordinamento e capacità di spiegare le proprie esigenze."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa discutono con i partecipanti?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Gli orari più adatti"
+          ],
+          "choix_it": [
+            "La vendita dell'associazione",
+            "Gli orari più adatti",
+            "I risultati di una gara"
+          ],
+          "explication_fr": "Réponse de référence : Gli orari più adatti. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 43
+    },
+    {
+      "id": "CULT-B2-035-01",
+      "niveau": "B2",
+      "apres": "B2-035",
+      "titre": "Voyager et communiquer poliment",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un viaggio in Italia può capitare di dover chiedere un'informazione a uno sconosciuto. La scelta tra tu e Lei dipende dalla relazione, dall'ambiente e dalle abitudini personali. In caso di dubbio, una formula cortese come «Mi scusi, potrebbe aiutarmi?» è generalmente adatta a un contesto di servizio. Immaginiamo che un viaggiatore non abbia capito un annuncio in stazione. Invece di fingere di aver compreso, può chiedere una precisazione o ripetere ciò che pensa di aver sentito. La cortesia non consiste nel parlare in modo complicato: significa anche rendere la richiesta chiara e lasciare all'interlocutore il tempo di rispondere."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa può fare chi non capisce un annuncio?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Chiedere una precisazione"
+          ],
+          "choix_it": [
+            "Rifiutare ogni risposta",
+            "Fingere di aver capito",
+            "Chiedere una precisazione"
+          ],
+          "explication_fr": "Réponse de référence : Chiedere una precisazione. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 46
+    },
+    {
+      "id": "CULT-B2-046-01",
+      "niveau": "B2",
+      "apres": "B2-046",
+      "titre": "Les recettes et la transmission",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Le tradizioni gastronomiche italiane comprendono molte varianti locali e familiari. Una ricetta non si trasmette soltanto attraverso un elenco di ingredienti: anche i gesti, gli strumenti e i tempi di preparazione possono avere importanza. Immaginiamo due persone che preparano lo stesso piatto secondo ricordi familiari differenti. Una preferisce seguire la ricetta ricevuta dai nonni, l'altra la adatta agli ingredienti che trova. Discutendo, scoprono che entrambe attribuiscono valore alla tradizione, ma la interpretano in modo diverso. Non è necessario decidere quale versione sia l'unica legittima per capire come una pratica culinaria possa conservare la memoria e al tempo stesso evolversi."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Perché le due persone preparano il piatto diversamente?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Hanno ricordi e ingredienti diversi"
+          ],
+          "choix_it": [
+            "Non conoscono il nome del piatto",
+            "Hanno ricordi e ingredienti diversi",
+            "Seguono un unico regolamento"
+          ],
+          "explication_fr": "Réponse de référence : Hanno ricordi e ingredienti diversi. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 46
+    },
+    {
+      "id": "CULT-B2-047-01",
+      "niveau": "B2",
+      "apres": "B2-047",
+      "titre": "Préserver un lieu historique",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "L'Italia possiede un patrimonio culturale molto vario, che comprende edifici, opere, paesaggi e testimonianze materiali di epoche differenti. Immaginiamo una piccola chiesa storica aperta alle visite. I responsabili vorrebbero permettere al pubblico di conoscerla, senza compromettere la conservazione degli interni. Potrebbero quindi limitare le dimensioni dei gruppi e spiegare perché alcune parti non siano accessibili. Una visita ben organizzata non è necessariamente quella che permette di vedere tutto: può essere quella che aiuta a capire il valore del luogo e le ragioni delle precauzioni. I visitatori contribuiscono alla tutela rispettando le indicazioni ricevute."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Perché si potrebbero limitare i gruppi?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Per tutelare gli interni"
+          ],
+          "choix_it": [
+            "Per tutelare gli interni",
+            "Per cambiare la storia dell'edificio",
+            "Per aumentare il rumore"
+          ],
+          "explication_fr": "Réponse de référence : Per tutelare gli interni. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 43
+    },
+    {
+      "id": "CULT-B2-049-01",
+      "niveau": "B2",
+      "apres": "B2-049",
+      "titre": "Variétés régionales de l'italien",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "L'italiano standard convive con varietà regionali e con numerosi dialetti. Non tutti gli italiani parlano nello stesso modo, né usano necessariamente il dialetto nella vita quotidiana. La scelta della lingua o della varietà dipende da molti fattori, tra cui la situazione comunicativa e le abitudini individuali. Chi impara l'italiano può incontrare una pronuncia diversa da quella ascoltata nei corsi. Questo non significa automaticamente che qualcuno stia commettendo un errore. È utile distinguere una difficoltà personale di comprensione da un giudizio sulla competenza linguistica dell'interlocutore. Chiedere di ripetere può essere una strategia efficace per continuare la conversazione."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa non significa automaticamente una pronuncia diversa?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Che si sta commettendo un errore"
+          ],
+          "choix_it": [
+            "Che la conversazione è finita",
+            "Che si sta commettendo un errore",
+            "Che la persona è straniera"
+          ],
+          "explication_fr": "Réponse de référence : Che si sta commettendo un errore. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 44
+    },
+    {
+      "id": "CULT-B2-060-01",
+      "niveau": "B2",
+      "apres": "B2-060",
+      "titre": "Le débat dans la vie culturelle",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Immaginiamo un incontro pubblico dopo la presentazione di un libro in una libreria italiana. L'autrice espone le sue ragioni, poi il pubblico può porre domande. Una lettrice contesta un passaggio, mentre un'altra propone un'interpretazione diversa. Il moderatore cerca di distribuire i turni di parola e invita gli ospiti a distinguere la critica di un'idea dal giudizio sulla persona che l'ha formulata. Al termine dell'incontro non tutti hanno cambiato opinione, ma molti hanno compreso meglio il punto di vista degli altri. Un dibattito culturale può essere utile proprio quando non si conclude con un accordo completo."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale compito svolge il moderatore?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Distribuire i turni di parola"
+          ],
+          "choix_it": [
+            "Distribuire i turni di parola",
+            "Imporre una sola opinione",
+            "Vendere tutti i libri"
+          ],
+          "explication_fr": "Réponse de référence : Distribuire i turni di parola. Réécoutez le passage pour justifier votre réponse."
+        }
+      ],
+      "duree_audio_secondes_estimee": 44
+    },
+    {
+      "id": "CULT-C1-010-01",
+      "niveau": "C1",
+      "apres": "C1-010",
+      "titre": "La langue des institutions",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Immaginiamo di leggere due avvisi relativi allo stesso servizio pubblico. Il primo usa espressioni come istanza, decorrenza e adempimento; il secondo spiega in termini comuni che cosa fare e da quando. La precisione non dipende necessariamente dalla solennità del lessico. Un testo istituzionale può essere rigoroso e accessibile, purché mantenga le condizioni e le informazioni essenziali. Il lettore deve poter distinguere un obbligo da una raccomandazione e un termine da una semplice indicazione orientativa."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale distinzione è centrale?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Obbligo e raccomandazione"
+          ],
+          "choix_it": [
+            "Obbligo e raccomandazione",
+            "Nome e cognome",
+            "Italiano e latino"
+          ],
+          "explication_fr": "Réponse de référence : Obbligo e raccomandazione. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 34
+    },
+    {
+      "id": "CULT-C1-015-01",
+      "niveau": "C1",
+      "apres": "C1-015",
+      "titre": "Formes d'adresse et contexte",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In una situazione immaginaria, una persona scrive a un docente utilizzando il Lei, mentre in un gruppo di amici usa il tu. La scelta non dipende soltanto dall'età: contano il rapporto, le abitudini e il contesto. Talvolta un interlocutore propone esplicitamente di passare al tu. Non esiste una formula identica per tutte le situazioni, e una richiesta cortese può essere espressa anche con un lessico semplice."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Da che cosa dipende il registro?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Dal rapporto e dal contesto"
+          ],
+          "choix_it": [
+            "Soltanto dall'età",
+            "Dal rapporto e dal contesto",
+            "Soltanto dalla regione"
+          ],
+          "explication_fr": "Réponse de référence : Dal rapporto e dal contesto. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 30
+    },
+    {
+      "id": "CULT-C1-025-01",
+      "niveau": "C1",
+      "apres": "C1-025",
+      "titre": "Associations et débat local",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un incontro immaginario organizzato da associazioni di quartiere, alcuni partecipanti difendono un progetto culturale, altri chiedono maggiori garanzie di accessibilità. La moderatrice invita tutti a motivare le proposte e a distinguere le esigenze dalle soluzioni già immaginate. L'esempio mostra come uno spazio di partecipazione possa trasformare un contrasto in una discussione su criteri comuni, senza pretendere che ogni divergenza scompaia."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale compito svolge la moderatrice?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Fa emergere criteri comuni"
+          ],
+          "choix_it": [
+            "Impone un accordo",
+            "Vieta le obiezioni",
+            "Fa emergere criteri comuni"
+          ],
+          "explication_fr": "Réponse de référence : Fa emergere criteri comuni. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 28
+    },
+    {
+      "id": "CULT-C1-030-01",
+      "niveau": "C1",
+      "apres": "C1-030",
+      "titre": "Le vocabulaire des réunions",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Il termine verbale indica, tra gli altri significati, il documento che registra quanto avvenuto in una riunione. In una simulazione, un segretario distingue ciò che è stato deliberato da ciò che è stato soltanto proposto. Una relazione accurata può riportare anche riserve e rinvii, evitando di attribuire ai partecipanti un accordo che non hanno espresso. La chiarezza della documentazione favorisce la continuità del lavoro."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa non va confuso?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Proposta e decisione"
+          ],
+          "choix_it": [
+            "Proposta e decisione",
+            "Firma e nome",
+            "Titolo e data"
+          ],
+          "explication_fr": "Réponse de référence : Proposta e decisione. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 30
+    },
+    {
+      "id": "CULT-C1-040-01",
+      "niveau": "C1",
+      "apres": "C1-040",
+      "titre": "Lire la presse avec recul",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Un lettore confronta due commenti immaginari sullo stesso avvenimento. Uno privilegia il costo dell'intervento, l'altro l'impatto sociale. Entrambi possono selezionare fatti pertinenti senza giungere alla stessa conclusione. Per comprendere un testo di opinione, conviene distinguere i dati riportati, il criterio di valutazione e il giudizio dell'autore. La pluralità di interpretazioni non elimina la necessità di verificare le informazioni fattuali."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa va verificato anche quando le opinioni divergono?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Le informazioni fattuali"
+          ],
+          "choix_it": [
+            "La lunghezza dei titoli",
+            "Le informazioni fattuali",
+            "Il gusto personale"
+          ],
+          "explication_fr": "Réponse de référence : Le informazioni fattuali. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 27
+    },
+    {
+      "id": "CULT-C1-045-01",
+      "niveau": "C1",
+      "apres": "C1-045",
+      "titre": "Le paysage et ses usages",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Immaginiamo una passeggiata in un paese italiano in cui edifici antichi, abitazioni recenti e attività agricole convivono nello stesso paesaggio. Un visitatore considera soltanto l'aspetto estetico; un abitante sottolinea invece il valore degli usi quotidiani. Una discussione sul patrimonio può tenere conto di entrambe le prospettive, distinguendo la conservazione materiale dalla possibilità di continuare a vivere e lavorare nei luoghi."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quali prospettive si confrontano?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Aspetto estetico e usi quotidiani"
+          ],
+          "choix_it": [
+            "Due lingue antiche",
+            "Solo due stili di pittura",
+            "Aspetto estetico e usi quotidiani"
+          ],
+          "explication_fr": "Réponse de référence : Aspetto estetico e usi quotidiani. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 28
+    },
+    {
+      "id": "CULT-C1-050-01",
+      "niveau": "C1",
+      "apres": "C1-050",
+      "titre": "Diversité linguistique",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "L'italiano si presenta in molte varietà legate al territorio, alla situazione e ai gruppi sociali. In un dialogo immaginario, una studentessa riconosce un'espressione regionale ma non ne conosce subito il significato. Chiede di riformularla invece di considerarla un errore. La competenza linguistica comprende la capacità di adattarsi all'interlocutore e di comprendere varietà diverse senza doverle necessariamente riprodurre."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale strategia adotta la studentessa?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Chiede una riformulazione"
+          ],
+          "choix_it": [
+            "Chiede una riformulazione",
+            "Corregge ogni varietà",
+            "Evita di ascoltare"
+          ],
+          "explication_fr": "Réponse de référence : Chiede una riformulazione. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 26
+    },
+    {
+      "id": "CULT-C1-060-01",
+      "niveau": "C1",
+      "apres": "C1-060",
+      "titre": "La critique littéraire comme dialogue",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un gruppo di lettura immaginario, due lettori interpretano diversamente il finale di un racconto. La prima ritiene che il personaggio abbia cambiato idea; il secondo vede nel gesto conclusivo una semplice esitazione. Entrambi citano dettagli del testo e riconoscono che il narratore non rende esplicita la motivazione. Il confronto non deve concludersi con una sola lettura: può arricchire l'interpretazione, purché si distingua ciò che il testo afferma da ciò che il lettore inferisce."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale principio guida il confronto?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Distinguere testo e inferenza"
+          ],
+          "choix_it": [
+            "Ignorare i dettagli",
+            "Distinguere testo e inferenza",
+            "Scegliere sempre la lettura più semplice"
+          ],
+          "explication_fr": "Réponse de référence : Distinguere testo e inferenza. Repérez dans le passage les indices qui permettent de distinguer cette réponse des autres."
+        }
+      ],
+      "duree_audio_secondes_estimee": 34
+    },
+    {
+      "id": "CULT-C2-010-01",
+      "niveau": "C2",
+      "apres": "C2-010",
+      "titre": "Le registre dans la lecture théâtrale",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In una scena teatrale originale, una giovane si rivolge al vicino chiamandolo signore, poi passa improvvisamente al tu. Il cambiamento potrebbe segnalare familiarità, irritazione o una richiesta di maggiore vicinanza. Il gesto non ha un significato universale, perché dipende dalla relazione già stabilita sulla scena. Un regista può sottolineare il passaggio con una pausa, mentre un altro può scegliere una transizione quasi impercettibile. L'analisi di una scelta linguistica deve quindi considerare il testo e la sua messa in scena. In questo esempio immaginario, la variazione del registro diventa un elemento della costruzione drammatica."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa determina l'interpretazione del passaggio al tu?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "La relazione e il contesto scenico"
+          ],
+          "choix_it": [
+            "Una regola universale",
+            "Il numero di lettere",
+            "La relazione e il contesto scenico"
+          ],
+          "explication_fr": "Réponse de référence : La relazione e il contesto scenico. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 43
+    },
+    {
+      "id": "CULT-C2-015-01",
+      "niveau": "C2",
+      "apres": "C2-015",
+      "titre": "Le dialogue des usages",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un laboratorio immaginario, alcuni lettori discutono l'opportunità di sostituire un'espressione familiare con una formula più formale in una lettera. Una persona sostiene che una lingua elegante debba evitare ogni espressione colloquiale. Un'altra osserva che la lettera è indirizzata a un amico e che la formula proposta creerebbe una distanza inattesa. Il gruppo riconosce che la correttezza non esaurisce l'adeguatezza comunicativa. La scelta dipende dal destinatario, dal genere e dallo scopo. L'esercizio invita a considerare la lingua come un insieme di risorse, non come una graduatoria in cui il registro più solenne sia sempre quello migliore."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale criterio orienta la scelta?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "L'adeguatezza al destinatario"
+          ],
+          "choix_it": [
+            "L'adeguatezza al destinatario",
+            "La solennità in ogni caso",
+            "La lunghezza della lettera"
+          ],
+          "explication_fr": "Réponse de référence : L'adeguatezza al destinatario. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 44
+    },
+    {
+      "id": "CULT-C2-025-01",
+      "niveau": "C2",
+      "apres": "C2-025",
+      "titre": "La force des formes rhétoriques",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un dibattito immaginario due relatori esprimono la stessa proposta. Il primo dispone le ragioni in una sequenza regolare, il secondo costruisce il discorso intorno a una domanda. Entrambi possono ottenere l'attenzione del pubblico, ma nessuna forma garantisce la validità del ragionamento. Una lettura critica della retorica distingue gli strumenti di organizzazione del discorso dalle prove che sostengono la tesi. Il pubblico può apprezzare una formula memorabile e, allo stesso tempo, chiedere chiarimenti. L'esercizio invita a usare consapevolmente le risorse persuasive senza scambiare l'effetto sul destinatario per una dimostrazione."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa non garantisce una forma efficace?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "La validità del ragionamento"
+          ],
+          "choix_it": [
+            "La validità del ragionamento",
+            "La possibilità di organizzare il discorso",
+            "L'attenzione del pubblico"
+          ],
+          "explication_fr": "Réponse de référence : La validità del ragionamento. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 41
+    },
+    {
+      "id": "CULT-C2-030-01",
+      "niveau": "C2",
+      "apres": "C2-030",
+      "titre": "Le musée comme lieu de médiation",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un museo immaginario una didascalia è disponibile in due versioni. La prima descrive la tecnica di un'opera attraverso termini specialistici; la seconda propone un percorso di osservazione destinato a visitatori senza conoscenze preliminari. Le due versioni non devono necessariamente contenere lo stesso numero di informazioni. Devono però distinguere ciò che si può osservare da ciò che deriva da una ricostruzione storica. Una buona mediazione culturale può accompagnare il pubblico verso una lettura autonoma senza imporre un'interpretazione. Il visitatore deve poter riconoscere le ragioni di una spiegazione e i suoi eventuali limiti."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa deve distinguere la didascalia?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Osservazione e ricostruzione"
+          ],
+          "choix_it": [
+            "Parole lunghe e brevi",
+            "Osservazione e ricostruzione",
+            "Visitatori e personale soltanto"
+          ],
+          "explication_fr": "Réponse de référence : Osservazione e ricostruzione. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 42
+    },
+    {
+      "id": "CULT-C2-040-01",
+      "niveau": "C2",
+      "apres": "C2-040",
+      "titre": "Une information et plusieurs publics",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Una biblioteca immaginaria organizza un incontro sulla lettura critica delle notizie. I partecipanti confrontano un titolo, un estratto di intervista e il testo da cui è stato tratto. Notano che la stessa frase assume un valore diverso quando viene separata dalla domanda alla quale rispondeva. Il gruppo non conclude che ogni titolo sia ingannevole. Propone piuttosto di ricostruire il contesto prima di attribuire una posizione a chi parla. Questa pratica costituisce una forma di mediazione: il lettore può spiegare ad altri non soltanto il contenuto della frase, ma anche le condizioni in cui è stata pronunciata."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa aiuta a interpretare la citazione?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Ricostruire il contesto"
+          ],
+          "choix_it": [
+            "Leggere soltanto il titolo",
+            "Ignorare la domanda",
+            "Ricostruire il contesto"
+          ],
+          "explication_fr": "Réponse de référence : Ricostruire il contesto. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 44
+    },
+    {
+      "id": "CULT-C2-045-01",
+      "niveau": "C2",
+      "apres": "C2-045",
+      "titre": "Patrimoine et choix de récit",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "Una mostra immaginaria presenta un oggetto utilizzato in momenti diversi della sua storia. Il curatore può scegliere di concentrarsi sulla tecnica, sui proprietari o sulle trasformazioni materiali. Nessuna di queste prospettive esaurisce da sola il valore dell'oggetto. La mostra esplicita il criterio scelto e rende accessibili le informazioni che consentono di elaborare letture alternative. In questo modo il pubblico non riceve una narrazione come se fosse l'unica possibile, ma comprende quali elementi la sostengono. L'esempio invita a distinguere la conservazione di un bene dalla costruzione del racconto che lo accompagna."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale distinzione propone il testo?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Conservazione e racconto"
+          ],
+          "choix_it": [
+            "Arte e denaro soltanto",
+            "Conservazione e racconto",
+            "Oggetto e visitatore"
+          ],
+          "explication_fr": "Réponse de référence : Conservazione e racconto. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 42
+    },
+    {
+      "id": "CULT-C2-050-01",
+      "niveau": "C2",
+      "apres": "C2-050",
+      "titre": "Le silence dans la fiction",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un racconto originale, un personaggio viene invitato a spiegare una scelta e rimane in silenzio. Un lettore interpreta il silenzio come vergogna, un altro come rifiuto di accettare la domanda. Entrambe le letture sono plausibili soltanto se trovano sostegno nelle altre parti del testo. Il silenzio non è una parola che si possa tradurre in un significato unico. La discussione letteraria si arricchisce quando i lettori indicano gli indizi a favore delle proprie ipotesi e riconoscono ciò che rimane indeterminato."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Che cosa rende plausibile un'interpretazione?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Gli indizi nel testo"
+          ],
+          "choix_it": [
+            "Il numero di personaggi",
+            "La certezza del lettore",
+            "Gli indizi nel testo"
+          ],
+          "explication_fr": "Réponse de référence : Gli indizi nel testo. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 37
+    },
+    {
+      "id": "CULT-C2-055-01",
+      "niveau": "C2",
+      "apres": "C2-055",
+      "titre": "Variétés et identité",
+      "mode": "vocal",
+      "consigne_fr": "Audio culturel original. Les exemples sont fictifs et illustratifs ; les questions sont facultatives, sans note.",
+      "texte_it": [
+        {
+          "it": "In un gruppo di lettura immaginario, una partecipante racconta di aver adattato il proprio modo di parlare quando ha iniziato a lavorare con persone di provenienze diverse. Non descrive la varietà usata in famiglia come inferiore allo standard. Spiega piuttosto che dispone di risorse linguistiche differenti e che le sceglie in funzione della situazione. Un altro partecipante osserva che anche il lessico professionale può escludere chi non lo conosce. Il gruppo conclude che la padronanza comunicativa comprende la capacità di rendere comprensibile il proprio discorso senza svalutare le varietà altrui."
+        }
+      ],
+      "questions": [
+        {
+          "question_it": "Quale idea sostiene la discussione?",
+          "consigne_fr": "Répondez en italien, avec les éléments essentiels. En mode écran, des choix sont disponibles.",
+          "reponses_it": [
+            "Adattare le risorse al contesto"
+          ],
+          "choix_it": [
+            "Imporre sempre lo stesso lessico",
+            "Adattare le risorse al contesto",
+            "Svalutare le varietà familiari"
+          ],
+          "explication_fr": "Réponse de référence : Adattare le risorse al contesto. Réécoutez le passage et justifiez-la à partir des indices du texte."
+        }
+      ],
+      "duree_audio_secondes_estimee": 42
+    }
+  ],
+  "statut_moteur": "exploite_par_ITALIA_V0.7.5"
+}

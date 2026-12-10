@@ -1,0 +1,1016 @@
+{
+  "version_format": 1,
+  "activites": [
+    {
+      "id": "CONS-A1-008-01",
+      "niveau": "A1",
+      "titre": "Révision des premières leçons",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-001",
+        "A1-002",
+        "A1-003",
+        "A1-004",
+        "A1-005",
+        "A1-006",
+        "A1-007",
+        "A1-008"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions et les nombres déjà étudiés. Les notions fragiles et échues passent en priorité."
+    },
+    {
+      "id": "CONS-A1-013-01",
+      "niveau": "A1",
+      "apres": "A1-013",
+      "titre": "Révision des leçons A1-009 à A1-013",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-009",
+        "A1-010",
+        "A1-011",
+        "A1-012",
+        "A1-013"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions apprises : âge, prix, nationalités, genre et articles. Les notions fragiles et les rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-018-01",
+      "niveau": "A1",
+      "apres": "A1-018",
+      "titre": "Révision des leçons A1-014 à A1-018",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-014",
+        "A1-015",
+        "A1-016",
+        "A1-017",
+        "A1-018"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions apprises : articles, pluriels, famille, adjectifs et couleurs. Les notions fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-023-01",
+      "niveau": "A1",
+      "apres": "A1-023",
+      "titre": "Révision des leçons A1-019 à A1-023",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-019",
+        "A1-020",
+        "A1-021",
+        "A1-022",
+        "A1-023"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-028-01",
+      "niveau": "A1",
+      "apres": "A1-028",
+      "titre": "Révision des leçons A1-024 à A1-028",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-024",
+        "A1-025",
+        "A1-026",
+        "A1-027",
+        "A1-028"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-033-01",
+      "niveau": "A1",
+      "apres": "A1-033",
+      "titre": "Révision des leçons A1-029 à A1-033",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-029",
+        "A1-030",
+        "A1-031",
+        "A1-032",
+        "A1-033"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-038-01",
+      "niveau": "A1",
+      "apres": "A1-038",
+      "titre": "Révision des leçons A1-034 à A1-038",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-034",
+        "A1-035",
+        "A1-036",
+        "A1-037",
+        "A1-038"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-043-01",
+      "niveau": "A1",
+      "apres": "A1-043",
+      "titre": "Révision des leçons A1-039 à A1-043",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-039",
+        "A1-040",
+        "A1-041",
+        "A1-042",
+        "A1-043"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A1-048-01",
+      "niveau": "A1",
+      "apres": "A1-048",
+      "titre": "Révision des leçons A1-044 à A1-048",
+      "mode": "vocal",
+      "prerequis": [
+        "A1-044",
+        "A1-045",
+        "A1-046",
+        "A1-047",
+        "A1-048"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les expressions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-005-01",
+      "niveau": "A2",
+      "apres": "A2-005",
+      "titre": "Consolider les leçons A2-001 à A2-005",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-001",
+        "A2-002",
+        "A2-003",
+        "A2-004",
+        "A2-005"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-010-01",
+      "niveau": "A2",
+      "apres": "A2-010",
+      "titre": "Consolider les leçons A2-006 à A2-010",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-006",
+        "A2-007",
+        "A2-008",
+        "A2-009",
+        "A2-010"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-015-01",
+      "niveau": "A2",
+      "apres": "A2-015",
+      "titre": "Consolider les leçons A2-011 à A2-015",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-011",
+        "A2-012",
+        "A2-013",
+        "A2-014",
+        "A2-015"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-020-01",
+      "niveau": "A2",
+      "apres": "A2-020",
+      "titre": "Consolider les leçons A2-016 à A2-020",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-016",
+        "A2-017",
+        "A2-018",
+        "A2-019",
+        "A2-020"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-025-01",
+      "niveau": "A2",
+      "apres": "A2-025",
+      "titre": "Consolider les leçons A2-021 à A2-025",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-021",
+        "A2-022",
+        "A2-023",
+        "A2-024",
+        "A2-025"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-030-01",
+      "niveau": "A2",
+      "apres": "A2-030",
+      "titre": "Consolider les leçons A2-026 à A2-030",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-026",
+        "A2-027",
+        "A2-028",
+        "A2-029",
+        "A2-030"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-035-01",
+      "niveau": "A2",
+      "apres": "A2-035",
+      "titre": "Consolider les leçons A2-031 à A2-035",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-031",
+        "A2-032",
+        "A2-033",
+        "A2-034",
+        "A2-035"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-040-01",
+      "niveau": "A2",
+      "apres": "A2-040",
+      "titre": "Consolider les leçons A2-036 à A2-040",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-036",
+        "A2-037",
+        "A2-038",
+        "A2-039",
+        "A2-040"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-A2-045-01",
+      "niveau": "A2",
+      "apres": "A2-045",
+      "titre": "Consolider les leçons A2-041 à A2-045",
+      "mode": "vocal",
+      "prerequis": [
+        "A2-041",
+        "A2-042",
+        "A2-043",
+        "A2-044",
+        "A2-045"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions déjà étudiées. Les points fragiles et rappels échus sont prioritaires."
+    },
+    {
+      "id": "CONS-B1-005-01",
+      "niveau": "B1",
+      "apres": "B1-005",
+      "titre": "Consolider les leçons B1-001 à B1-005",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-001",
+        "B1-002",
+        "B1-003",
+        "B1-004",
+        "B1-005"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-010-01",
+      "niveau": "B1",
+      "apres": "B1-010",
+      "titre": "Consolider les leçons B1-006 à B1-010",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-006",
+        "B1-007",
+        "B1-008",
+        "B1-009",
+        "B1-010"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-015-01",
+      "niveau": "B1",
+      "apres": "B1-015",
+      "titre": "Consolider les leçons B1-011 à B1-015",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-011",
+        "B1-012",
+        "B1-013",
+        "B1-014",
+        "B1-015"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-020-01",
+      "niveau": "B1",
+      "apres": "B1-020",
+      "titre": "Consolider les leçons B1-016 à B1-020",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-016",
+        "B1-017",
+        "B1-018",
+        "B1-019",
+        "B1-020"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-025-01",
+      "niveau": "B1",
+      "apres": "B1-025",
+      "titre": "Consolider les leçons B1-021 à B1-025",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-021",
+        "B1-022",
+        "B1-023",
+        "B1-024",
+        "B1-025"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-030-01",
+      "niveau": "B1",
+      "apres": "B1-030",
+      "titre": "Consolider les leçons B1-026 à B1-030",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-026",
+        "B1-027",
+        "B1-028",
+        "B1-029",
+        "B1-030"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-035-01",
+      "niveau": "B1",
+      "apres": "B1-035",
+      "titre": "Consolider les leçons B1-031 à B1-035",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-031",
+        "B1-032",
+        "B1-033",
+        "B1-034",
+        "B1-035"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-040-01",
+      "niveau": "B1",
+      "apres": "B1-040",
+      "titre": "Consolider les leçons B1-036 à B1-040",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-036",
+        "B1-037",
+        "B1-038",
+        "B1-039",
+        "B1-040"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B1-045-01",
+      "niveau": "B1",
+      "apres": "B1-045",
+      "titre": "Consolider les leçons B1-041 à B1-045",
+      "mode": "vocal",
+      "prerequis": [
+        "B1-041",
+        "B1-042",
+        "B1-043",
+        "B1-044",
+        "B1-045"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-005-01",
+      "niveau": "B2",
+      "apres": "B2-005",
+      "titre": "Consolider B2-001 à B2-005",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-001",
+        "B2-002",
+        "B2-003",
+        "B2-004",
+        "B2-005"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-010-01",
+      "niveau": "B2",
+      "apres": "B2-010",
+      "titre": "Consolider B2-006 à B2-010",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-006",
+        "B2-007",
+        "B2-008",
+        "B2-009",
+        "B2-010"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-015-01",
+      "niveau": "B2",
+      "apres": "B2-015",
+      "titre": "Consolider B2-011 à B2-015",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-011",
+        "B2-012",
+        "B2-013",
+        "B2-014",
+        "B2-015"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-020-01",
+      "niveau": "B2",
+      "apres": "B2-020",
+      "titre": "Consolider B2-016 à B2-020",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-016",
+        "B2-017",
+        "B2-018",
+        "B2-019",
+        "B2-020"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-025-01",
+      "niveau": "B2",
+      "apres": "B2-025",
+      "titre": "Consolider B2-021 à B2-025",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-021",
+        "B2-022",
+        "B2-023",
+        "B2-024",
+        "B2-025"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-030-01",
+      "niveau": "B2",
+      "apres": "B2-030",
+      "titre": "Consolider B2-026 à B2-030",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-026",
+        "B2-027",
+        "B2-028",
+        "B2-029",
+        "B2-030"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-035-01",
+      "niveau": "B2",
+      "apres": "B2-035",
+      "titre": "Consolider B2-031 à B2-035",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-031",
+        "B2-032",
+        "B2-033",
+        "B2-034",
+        "B2-035"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-040-01",
+      "niveau": "B2",
+      "apres": "B2-040",
+      "titre": "Consolider B2-036 à B2-040",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-036",
+        "B2-037",
+        "B2-038",
+        "B2-039",
+        "B2-040"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-045-01",
+      "niveau": "B2",
+      "apres": "B2-045",
+      "titre": "Consolider B2-041 à B2-045",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-041",
+        "B2-042",
+        "B2-043",
+        "B2-044",
+        "B2-045"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-050-01",
+      "niveau": "B2",
+      "apres": "B2-050",
+      "titre": "Consolider B2-046 à B2-050",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-046",
+        "B2-047",
+        "B2-048",
+        "B2-049",
+        "B2-050"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-055-01",
+      "niveau": "B2",
+      "apres": "B2-055",
+      "titre": "Consolider B2-051 à B2-055",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-051",
+        "B2-052",
+        "B2-053",
+        "B2-054",
+        "B2-055"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-B2-060-01",
+      "niveau": "B2",
+      "apres": "B2-060",
+      "titre": "Consolider B2-056 à B2-060",
+      "mode": "vocal",
+      "prerequis": [
+        "B2-056",
+        "B2-057",
+        "B2-058",
+        "B2-059",
+        "B2-060"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-005-01",
+      "niveau": "C1",
+      "apres": "C1-005",
+      "titre": "Consolider C1-001 à C1-005",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-001",
+        "C1-002",
+        "C1-003",
+        "C1-004",
+        "C1-005"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-010-01",
+      "niveau": "C1",
+      "apres": "C1-010",
+      "titre": "Consolider C1-006 à C1-010",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-006",
+        "C1-007",
+        "C1-008",
+        "C1-009",
+        "C1-010"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-015-01",
+      "niveau": "C1",
+      "apres": "C1-015",
+      "titre": "Consolider C1-011 à C1-015",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-011",
+        "C1-012",
+        "C1-013",
+        "C1-014",
+        "C1-015"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-020-01",
+      "niveau": "C1",
+      "apres": "C1-020",
+      "titre": "Consolider C1-016 à C1-020",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-016",
+        "C1-017",
+        "C1-018",
+        "C1-019",
+        "C1-020"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-025-01",
+      "niveau": "C1",
+      "apres": "C1-025",
+      "titre": "Consolider C1-021 à C1-025",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-021",
+        "C1-022",
+        "C1-023",
+        "C1-024",
+        "C1-025"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-030-01",
+      "niveau": "C1",
+      "apres": "C1-030",
+      "titre": "Consolider C1-026 à C1-030",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-026",
+        "C1-027",
+        "C1-028",
+        "C1-029",
+        "C1-030"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-035-01",
+      "niveau": "C1",
+      "apres": "C1-035",
+      "titre": "Consolider C1-031 à C1-035",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-031",
+        "C1-032",
+        "C1-033",
+        "C1-034",
+        "C1-035"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-040-01",
+      "niveau": "C1",
+      "apres": "C1-040",
+      "titre": "Consolider C1-036 à C1-040",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-036",
+        "C1-037",
+        "C1-038",
+        "C1-039",
+        "C1-040"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-045-01",
+      "niveau": "C1",
+      "apres": "C1-045",
+      "titre": "Consolider C1-041 à C1-045",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-041",
+        "C1-042",
+        "C1-043",
+        "C1-044",
+        "C1-045"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-050-01",
+      "niveau": "C1",
+      "apres": "C1-050",
+      "titre": "Consolider C1-046 à C1-050",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-046",
+        "C1-047",
+        "C1-048",
+        "C1-049",
+        "C1-050"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-055-01",
+      "niveau": "C1",
+      "apres": "C1-055",
+      "titre": "Consolider C1-051 à C1-055",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-051",
+        "C1-052",
+        "C1-053",
+        "C1-054",
+        "C1-055"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C1-060-01",
+      "niveau": "C1",
+      "apres": "C1-060",
+      "titre": "Consolider C1-056 à C1-060",
+      "mode": "vocal",
+      "prerequis": [
+        "C1-056",
+        "C1-057",
+        "C1-058",
+        "C1-059",
+        "C1-060"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-005-01",
+      "niveau": "C2",
+      "apres": "C2-005",
+      "titre": "Consolider C2-001 à C2-005",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-001",
+        "C2-002",
+        "C2-003",
+        "C2-004",
+        "C2-005"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-010-01",
+      "niveau": "C2",
+      "apres": "C2-010",
+      "titre": "Consolider C2-006 à C2-010",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-006",
+        "C2-007",
+        "C2-008",
+        "C2-009",
+        "C2-010"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-015-01",
+      "niveau": "C2",
+      "apres": "C2-015",
+      "titre": "Consolider C2-011 à C2-015",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-011",
+        "C2-012",
+        "C2-013",
+        "C2-014",
+        "C2-015"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-020-01",
+      "niveau": "C2",
+      "apres": "C2-020",
+      "titre": "Consolider C2-016 à C2-020",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-016",
+        "C2-017",
+        "C2-018",
+        "C2-019",
+        "C2-020"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-025-01",
+      "niveau": "C2",
+      "apres": "C2-025",
+      "titre": "Consolider C2-021 à C2-025",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-021",
+        "C2-022",
+        "C2-023",
+        "C2-024",
+        "C2-025"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-030-01",
+      "niveau": "C2",
+      "apres": "C2-030",
+      "titre": "Consolider C2-026 à C2-030",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-026",
+        "C2-027",
+        "C2-028",
+        "C2-029",
+        "C2-030"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-035-01",
+      "niveau": "C2",
+      "apres": "C2-035",
+      "titre": "Consolider C2-031 à C2-035",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-031",
+        "C2-032",
+        "C2-033",
+        "C2-034",
+        "C2-035"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-040-01",
+      "niveau": "C2",
+      "apres": "C2-040",
+      "titre": "Consolider C2-036 à C2-040",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-036",
+        "C2-037",
+        "C2-038",
+        "C2-039",
+        "C2-040"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-045-01",
+      "niveau": "C2",
+      "apres": "C2-045",
+      "titre": "Consolider C2-041 à C2-045",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-041",
+        "C2-042",
+        "C2-043",
+        "C2-044",
+        "C2-045"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-050-01",
+      "niveau": "C2",
+      "apres": "C2-050",
+      "titre": "Consolider C2-046 à C2-050",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-046",
+        "C2-047",
+        "C2-048",
+        "C2-049",
+        "C2-050"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-055-01",
+      "niveau": "C2",
+      "apres": "C2-055",
+      "titre": "Consolider C2-051 à C2-055",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-051",
+        "C2-052",
+        "C2-053",
+        "C2-054",
+        "C2-055"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    },
+    {
+      "id": "CONS-C2-060-01",
+      "niveau": "C2",
+      "apres": "C2-060",
+      "titre": "Consolider C2-056 à C2-060",
+      "mode": "vocal",
+      "prerequis": [
+        "C2-056",
+        "C2-057",
+        "C2-058",
+        "C2-059",
+        "C2-060"
+      ],
+      "maximum": 8,
+      "consigne_fr": "Retrouvez les notions étudiées : priorité aux points fragiles et aux rappels échus. Les questions passées restent sans pénalité."
+    }
+  ],
+  "statut_moteur": "exploite_par_ITALIA_V0.7.5"
+}

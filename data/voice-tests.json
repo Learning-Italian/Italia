@@ -1,0 +1,12 @@
+[
+ {"id":"v01","it":"Buongiorno","fr":"Bonjour","groups":["Buongiorno"]},
+ {"id":"v02","it":"Mi chiamo Marco","fr":"Je m'appelle Marco","groups":["Mi chiamo","Marco"]},
+ {"id":"v03","it":"Come stai?","fr":"Comment vas-tu ?","groups":["Come","stai"]},
+ {"id":"v04","it":"Vorrei un caffè, per favore","fr":"Je voudrais un café, s'il vous plaît","groups":["Vorrei un caffè","per favore"]},
+ {"id":"v05","it":"L'acqua è fresca","fr":"L'eau est fraîche","groups":["L'acqua","è fresca"]},
+ {"id":"v06","it":"pala","fr":"Pelle","groups":["pala"],"note":"L simple : comparer avec palla."},
+ {"id":"v07","it":"palla","fr":"Balle","groups":["palla"],"note":"L double : comparer avec pala."},
+ {"id":"v08","it":"sete","fr":"Soif","groups":["sete"],"note":"T simple : comparer avec sette."},
+ {"id":"v09","it":"sette","fr":"Sept","groups":["sette"],"note":"T double : comparer avec sete."},
+ {"id":"v10","it":"Non ho capito, puoi ripetere?","fr":"Je n'ai pas compris, peux-tu répéter ?","groups":["Non ho capito","puoi ripetere"]}
+]

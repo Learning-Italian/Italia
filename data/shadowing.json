@@ -1,0 +1,4004 @@
+{
+  "version_format": 1,
+  "statut_moteur": "exploite_par_ITALIA_V0.7.5",
+  "activites": [
+    {
+      "id": "SH-A1-004-01",
+      "niveau": "A1",
+      "apres": "A1-004",
+      "titre": "Alphabet et sons de c et g",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez, puis répétez immédiatement. Commencez lentement, puis revenez à la vitesse normale. Épelez ensuite votre prénom.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "a, e, i, o, u",
+          "fr": "Les cinq lettres voyelles."
+        },
+        {
+          "it": "bi, ci, di, gi",
+          "fr": "Noms de lettres."
+        },
+        {
+          "it": "emme, i, ci, acca, a, e, elle",
+          "fr": "Épellation italienne de Michael."
+        },
+        {
+          "it": "ciao, gelato",
+          "fr": "Salut, glace. C devant i et g devant e."
+        },
+        {
+          "it": "chi, spaghetti",
+          "fr": "Qui, spaghettis. Le h conserve ici les sons k et g."
+        },
+        {
+          "it": "Come si scrive?",
+          "fr": "Comment cela s’écrit-il ?"
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-006-01",
+      "niveau": "A1",
+      "apres": "A1-006",
+      "titre": "Sete ou sette",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez le t simple de sete et le t prolongé de sette. Répétez après le modèle, sans chercher à accélérer.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "sete",
+          "fr": "soif"
+        },
+        {
+          "it": "sette",
+          "fr": "sept"
+        },
+        {
+          "it": "Ho sete",
+          "fr": "J’ai soif"
+        },
+        {
+          "it": "Ho sette euro",
+          "fr": "J’ai sept euros"
+        },
+        {
+          "it": "otto",
+          "fr": "huit"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "sete",
+            "sette"
+          ],
+          "fr": [
+            "soif",
+            "sept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-012-01",
+      "niveau": "A1",
+      "apres": "A1-012",
+      "titre": "Pala et palla, voyelles finales",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes. Dans palla, prolongez le l par rapport à pala. Dans ragazzo et ragazza, prononcez distinctement les voyelles finales. Les mots pala et palla sont ici des exemples phonétiques, pas des notions nouvelles à mémoriser.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "pala",
+          "fr": "pelle"
+        },
+        {
+          "it": "palla",
+          "fr": "balle"
+        },
+        {
+          "it": "ragazzo",
+          "fr": "garçon"
+        },
+        {
+          "it": "ragazza",
+          "fr": "fille"
+        },
+        {
+          "it": "amico",
+          "fr": "ami"
+        },
+        {
+          "it": "amica",
+          "fr": "amie"
+        },
+        {
+          "it": "studente",
+          "fr": "étudiant"
+        },
+        {
+          "it": "studentessa",
+          "fr": "étudiante"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pala",
+            "palla"
+          ],
+          "fr": [
+            "pelle",
+            "balle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-015-01",
+      "niveau": "A1",
+      "apres": "A1-015",
+      "titre": "Voyelles finales et son gli",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les finales singulier et pluriel. Dans gli, essayez de reproduire le son italien, sans le remplacer par un simple l français.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "il libro",
+          "fr": "le livre"
+        },
+        {
+          "it": "i libri",
+          "fr": "les livres"
+        },
+        {
+          "it": "la casa",
+          "fr": "la maison"
+        },
+        {
+          "it": "le case",
+          "fr": "les maisons"
+        },
+        {
+          "it": "gli amici",
+          "fr": "les amis"
+        },
+        {
+          "it": "gli studenti",
+          "fr": "les étudiants"
+        },
+        {
+          "it": "le macchine",
+          "fr": "les voitures"
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-016-01",
+      "niveau": "A1",
+      "apres": "A1-016",
+      "titre": "Famiglia, figlio et nono/nonno",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez gli dans famiglia, figlio et figlia. Comparez ensuite le n simple de nono et le n prolongé de nonno. Nono et nonno sont des exemples phonétiques, non des notions obligatoires.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "famiglia",
+          "fr": "famille"
+        },
+        {
+          "it": "figlio",
+          "fr": "fils"
+        },
+        {
+          "it": "figlia",
+          "fr": "fille"
+        },
+        {
+          "it": "mio figlio",
+          "fr": "mon fils"
+        },
+        {
+          "it": "mia figlia",
+          "fr": "ma fille"
+        },
+        {
+          "it": "nono",
+          "fr": "neuvième"
+        },
+        {
+          "it": "nonno",
+          "fr": "grand-père"
+        },
+        {
+          "it": "mio fratello",
+          "fr": "mon frère"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "nono",
+            "nonno"
+          ],
+          "fr": [
+            "neuvième",
+            "grand-père"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-020-01",
+      "niveau": "A1",
+      "apres": "A1-020",
+      "titre": "Cena, gelato, pesce",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "cena",
+          "fr": "dîner"
+        },
+        {
+          "it": "gelato",
+          "fr": "glace"
+        },
+        {
+          "it": "pesce",
+          "fr": "poisson"
+        },
+        {
+          "it": "cinque",
+          "fr": "cinq"
+        },
+        {
+          "it": "spaghetti",
+          "fr": "spaghettis"
+        },
+        {
+          "it": "Prendo un caffè",
+          "fr": "Je prends un café"
+        },
+        {
+          "it": "Mangio la pasta",
+          "fr": "Je mange des pâtes"
+        },
+        {
+          "it": "Bevo acqua",
+          "fr": "Je bois de l’eau"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A1-024-01",
+      "niveau": "A1",
+      "apres": "A1-024",
+      "titre": "Intonation interrogative",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "Come stai?",
+          "fr": "Comment vas-tu ?"
+        },
+        {
+          "it": "Come sta?",
+          "fr": "Comment allez-vous ?"
+        },
+        {
+          "it": "Dove lavori?",
+          "fr": "Où travailles-tu ?"
+        },
+        {
+          "it": "Non capisco",
+          "fr": "Je ne comprends pas"
+        },
+        {
+          "it": "Può ripetere, per favore?",
+          "fr": "Pouvez-vous répéter, s’il vous plaît ?"
+        },
+        {
+          "it": "Più lentamente, per favore",
+          "fr": "Plus lentement, s’il vous plaît"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A1-030-01",
+      "niveau": "A1",
+      "apres": "A1-030",
+      "titre": "Accent tonique",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "sabato",
+          "fr": "samedi"
+        },
+        {
+          "it": "domenica",
+          "fr": "dimanche"
+        },
+        {
+          "it": "telefono",
+          "fr": "téléphone"
+        },
+        {
+          "it": "musica",
+          "fr": "musique"
+        },
+        {
+          "it": "città",
+          "fr": "ville"
+        },
+        {
+          "it": "perché",
+          "fr": "pourquoi"
+        },
+        {
+          "it": "Mi sveglio alle sette",
+          "fr": "Je me réveille à sept heures"
+        },
+        {
+          "it": "Mi riposo la domenica",
+          "fr": "Je me repose le dimanche"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A1-034-01",
+      "niveau": "A1",
+      "apres": "A1-034",
+      "titre": "Biglietto et consonnes doubles",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "biglietto",
+          "fr": "billet"
+        },
+        {
+          "it": "famiglia",
+          "fr": "famille"
+        },
+        {
+          "it": "caro",
+          "fr": "cher"
+        },
+        {
+          "it": "carro",
+          "fr": "charrette"
+        },
+        {
+          "it": "partenza",
+          "fr": "départ"
+        },
+        {
+          "it": "binario",
+          "fr": "voie"
+        },
+        {
+          "it": "Vorrei un biglietto per Roma",
+          "fr": "Je voudrais un billet pour Rome"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "caro",
+            "carro"
+          ],
+          "fr": [
+            "cher",
+            "charrette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-036-01",
+      "niveau": "A1",
+      "apres": "A1-036",
+      "titre": "Le son gn",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "bagno",
+          "fr": "salle de bains"
+        },
+        {
+          "it": "signore",
+          "fr": "monsieur"
+        },
+        {
+          "it": "montagna",
+          "fr": "montagne"
+        },
+        {
+          "it": "gnocchi",
+          "fr": "gnocchis"
+        },
+        {
+          "it": "giugno",
+          "fr": "juin"
+        },
+        {
+          "it": "chiave",
+          "fr": "clé"
+        },
+        {
+          "it": "Ho una prenotazione",
+          "fr": "J’ai une réservation"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A1-038-01",
+      "niveau": "A1",
+      "apres": "A1-038",
+      "titre": "Caffè et spaghetti",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "caffè",
+          "fr": "café"
+        },
+        {
+          "it": "spaghetti",
+          "fr": "spaghettis"
+        },
+        {
+          "it": "pasta",
+          "fr": "pâtes"
+        },
+        {
+          "it": "antipasto",
+          "fr": "entrée"
+        },
+        {
+          "it": "dolce",
+          "fr": "dessert"
+        },
+        {
+          "it": "pena",
+          "fr": "peine"
+        },
+        {
+          "it": "penna",
+          "fr": "stylo"
+        },
+        {
+          "it": "Vorrei un dolce",
+          "fr": "Je voudrais un dessert"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pena",
+            "penna"
+          ],
+          "fr": [
+            "peine",
+            "stylo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A1-048-01",
+      "niveau": "A1",
+      "apres": "A1-048",
+      "titre": "Révision phonétique générale",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez attentivement puis répétez après le modèle. Travaillez les consonnes et les accents, sans forcer la vitesse.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "pala",
+          "fr": "pelle"
+        },
+        {
+          "it": "palla",
+          "fr": "balle"
+        },
+        {
+          "it": "sete",
+          "fr": "soif"
+        },
+        {
+          "it": "sette",
+          "fr": "sept"
+        },
+        {
+          "it": "fato",
+          "fr": "destin"
+        },
+        {
+          "it": "fatto",
+          "fr": "fait"
+        },
+        {
+          "it": "copia",
+          "fr": "copie"
+        },
+        {
+          "it": "coppia",
+          "fr": "couple"
+        },
+        {
+          "it": "famiglia",
+          "fr": "famille"
+        },
+        {
+          "it": "bagno",
+          "fr": "salle de bains"
+        },
+        {
+          "it": "pesce",
+          "fr": "poisson"
+        },
+        {
+          "it": "Prendo un caffè e pago con la carta",
+          "fr": "Je prends un café et je paie par carte"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pala",
+            "palla"
+          ],
+          "fr": [
+            "pelle",
+            "balle"
+          ]
+        },
+        {
+          "it": [
+            "sete",
+            "sette"
+          ],
+          "fr": [
+            "soif",
+            "sept"
+          ]
+        },
+        {
+          "it": [
+            "fato",
+            "fatto"
+          ],
+          "fr": [
+            "destin",
+            "fait"
+          ]
+        },
+        {
+          "it": [
+            "copia",
+            "coppia"
+          ],
+          "fr": [
+            "copie",
+            "couple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A2-003-01",
+      "niveau": "A2",
+      "apres": "A2-003",
+      "titre": "Fato et fatto",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "fato",
+          "fr": "destin"
+        },
+        {
+          "it": "fatto",
+          "fr": "fait"
+        },
+        {
+          "it": "Ho fatto colazione a casa",
+          "fr": "J’ai pris le petit déjeuner à la maison"
+        },
+        {
+          "it": "Ho scritto un messaggio a Luca",
+          "fr": "J’ai écrit un message à Luca"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "fato",
+            "fatto"
+          ],
+          "fr": [
+            "destin",
+            "fait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A2-006-01",
+      "niveau": "A2",
+      "apres": "A2-006",
+      "titre": "Accent tonique des participes passés",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "mangiato",
+          "fr": "mangé"
+        },
+        {
+          "it": "partito",
+          "fr": "parti"
+        },
+        {
+          "it": "preso",
+          "fr": "pris"
+        },
+        {
+          "it": "scritto",
+          "fr": "écrit"
+        },
+        {
+          "it": "Hai mai visitato Venezia?",
+          "fr": "As-tu déjà visité Venise ?"
+        },
+        {
+          "it": "Non ho mai provato gli gnocchi",
+          "fr": "Je n’ai jamais goûté les gnocchis"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-009-01",
+      "niveau": "A2",
+      "apres": "A2-009",
+      "titre": "Caro et carro",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "caro",
+          "fr": "cher"
+        },
+        {
+          "it": "carro",
+          "fr": "charrette"
+        },
+        {
+          "it": "Durante le vacanze siamo andati al mare",
+          "fr": "Pendant les vacances, nous sommes allés à la mer"
+        },
+        {
+          "it": "Ho scattato molte fotografie",
+          "fr": "J’ai pris beaucoup de photos"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "caro",
+            "carro"
+          ],
+          "fr": [
+            "cher",
+            "charrette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A2-012-01",
+      "niveau": "A2",
+      "apres": "A2-012",
+      "titre": "Enchaînements naturels",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "Mi piace viaggiare in Italia",
+          "fr": "J’aime voyager en Italie"
+        },
+        {
+          "it": "A Luca piacciono i film italiani",
+          "fr": "Luca aime les films italiens"
+        },
+        {
+          "it": "Ti mando un invito per sabato",
+          "fr": "Je t’envoie une invitation pour samedi"
+        },
+        {
+          "it": "Le telefono domani",
+          "fr": "Je lui téléphone demain (à elle)"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-015-01",
+      "niveau": "A2",
+      "apres": "A2-015",
+      "titre": "Consonnes doubles dans les superlatifs",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "bellissimo",
+          "fr": "très beau"
+        },
+        {
+          "it": "comodissima",
+          "fr": "très confortable"
+        },
+        {
+          "it": "È il ristorante migliore della città",
+          "fr": "C’est le meilleur restaurant de la ville"
+        },
+        {
+          "it": "Questa camera è comodissima",
+          "fr": "Cette chambre est extrêmement confortable"
+        },
+        {
+          "it": "Il treno è veloce come l’autobus",
+          "fr": "Le train est aussi rapide que le bus"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-018-01",
+      "niveau": "A2",
+      "apres": "A2-018",
+      "titre": "Copia et coppia",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "copia",
+          "fr": "copie"
+        },
+        {
+          "it": "coppia",
+          "fr": "couple"
+        },
+        {
+          "it": "I nostri mobili sono nuovi",
+          "fr": "Nos meubles sont neufs"
+        },
+        {
+          "it": "La mia camera è al primo piano",
+          "fr": "Ma chambre est au premier étage"
+        },
+        {
+          "it": "Ci torno domani",
+          "fr": "J’y retourne demain"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "copia",
+            "coppia"
+          ],
+          "fr": [
+            "copie",
+            "couple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A2-021-01",
+      "niveau": "A2",
+      "apres": "A2-021",
+      "titre": "Accents du futur",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "partirò",
+          "fr": "je partirai"
+        },
+        {
+          "it": "partirai",
+          "fr": "tu partiras"
+        },
+        {
+          "it": "partirà",
+          "fr": "il partira"
+        },
+        {
+          "it": "organizzeremo",
+          "fr": "nous organiserons"
+        },
+        {
+          "it": "Sabato farò una passeggiata",
+          "fr": "Samedi, je ferai une promenade"
+        },
+        {
+          "it": "A luglio prenoteremo due notti a Venezia",
+          "fr": "En juillet, nous réserverons deux nuits à Venise"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-024-01",
+      "niveau": "A2",
+      "apres": "A2-024",
+      "titre": "Intonation des consignes",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "aspetta",
+          "fr": "attends"
+        },
+        {
+          "it": "aspetti",
+          "fr": "attendez (Lei)"
+        },
+        {
+          "it": "Gira a destra dopo la farmacia",
+          "fr": "Tourne à droite après la pharmacie"
+        },
+        {
+          "it": "Non entrare, è pericoloso",
+          "fr": "N’entre pas, c’est dangereux"
+        },
+        {
+          "it": "Aspetti qui, per favore",
+          "fr": "Attendez ici, s’il vous plaît"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-027-01",
+      "niveau": "A2",
+      "apres": "A2-027",
+      "titre": "Rythme d’un échange",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "Ti va di cenare fuori sabato?",
+          "fr": "Ça te dit de dîner dehors samedi ?"
+        },
+        {
+          "it": "Prenoterò un tavolo per quattro",
+          "fr": "Je réserverai une table pour quatre"
+        },
+        {
+          "it": "Mi piacerebbe visitare Napoli",
+          "fr": "J’aimerais visiter Naples"
+        },
+        {
+          "it": "Preferirei partire di mattina",
+          "fr": "Je préférerais partir le matin"
+        },
+        {
+          "it": "Potrebbe aiutarmi, per favore?",
+          "fr": "Pourriez-vous m’aider, s’il vous plaît ?"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-032-01",
+      "niveau": "A2",
+      "apres": "A2-032",
+      "titre": "Pena et penna",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "pena",
+          "fr": "peine"
+        },
+        {
+          "it": "penna",
+          "fr": "stylo"
+        },
+        {
+          "it": "Prima lavoravo in un negozio",
+          "fr": "Avant, je travaillais dans un magasin"
+        },
+        {
+          "it": "L’anno scorso ho cambiato lavoro",
+          "fr": "L’an dernier, j’ai changé de travail"
+        },
+        {
+          "it": "Mentre aspettavo, è arrivato il treno",
+          "fr": "Pendant que j’attendais, le train est arrivé"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pena",
+            "penna"
+          ],
+          "fr": [
+            "peine",
+            "stylo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-A2-038-01",
+      "niveau": "A2",
+      "apres": "A2-038",
+      "titre": "Sc, gn et gli",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "pesce",
+          "fr": "poisson"
+        },
+        {
+          "it": "gnocchi",
+          "fr": "gnocchis"
+        },
+        {
+          "it": "famiglia",
+          "fr": "famille"
+        },
+        {
+          "it": "scelta",
+          "fr": "choix"
+        },
+        {
+          "it": "Aggiungi dell’olio e del sale",
+          "fr": "Ajoute de l’huile et du sel"
+        },
+        {
+          "it": "Mangio molta verdura a pranzo",
+          "fr": "Je mange beaucoup de légumes au déjeuner"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-A2-045-01",
+      "niveau": "A2",
+      "apres": "A2-045",
+      "titre": "Fluidité et paires minimales",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les contrastes et les groupes de mots. Répétez d’abord après le modèle, puis à vitesse normale. Le score compare seulement la transcription, pas la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1.0,
+      "segments": [
+        {
+          "it": "sete",
+          "fr": "soif"
+        },
+        {
+          "it": "sette",
+          "fr": "sept"
+        },
+        {
+          "it": "fato",
+          "fr": "destin"
+        },
+        {
+          "it": "fatto",
+          "fr": "fait"
+        },
+        {
+          "it": "caro",
+          "fr": "cher"
+        },
+        {
+          "it": "carro",
+          "fr": "charrette"
+        },
+        {
+          "it": "Ho già prenotato una camera",
+          "fr": "J’ai déjà réservé une chambre"
+        },
+        {
+          "it": "Mi piacerebbe visitare il centro storico",
+          "fr": "J’aimerais visiter le centre historique"
+        },
+        {
+          "it": "Domani partirò presto perché il treno è alle otto",
+          "fr": "Demain, je partirai tôt parce que le train est à huit heures"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "sete",
+            "sette"
+          ],
+          "fr": [
+            "soif",
+            "sept"
+          ]
+        },
+        {
+          "it": [
+            "fato",
+            "fatto"
+          ],
+          "fr": [
+            "destin",
+            "fait"
+          ]
+        },
+        {
+          "it": [
+            "caro",
+            "carro"
+          ],
+          "fr": [
+            "cher",
+            "charrette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-003-01",
+      "niveau": "B1",
+      "apres": "B1-003",
+      "titre": "Rythme narratif et groupes de souffle",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "fato",
+          "fr": "destin"
+        },
+        {
+          "it": "fatto",
+          "fr": "fait"
+        },
+        {
+          "it": "Mentre tornavo a casa, ho incontrato un vecchio amico",
+          "fr": "Alors que je rentrais chez moi, j'ai rencontré un vieil ami"
+        },
+        {
+          "it": "Non lo vedevo da molti anni",
+          "fr": "Je ne l'avais pas vu depuis de nombreuses années"
+        },
+        {
+          "it": "Avevo già comprato il biglietto quando mi hai chiamato",
+          "fr": "J'avais déjà acheté le billet quand tu m'as appelé"
+        },
+        {
+          "it": "Quando sono arrivato, il treno era già partito",
+          "fr": "Quand je suis arrivé, le train était déjà parti"
+        },
+        {
+          "it": "All'inizio pensavo di aver perso le chiavi",
+          "fr": "Au début, je pensais avoir perdu les clés"
+        },
+        {
+          "it": "All'improvviso mi sono ricordato di averle lasciate in macchina",
+          "fr": "Tout à coup, je me suis souvenu de les avoir laissées dans la voiture"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "fato",
+            "fatto"
+          ],
+          "fr": [
+            "destin",
+            "fait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-006-01",
+      "niveau": "B1",
+      "apres": "B1-006",
+      "titre": "Accentuation et fluidité du récit",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "nono",
+          "fr": "neuvième"
+        },
+        {
+          "it": "nonno",
+          "fr": "grand-père"
+        },
+        {
+          "it": "Mi sentivo preoccupato prima della gara",
+          "fr": "Je me sentais inquiet avant la course"
+        },
+        {
+          "it": "Ero deluso dal risultato, ma non ho smesso di allenarmi",
+          "fr": "J'étais déçu du résultat, mais je n'ai pas arrêté de m'entraîner"
+        },
+        {
+          "it": "Ho raggiunto il mio obiettivo grazie a un allenamento regolare",
+          "fr": "J'ai atteint mon objectif grâce à un entraînement régulier"
+        },
+        {
+          "it": "Il percorso era difficile, perciò ho chiesto aiuto",
+          "fr": "Le parcours était difficile, c'est pourquoi j'ai demandé de l'aide"
+        },
+        {
+          "it": "Ho lavorato in un negozio prima di cambiare mestiere",
+          "fr": "J'ai travaillé dans un magasin avant de changer de métier"
+        },
+        {
+          "it": "Da tre anni lavoro per una piccola azienda",
+          "fr": "Depuis trois ans, je travaille pour une petite entreprise"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "nono",
+            "nonno"
+          ],
+          "fr": [
+            "neuvième",
+            "grand-père"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-009-01",
+      "niveau": "B1",
+      "apres": "B1-009",
+      "titre": "Intonation exprimant une intention",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "Giulia dice che il negozio chiude alle sette",
+          "fr": "Giulia dit que le magasin ferme à sept heures"
+        },
+        {
+          "it": "Mi ha chiesto se avevo bisogno di aiuto",
+          "fr": "Il m'a demandé si j'avais besoin d'aide"
+        },
+        {
+          "it": "Si tratta di una storia di amicizia",
+          "fr": "Il s'agit d'une histoire d'amitié"
+        },
+        {
+          "it": "Il personaggio principale cerca di aiutare un amico",
+          "fr": "Le personnage principal essaie d'aider un ami"
+        },
+        {
+          "it": "Il prossimo anno seguirò un corso di italiano",
+          "fr": "L'année prochaine, je suivrai un cours d'italien"
+        },
+        {
+          "it": "Mi piacerebbe riuscire a parlare con più sicurezza",
+          "fr": "J'aimerais réussir à parler avec plus d'assurance"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B1-012-01",
+      "niveau": "B1",
+      "apres": "B1-012",
+      "titre": "Intonation des conseils",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "pena",
+          "fr": "peine"
+        },
+        {
+          "it": "penna",
+          "fr": "stylo"
+        },
+        {
+          "it": "Secondo me, imparare una lingua richiede tempo",
+          "fr": "À mon avis, apprendre une langue demande du temps"
+        },
+        {
+          "it": "È utile esercitarsi ogni giorno perché aiuta a ricordare",
+          "fr": "Il est utile de s'exercer chaque jour parce que cela aide à mémoriser"
+        },
+        {
+          "it": "Preferirei viaggiare in treno piuttosto che in macchina",
+          "fr": "Je préférerais voyager en train plutôt qu'en voiture"
+        },
+        {
+          "it": "Sceglierei un albergo più vicino al centro",
+          "fr": "Je choisirais un hôtel plus proche du centre"
+        },
+        {
+          "it": "Dovresti fare una pausa prima di continuare",
+          "fr": "Tu devrais faire une pause avant de continuer"
+        },
+        {
+          "it": "Potresti cominciare con un esercizio più semplice",
+          "fr": "Tu pourrais commencer par un exercice plus simple"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pena",
+            "penna"
+          ],
+          "fr": [
+            "peine",
+            "stylo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-015-01",
+      "niveau": "B1",
+      "apres": "B1-015",
+      "titre": "Consonnes doubles dans la parole continue",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "sete",
+          "fr": "soif"
+        },
+        {
+          "it": "sette",
+          "fr": "sept"
+        },
+        {
+          "it": "Se domani piove, resteremo a casa",
+          "fr": "S'il pleut demain, nous resterons chez nous"
+        },
+        {
+          "it": "Se hai tempo, possiamo andare al mercato",
+          "fr": "Si tu as le temps, nous pouvons aller au marché"
+        },
+        {
+          "it": "È possibile che il negozio sia chiuso",
+          "fr": "Il est possible que le magasin soit fermé"
+        },
+        {
+          "it": "Dubito che abbiano ancora posto",
+          "fr": "Je doute qu'ils aient encore de la place"
+        },
+        {
+          "it": "Spero che tu trovi un lavoro interessante",
+          "fr": "J'espère que tu trouveras un travail intéressant"
+        },
+        {
+          "it": "Voglio che i ragazzi imparino a lavorare insieme",
+          "fr": "Je veux que les jeunes apprennent à travailler ensemble"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "sete",
+            "sette"
+          ],
+          "fr": [
+            "soif",
+            "sept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-018-01",
+      "niveau": "B1",
+      "apres": "B1-018",
+      "titre": "Pause et accentuation des arguments",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "È importante che tu rispetti gli orari",
+          "fr": "Il est important que tu respectes les horaires"
+        },
+        {
+          "it": "Bisogna che tutti partecipino alla riunione",
+          "fr": "Il faut que tout le monde participe à la réunion"
+        },
+        {
+          "it": "Penso che questa soluzione possa funzionare",
+          "fr": "Je pense que cette solution peut fonctionner"
+        },
+        {
+          "it": "Non credo che faccia risparmiare tempo",
+          "fr": "Je ne crois pas que cela fasse gagner du temps"
+        },
+        {
+          "it": "Da una parte è comodo, dall'altra costa di più",
+          "fr": "D'un côté c'est pratique, de l'autre cela coûte plus cher"
+        },
+        {
+          "it": "Il treno è economico, tuttavia il viaggio è lungo",
+          "fr": "Le train est économique, cependant le voyage est long"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B1-021-01",
+      "niveau": "B1",
+      "apres": "B1-021",
+      "titre": "Précision des sons dans les explications",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "copia",
+          "fr": "copie"
+        },
+        {
+          "it": "coppia",
+          "fr": "couple"
+        },
+        {
+          "it": "Vorrei spostare la prenotazione a venerdì",
+          "fr": "Je voudrais déplacer la réservation à vendredi"
+        },
+        {
+          "it": "Potrebbe confermarmi la disponibilità per due persone?",
+          "fr": "Pourriez-vous me confirmer la disponibilité pour deux personnes ?"
+        },
+        {
+          "it": "La camera non corrisponde alla descrizione",
+          "fr": "La chambre ne correspond pas à la description"
+        },
+        {
+          "it": "Anche se ho pagato in anticipo, la prenotazione non risulta",
+          "fr": "Même si j'ai payé à l'avance, la réservation n'apparaît pas"
+        },
+        {
+          "it": "Il riscaldamento non funziona da ieri",
+          "fr": "Le chauffage ne fonctionne plus depuis hier"
+        },
+        {
+          "it": "Qui si entra solo con la chiave",
+          "fr": "Ici, on entre uniquement avec la clé"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "copia",
+            "coppia"
+          ],
+          "fr": [
+            "copie",
+            "couple"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-027-01",
+      "niveau": "B1",
+      "apres": "B1-027",
+      "titre": "Intonation et rythme en situation imprévue",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "caro",
+          "fr": "cher"
+        },
+        {
+          "it": "carro",
+          "fr": "charrette"
+        },
+        {
+          "it": "Potrebbe farmi un piccolo sconto?",
+          "fr": "Pourriez-vous me faire une petite réduction ?"
+        },
+        {
+          "it": "Il secondo preventivo è più conveniente del primo",
+          "fr": "Le deuxième devis est plus avantageux que le premier"
+        },
+        {
+          "it": "Il modulo deve essere firmato in fondo",
+          "fr": "Le formulaire doit être signé en bas"
+        },
+        {
+          "it": "La richiesta viene inviata per posta",
+          "fr": "La demande est envoyée par courrier"
+        },
+        {
+          "it": "Avevamo prenotato il treno, ma c'è stato uno sciopero",
+          "fr": "Nous avions réservé le train, mais il y a eu une grève"
+        },
+        {
+          "it": "Ho smarrito il portafoglio durante il viaggio",
+          "fr": "J'ai perdu mon portefeuille pendant le voyage"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "caro",
+            "carro"
+          ],
+          "fr": [
+            "cher",
+            "charrette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B1-030-01",
+      "niveau": "B1",
+      "apres": "B1-030",
+      "titre": "Accent tonique des mots longs",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "tecnologia",
+          "fr": "technologie"
+        },
+        {
+          "it": "inquinamento",
+          "fr": "pollution"
+        },
+        {
+          "it": "applicazione",
+          "fr": "application"
+        },
+        {
+          "it": "Secondo il giornale, la mostra aprirà domani",
+          "fr": "Selon le journal, l'exposition ouvrira demain"
+        },
+        {
+          "it": "Il sindaco ha dichiarato che i lavori erano quasi finiti",
+          "fr": "Le maire a déclaré que les travaux étaient presque terminés"
+        },
+        {
+          "it": "Sto aggiornando l'applicazione",
+          "fr": "Je suis en train de mettre à jour l'application"
+        },
+        {
+          "it": "La connessione sta diventando più stabile",
+          "fr": "La connexion devient plus stable"
+        },
+        {
+          "it": "Cerco di ridurre il consumo di energia per risparmiare",
+          "fr": "J'essaie de réduire ma consommation d'énergie pour faire des économies"
+        },
+        {
+          "it": "Dato che abito vicino al lavoro, vado spesso a piedi",
+          "fr": "Comme j'habite près du travail, j'y vais souvent à pied"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B1-033-01",
+      "niveau": "B1",
+      "apres": "B1-033",
+      "titre": "Gli, gn et sc dans un discours naturel",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "La famiglia sceglie un itinerario in montagna",
+          "fr": "La famille choisit un itinéraire en montagne"
+        },
+        {
+          "it": "Il biglietto per il museo si compra all’ingresso",
+          "fr": "Le billet du musée s’achète à l’entrée"
+        },
+        {
+          "it": "Si possono assaggiare gli gnocchi e il pesce",
+          "fr": "On peut goûter les gnocchis et le poisson"
+        },
+        {
+          "it": "Mi alleno regolarmente per migliorare la resistenza",
+          "fr": "Je m'entraîne régulièrement pour améliorer mon endurance"
+        },
+        {
+          "it": "Organizzo le sedute affinché ci sia tempo per recuperare",
+          "fr": "J'organise les séances afin qu'il y ait du temps pour récupérer"
+        },
+        {
+          "it": "Si prepara la pasta con pochi ingredienti",
+          "fr": "On prépare les pâtes avec peu d'ingrédients"
+        },
+        {
+          "it": "Si tagliano le verdure a pezzetti",
+          "fr": "On coupe les légumes en petits morceaux"
+        },
+        {
+          "it": "Firenze è una città che offre molto agli amanti dell'arte",
+          "fr": "Florence est une ville qui offre beaucoup aux amateurs d'art"
+        },
+        {
+          "it": "Il museo di cui ti ho parlato si trova in centro",
+          "fr": "Le musée dont je t'ai parlé se trouve au centre-ville"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B1-039-01",
+      "niveau": "B1",
+      "apres": "B1-039",
+      "titre": "Lecture expressive et découpage syntaxique",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "L'annuncio dice che il treno partirà dal binario quattro",
+          "fr": "L'annonce indique que le train partira de la voie quatre"
+        },
+        {
+          "it": "La partenza è stata rinviata di mezz'ora",
+          "fr": "Le départ a été retardé d'une demi-heure"
+        },
+        {
+          "it": "L'intervistata racconta che ha cambiato lavoro due anni fa",
+          "fr": "La personne interrogée raconte qu'elle a changé de travail il y a deux ans"
+        },
+        {
+          "it": "Dice di aver seguito un corso di formazione",
+          "fr": "Elle dit avoir suivi une formation"
+        },
+        {
+          "it": "L'articolo parla delle abitudini di viaggio",
+          "fr": "L'article traite des habitudes de voyage"
+        },
+        {
+          "it": "Il primo paragrafo presenta il problema",
+          "fr": "Le premier paragraphe présente le problème"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B1-045-01",
+      "niveau": "B1",
+      "apres": "B1-045",
+      "titre": "Intelligibilité et fluidité générale",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle, les accents et les consonnes doubles. Répétez sans précipitation, puis à vitesse normale. Le score mesure la transcription, non la qualité acoustique.",
+      "vitesse_initiale": 0.85,
+      "vitesse_finale": 1,
+      "segments": [
+        {
+          "it": "pala",
+          "fr": "pelle"
+        },
+        {
+          "it": "palla",
+          "fr": "balle"
+        },
+        {
+          "it": "Preferisco il treno: infatti posso leggere durante il viaggio",
+          "fr": "Je préfère le train : en effet, je peux lire pendant le trajet"
+        },
+        {
+          "it": "Nonostante il costo, questa soluzione mi sembra utile",
+          "fr": "Malgré le coût, cette solution me paraît utile"
+        },
+        {
+          "it": "Che cosa intende esattamente?",
+          "fr": "Que voulez-vous dire exactement ?"
+        },
+        {
+          "it": "Potrebbe riformulare la domanda, per favore?",
+          "fr": "Pourriez-vous reformuler la question, s'il vous plaît ?"
+        },
+        {
+          "it": "Avevamo organizzato tutto, ma abbiamo dovuto cambiare programma",
+          "fr": "Nous avions tout organisé, mais nous avons dû changer de programme"
+        },
+        {
+          "it": "Secondo me, sarebbe meglio trovare un compromesso",
+          "fr": "À mon avis, il vaudrait mieux trouver un compromis"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pala",
+            "palla"
+          ],
+          "fr": [
+            "pelle",
+            "balle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B2-005-01",
+      "niveau": "B2",
+      "apres": "B2-005",
+      "titre": "Rythme et intonation — Concordance et choix du mode",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Mi dispiace che tu non abbia ricevuto l'invito",
+          "fr": "Je regrette que tu n'aies pas reçu l'invitation"
+        },
+        {
+          "it": "Non sapevo che avessero già firmato il contratto",
+          "fr": "Je ne savais pas qu'ils avaient déjà signé le contrat"
+        },
+        {
+          "it": "Sospetto che abbiano frainteso le istruzioni",
+          "fr": "Je soupçonne qu'ils ont mal compris les instructions"
+        },
+        {
+          "it": "Pensavo che avesse avvisato tutti prima di partire",
+          "fr": "Je pensais qu'il avait prévenu tout le monde avant de partir"
+        },
+        {
+          "it": "È evidente che la situazione è cambiata",
+          "fr": "Il est évident que la situation a changé"
+        },
+        {
+          "it": "Dubito che la notizia sia attendibile",
+          "fr": "Je doute que l'information soit fiable"
+        },
+        {
+          "it": "Sono sicuro che abbiamo rispettato la scadenza",
+          "fr": "Je suis certain que nous avons respecté l'échéance"
+        },
+        {
+          "it": "Non ero sicuro che avessero ricevuto il documento",
+          "fr": "Je n'étais pas certain qu'ils aient reçu le document"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-008-01",
+      "niveau": "B2",
+      "apres": "B2-008",
+      "titre": "Rythme et intonation — Irréel du passé et condition mixte",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "pala",
+          "fr": "pelle"
+        },
+        {
+          "it": "palla",
+          "fr": "balle"
+        },
+        {
+          "it": "Se avessi più esperienza, mi candiderei",
+          "fr": "Si j'avais plus d'expérience, je poserais ma candidature"
+        },
+        {
+          "it": "Se fossimo d'accordo, potremmo procedere subito",
+          "fr": "Si nous étions d'accord, nous pourrions avancer immédiatement"
+        },
+        {
+          "it": "Se avessi più tempo, imparerei un'altra lingua",
+          "fr": "Si j'avais plus de temps, j'apprendrais une autre langue"
+        },
+        {
+          "it": "Se fossi responsabile, darei maggiore autonomia al gruppo",
+          "fr": "Si j'étais responsable, je donnerais davantage d'autonomie à l'équipe"
+        },
+        {
+          "it": "Se mi avessi avvertito, sarei venuto prima",
+          "fr": "Si tu m'avais prévenu, je serais venu plus tôt"
+        },
+        {
+          "it": "Avremmo evitato l'errore se avessimo controllato i dati",
+          "fr": "Nous aurions évité l'erreur si nous avions vérifié les données"
+        },
+        {
+          "it": "Se avessimo avuto più informazioni, avremmo scelto diversamente",
+          "fr": "Si nous avions eu plus d'informations, nous aurions choisi autrement"
+        },
+        {
+          "it": "Se avessi prenotato ieri, oggi sarei più tranquillo",
+          "fr": "Si j'avais réservé hier, aujourd'hui je serais plus tranquille"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "pala",
+            "palla"
+          ],
+          "fr": [
+            "pelle",
+            "balle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B2-010-01",
+      "niveau": "B2",
+      "apres": "B2-010",
+      "titre": "Rythme et intonation — But, conséquence et conditions",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Benché sia costoso, il progetto merita attenzione",
+          "fr": "Bien qu'il soit coûteux, le projet mérite notre attention"
+        },
+        {
+          "it": "Nonostante le difficoltà, siamo riusciti a concludere",
+          "fr": "Malgré les difficultés, nous avons réussi à conclure"
+        },
+        {
+          "it": "Pur riconoscendo i rischi, ritengo che valga la pena tentare",
+          "fr": "Tout en reconnaissant les risques, j'estime que cela vaut la peine d'essayer"
+        },
+        {
+          "it": "Sebbene il metodo sia efficace, richiede molto tempo",
+          "fr": "Bien que la méthode soit efficace, elle exige beaucoup de temps"
+        },
+        {
+          "it": "Ti spiego il procedimento affinché tu possa ripeterlo",
+          "fr": "Je t'explique la démarche afin que tu puisses la reproduire"
+        },
+        {
+          "it": "Era così stanco che si addormentò subito",
+          "fr": "Il était si fatigué qu'il s'endormit immédiatement"
+        },
+        {
+          "it": "Preparo un riepilogo perché tutti possano seguire il dibattito",
+          "fr": "Je prépare un récapitulatif pour que tout le monde puisse suivre le débat"
+        },
+        {
+          "it": "Accetterei a condizione che i costi fossero chiari",
+          "fr": "J'accepterais à condition que les coûts soient clairs"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-015-01",
+      "niveau": "B2",
+      "apres": "B2-015",
+      "titre": "Rythme et intonation — Si impersonnel et passivant",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Il regolamento è stato modificato di recente",
+          "fr": "Le règlement a été modifié récemment"
+        },
+        {
+          "it": "I candidati verranno informati per iscritto",
+          "fr": "Les candidats seront informés par écrit"
+        },
+        {
+          "it": "Le richieste vengono esaminate in ordine di arrivo",
+          "fr": "Les demandes sont examinées dans l'ordre d'arrivée"
+        },
+        {
+          "it": "Il documento è stato restituito perché mancava una firma",
+          "fr": "Le document a été renvoyé parce qu'il manquait une signature"
+        },
+        {
+          "it": "In questa sala si parla a bassa voce",
+          "fr": "Dans cette salle, on parle à voix basse"
+        },
+        {
+          "it": "Si prevedono ulteriori controlli",
+          "fr": "Des contrôles supplémentaires sont prévus"
+        },
+        {
+          "it": "Si valutano le offerte in base alla qualità e al prezzo",
+          "fr": "On évalue les offres selon la qualité et le prix"
+        },
+        {
+          "it": "Ci si comporta con rispetto anche quando non si è d'accordo",
+          "fr": "On se comporte avec respect même lorsqu'on n'est pas d'accord"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-020-01",
+      "niveau": "B2",
+      "apres": "B2-020",
+      "titre": "Rythme et intonation — Reformuler et synthétiser",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Poiché mancano alcuni dati, è prematuro decidere",
+          "fr": "Puisqu'il manque certaines données, il est prématuré de décider"
+        },
+        {
+          "it": "Il piano è ambizioso; tuttavia, le risorse sono limitate",
+          "fr": "Le plan est ambitieux ; toutefois, les ressources sont limitées"
+        },
+        {
+          "it": "I risultati sono coerenti; pertanto, possiamo proseguire",
+          "fr": "Les résultats sont cohérents ; par conséquent, nous pouvons poursuivre"
+        },
+        {
+          "it": "Inoltre, la proposta ridurrebbe i tempi di attesa",
+          "fr": "En outre, la proposition réduirait les délais d'attente"
+        },
+        {
+          "it": "Per quanto riguarda i costi, occorre un'ulteriore verifica",
+          "fr": "En ce qui concerne les coûts, une vérification supplémentaire est nécessaire"
+        },
+        {
+          "it": "A scanso di equivoci, non stiamo annullando il progetto",
+          "fr": "Pour éviter tout malentendu, nous n'annulons pas le projet"
+        },
+        {
+          "it": "In sostanza, il nodo centrale è la mancanza di tempo",
+          "fr": "En substance, le problème central est le manque de temps"
+        },
+        {
+          "it": "In altre parole, proponiamo di procedere per tappe",
+          "fr": "En d'autres termes, nous proposons de procéder par étapes"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-023-01",
+      "niveau": "B2",
+      "apres": "B2-023",
+      "titre": "Rythme et intonation — Contredire sans brusquer",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "sete",
+          "fr": "soif"
+        },
+        {
+          "it": "sette",
+          "fr": "sept"
+        },
+        {
+          "it": "Un singolo caso non basta a dimostrare una tendenza",
+          "fr": "Un seul cas ne suffit pas à démontrer une tendance"
+        },
+        {
+          "it": "Questa osservazione va interpretata con cautela",
+          "fr": "Cette observation doit être interprétée avec prudence"
+        },
+        {
+          "it": "Servirebbe un campione più ampio per verificare l'ipotesi",
+          "fr": "Il faudrait un échantillon plus large pour vérifier l'hypothèse"
+        },
+        {
+          "it": "A titolo di esempio, consideriamo il caso di una piccola impresa",
+          "fr": "À titre d'exemple, considérons le cas d'une petite entreprise"
+        },
+        {
+          "it": "Non è questo il punto su cui siamo in disaccordo",
+          "fr": "Ce n'est pas sur ce point que nous sommes en désaccord"
+        },
+        {
+          "it": "Capisco la tua posizione, ma ne vedo anche i limiti",
+          "fr": "Je comprends ta position, mais j'en vois aussi les limites"
+        },
+        {
+          "it": "Non condivido del tutto questa interpretazione",
+          "fr": "Je ne partage pas entièrement cette interprétation"
+        },
+        {
+          "it": "Forse sarebbe più preciso parlare di una riduzione, non di un risparmio",
+          "fr": "Il serait peut-être plus précis de parler d'une réduction, et non d'une économie"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "sete",
+            "sette"
+          ],
+          "fr": [
+            "soif",
+            "sept"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B2-025-01",
+      "niveau": "B2",
+      "apres": "B2-025",
+      "titre": "Rythme et intonation — Organiser une prise de parole",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Non possiamo rinunciare a tutte le garanzie",
+          "fr": "Nous ne pouvons pas renoncer à toutes les garanties"
+        },
+        {
+          "it": "Saremmo disposti a rivedere il prezzo entro certi limiti",
+          "fr": "Nous serions disposés à revoir le prix dans certaines limites"
+        },
+        {
+          "it": "Potrei accettare una consegna più tarda se mi garantiste la qualità",
+          "fr": "Je pourrais accepter une livraison plus tardive si vous me garantissiez la qualité"
+        },
+        {
+          "it": "Proporrei di fissare un termine intermedio",
+          "fr": "Je proposerais de fixer une échéance intermédiaire"
+        },
+        {
+          "it": "Prima di entrare nel merito, vorrei chiarire l'obiettivo",
+          "fr": "Avant d'entrer dans le vif du sujet, je voudrais clarifier l'objectif"
+        },
+        {
+          "it": "Passiamo ora alle possibili alternative",
+          "fr": "Passons maintenant aux alternatives possibles"
+        },
+        {
+          "it": "Affronterò prima i vantaggi, poi i principali rischi",
+          "fr": "J'aborderai d'abord les avantages, puis les principaux risques"
+        },
+        {
+          "it": "Per concludere, non esiste una soluzione adatta a tutti",
+          "fr": "Pour conclure, il n'existe pas de solution adaptée à tous"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-030-01",
+      "niveau": "B2",
+      "apres": "B2-030",
+      "titre": "Rythme et intonation — Correspondance formelle",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Mi sono occupato della gestione dei rapporti con i clienti",
+          "fr": "Je me suis occupé de la gestion des relations avec les clients"
+        },
+        {
+          "it": "Ho imparato a coordinare persone con esigenze diverse",
+          "fr": "J'ai appris à coordonner des personnes ayant des besoins différents"
+        },
+        {
+          "it": "Ritengo pertinente la mia esperienza nella gestione dei progetti",
+          "fr": "J'estime pertinente mon expérience dans la gestion de projets"
+        },
+        {
+          "it": "Abbiamo ridotto i ritardi migliorando l'organizzazione del lavoro",
+          "fr": "Nous avons réduit les retards en améliorant l'organisation du travail"
+        },
+        {
+          "it": "Gentile dottoressa, Le scrivo in merito alla Sua richiesta",
+          "fr": "Madame, je vous écris au sujet de votre demande"
+        },
+        {
+          "it": "In allegato trova il riepilogo delle condizioni concordate",
+          "fr": "Vous trouverez en pièce jointe le récapitulatif des conditions convenues"
+        },
+        {
+          "it": "Le sarei grato se potesse inviarmi una copia del documento",
+          "fr": "Je vous serais reconnaissant si vous pouviez m'envoyer une copie du document"
+        },
+        {
+          "it": "In attesa di un riscontro, porgo cordiali saluti",
+          "fr": "Dans l'attente de votre réponse, je vous adresse mes salutations distinguées"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-035-01",
+      "niveau": "B2",
+      "apres": "B2-035",
+      "titre": "Rythme et intonation — Actualité et vérification des sources",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Il dolore si è accentuato negli ultimi giorni",
+          "fr": "La douleur s'est accentuée ces derniers jours"
+        },
+        {
+          "it": "Non so se i due sintomi siano collegati",
+          "fr": "Je ne sais pas si les deux symptômes sont liés"
+        },
+        {
+          "it": "Avverto questo fastidio da circa una settimana",
+          "fr": "Je ressens cette gêne depuis environ une semaine"
+        },
+        {
+          "it": "Vorrei capire a che cosa serve questo accertamento",
+          "fr": "Je voudrais comprendre à quoi sert cet examen"
+        },
+        {
+          "it": "La notizia non è stata ancora confermata",
+          "fr": "L'information n'a pas encore été confirmée"
+        },
+        {
+          "it": "Il giornale precisa che si tratta di una stima",
+          "fr": "Le journal précise qu'il s'agit d'une estimation"
+        },
+        {
+          "it": "Stando al comunicato, l'incontro sarebbe stato rinviato",
+          "fr": "D'après le communiqué, la rencontre aurait été reportée"
+        },
+        {
+          "it": "Prima di condividerla, controllerei la fonte originale",
+          "fr": "Avant de la partager, je vérifierais la source originale"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-038-01",
+      "niveau": "B2",
+      "apres": "B2-038",
+      "titre": "Rythme et intonation — Intelligence artificielle et esprit critique",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "nono",
+          "fr": "neuvième"
+        },
+        {
+          "it": "nonno",
+          "fr": "grand-père"
+        },
+        {
+          "it": "Non tutti i dati raccolti sono necessari al servizio",
+          "fr": "Toutes les données collectées ne sont pas nécessaires au service"
+        },
+        {
+          "it": "È opportuno verificare a chi vengono trasmesse le informazioni",
+          "fr": "Il convient de vérifier à qui les informations sont transmises"
+        },
+        {
+          "it": "Il rischio è che i dati vengano usati per finalità diverse",
+          "fr": "Le risque est que les données soient utilisées à d'autres fins"
+        },
+        {
+          "it": "Cercherei un equilibrio tra comodità e tutela della riservatezza",
+          "fr": "Je chercherais un équilibre entre commodité et protection de la vie privée"
+        },
+        {
+          "it": "Non è detto che una risposta plausibile sia corretta",
+          "fr": "Il n'est pas certain qu'une réponse plausible soit correcte"
+        },
+        {
+          "it": "Il risultato dipende anche dalla qualità delle informazioni fornite",
+          "fr": "Le résultat dépend également de la qualité des informations fournies"
+        },
+        {
+          "it": "L'automazione può far risparmiare tempo nelle attività ripetitive",
+          "fr": "L'automatisation peut faire gagner du temps dans les activités répétitives"
+        },
+        {
+          "it": "Verificherei le informazioni prima di usarle per una decisione importante",
+          "fr": "Je vérifierais les informations avant de les utiliser pour une décision importante"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "nono",
+            "nonno"
+          ],
+          "fr": [
+            "neuvième",
+            "grand-père"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B2-040-01",
+      "niveau": "B2",
+      "apres": "B2-040",
+      "titre": "Rythme et intonation — Ville, mobilité et politiques publiques",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "La potenza disponibile non coincide con l'energia accumulata",
+          "fr": "La puissance disponible ne correspond pas à l'énergie stockée"
+        },
+        {
+          "it": "La produzione varia in funzione delle condizioni meteorologiche",
+          "fr": "La production varie en fonction des conditions météorologiques"
+        },
+        {
+          "it": "L'autonomia dipende dalla capacità di accumulo e dai consumi",
+          "fr": "L'autonomie dépend de la capacité de stockage et de la consommation"
+        },
+        {
+          "it": "Darei la priorità alla riduzione dei consumi evitabili",
+          "fr": "Je donnerais la priorité à la réduction de la consommation évitable"
+        },
+        {
+          "it": "Un servizio frequente renderebbe il trasporto pubblico più attraente",
+          "fr": "Un service fréquent rendrait les transports en commun plus attractifs"
+        },
+        {
+          "it": "Non basta limitare il traffico se mancano alternative praticabili",
+          "fr": "Il ne suffit pas de limiter la circulation s'il manque des alternatives viables"
+        },
+        {
+          "it": "Il piano dovrebbe migliorare l'accessibilità senza penalizzare i residenti",
+          "fr": "Le plan devrait améliorer l'accessibilité sans pénaliser les habitants"
+        },
+        {
+          "it": "Temo che alcune persone incontrino maggiori difficoltà negli spostamenti",
+          "fr": "Je crains que certaines personnes rencontrent davantage de difficultés dans leurs déplacements"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-045-01",
+      "niveau": "B2",
+      "apres": "B2-045",
+      "titre": "Rythme et intonation — Sport, préparation et performance",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Man mano che progredisco, aumento la complessità dei testi",
+          "fr": "À mesure que je progresse, j'augmente la complexité des textes"
+        },
+        {
+          "it": "La ripetizione è utile purché non diventi puramente meccanica",
+          "fr": "La répétition est utile à condition de ne pas devenir purement mécanique"
+        },
+        {
+          "it": "Preferisco alternare lo studio delle regole alla pratica concreta",
+          "fr": "Je préfère alterner l'étude des règles et la pratique concrète"
+        },
+        {
+          "it": "Cerco di capire la causa dell'errore prima di ripetere l'esercizio",
+          "fr": "J'essaie de comprendre la cause de l'erreur avant de refaire l'exercice"
+        },
+        {
+          "it": "Una prestazione isolata non riflette necessariamente il livello abituale",
+          "fr": "Une performance isolée ne reflète pas nécessairement le niveau habituel"
+        },
+        {
+          "it": "Il recupero fa parte della preparazione",
+          "fr": "La récupération fait partie de la préparation"
+        },
+        {
+          "it": "Il risultato è incoraggiante, ma va inserito nel suo contesto",
+          "fr": "Le résultat est encourageant, mais doit être replacé dans son contexte"
+        },
+        {
+          "it": "Confronterei prove svolte in condizioni simili",
+          "fr": "Je comparerais des tests effectués dans des conditions similaires"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-050-01",
+      "niveau": "B2",
+      "apres": "B2-050",
+      "titre": "Rythme et intonation — Registre familier et soutenu",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Il modo di parlare cambia in base al contesto e alla provenienza",
+          "fr": "La façon de parler change selon le contexte et l'origine"
+        },
+        {
+          "it": "Una forma colloquiale non è necessariamente adatta a una lettera formale",
+          "fr": "Une forme familière n'est pas nécessairement adaptée à une lettre formelle"
+        },
+        {
+          "it": "Chiedo di ripetere senza dare per scontato che l'altra persona sbagli",
+          "fr": "Je demande de répéter sans présumer que l'autre personne se trompe"
+        },
+        {
+          "it": "Le varietà regionali fanno parte della ricchezza linguistica",
+          "fr": "Les variétés régionales font partie de la richesse linguistique"
+        },
+        {
+          "it": "Si prega di confermare la propria presenza",
+          "fr": "Merci de bien vouloir confirmer votre présence"
+        },
+        {
+          "it": "Mi scusi, potrebbe dedicarmi qualche minuto?",
+          "fr": "Excusez-moi, pourriez-vous m'accorder quelques minutes ?"
+        },
+        {
+          "it": "Le andrebbe di partecipare all'incontro di venerdì?",
+          "fr": "Vous plairait-il de participer à la rencontre de vendredi ?"
+        },
+        {
+          "it": "Ti dispiace darmi una mano?",
+          "fr": "Cela te dérange de me donner un coup de main ?"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-053-01",
+      "niveau": "B2",
+      "apres": "B2-053",
+      "titre": "Rythme et intonation — Gérer un malentendu interpersonnel",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "caro",
+          "fr": "cher"
+        },
+        {
+          "it": "carro",
+          "fr": "charrette"
+        },
+        {
+          "it": "Se ne sono andati senza salutare",
+          "fr": "Ils sont partis sans dire au revoir"
+        },
+        {
+          "it": "Non prendertela: era solo un'osservazione",
+          "fr": "Ne le prends pas mal : ce n'était qu'une remarque"
+        },
+        {
+          "it": "Me la sono cavata grazie all'aiuto dei colleghi",
+          "fr": "Je m'en suis sorti grâce à l'aide des collègues"
+        },
+        {
+          "it": "Cerco di non prendermela e di capire che cosa posso migliorare",
+          "fr": "J'essaie de ne pas me vexer et de comprendre ce que je peux améliorer"
+        },
+        {
+          "it": "Mi rendo conto che le mie parole potevano essere fraintese",
+          "fr": "Je me rends compte que mes paroles pouvaient être mal interprétées"
+        },
+        {
+          "it": "Non intendevo mettere in discussione la tua competenza",
+          "fr": "Je ne voulais pas remettre en question ta compétence"
+        },
+        {
+          "it": "Quello che volevo dire era che ci mancavano alcune informazioni",
+          "fr": "Ce que je voulais dire, c'est qu'il nous manquait certaines informations"
+        },
+        {
+          "it": "Vorrei che ne parlassimo con calma prima di trarre conclusioni",
+          "fr": "J'aimerais que nous en parlions calmement avant de tirer des conclusions"
+        }
+      ],
+      "paires_minimales": [
+        {
+          "it": [
+            "caro",
+            "carro"
+          ],
+          "fr": [
+            "cher",
+            "charrette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SH-B2-055-01",
+      "niveau": "B2",
+      "apres": "B2-055",
+      "titre": "Rythme et intonation — Décrire un processus et donner des instructions",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Ti riferisco solo ciò che è stato confermato",
+          "fr": "Je te rapporte uniquement ce qui a été confirmé"
+        },
+        {
+          "it": "Cerchiamo di distinguere i fatti dalle interpretazioni",
+          "fr": "Essayons de distinguer les faits des interprétations"
+        },
+        {
+          "it": "In breve, occorre presentare la richiesta entro venerdì",
+          "fr": "En bref, il faut présenter la demande d'ici vendredi"
+        },
+        {
+          "it": "Resta da chiarire se sia necessario un appuntamento",
+          "fr": "Il reste à clarifier si un rendez-vous est nécessaire"
+        },
+        {
+          "it": "Prima di iniziare, assicuratevi di avere tutto il materiale",
+          "fr": "Avant de commencer, assurez-vous d'avoir tout le matériel"
+        },
+        {
+          "it": "Una volta completata la verifica, si può procedere alla configurazione",
+          "fr": "Une fois la vérification terminée, on peut procéder à la configuration"
+        },
+        {
+          "it": "Il passaggio successivo consiste nel salvare una copia dei dati",
+          "fr": "L'étape suivante consiste à sauvegarder une copie des données"
+        },
+        {
+          "it": "Verifico che il sistema abbia registrato correttamente le modifiche",
+          "fr": "Je vérifie que le système a correctement enregistré les modifications"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-B2-060-01",
+      "niveau": "B2",
+      "apres": "B2-060",
+      "titre": "Rythme et intonation — Synthèse B2 : défendre et adapter un point de vue",
+      "mode": "vocal",
+      "consigne_fr": "Écoutez les groupes de souffle et le rythme. Répétez à vitesse réduite puis normale, sans sacrifier la clarté. Le score mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.9,
+      "vitesse_finale": 1.05,
+      "segments": [
+        {
+          "it": "Mi permetta di aggiungere una breve considerazione",
+          "fr": "Permettez-moi d'ajouter une brève observation"
+        },
+        {
+          "it": "Se non ho frainteso, la sua obiezione riguarda i tempi",
+          "fr": "Si je n'ai pas mal compris, votre objection concerne les délais"
+        },
+        {
+          "it": "Posso intervenire su quest'ultimo punto?",
+          "fr": "Puis-je intervenir sur ce dernier point ?"
+        },
+        {
+          "it": "Mi fermo qui e lascio la parola agli altri",
+          "fr": "Je m'arrête ici et laisse la parole aux autres"
+        },
+        {
+          "it": "Benché le esigenze siano diverse, esiste un terreno comune",
+          "fr": "Bien que les besoins soient différents, il existe un terrain d'entente"
+        },
+        {
+          "it": "Se avessimo valutato prima le alternative, avremmo evitato alcuni problemi",
+          "fr": "Si nous avions évalué les alternatives plus tôt, nous aurions évité certains problèmes"
+        },
+        {
+          "it": "Proporrei di chiarire gli obiettivi e confrontare le alternative in base a criteri condivisi",
+          "fr": "Je proposerais de clarifier les objectifs et de comparer les alternatives selon des critères communs"
+        },
+        {
+          "it": "Questa è la mia conclusione, ma sono disponibile a rivederla alla luce di nuovi elementi",
+          "fr": "Voilà ma conclusion, mais je suis disposé à la revoir à la lumière de nouveaux éléments"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-005-01",
+      "niveau": "C1",
+      "apres": "C1-005",
+      "titre": "Prosodie et groupes de sens — Subordonnées finales et conditionnelles",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Per quanto convincente sia la proposta, resta un'incognita",
+          "fr": "Aussi convaincante que soit la proposition, une inconnue demeure"
+        },
+        {
+          "it": "Benché il termine sia scaduto, si valuteranno eventuali deroghe",
+          "fr": "Bien que le délai soit expiré, d'éventuelles dérogations seront examinées"
+        },
+        {
+          "it": "Ammesso che i costi siano sostenibili, occorre comunque definire le priorità",
+          "fr": "À supposer que les coûts soient supportables, il faut néanmoins définir les priorités"
+        },
+        {
+          "it": "Non escluderei una deroga, purché non comprometta le garanzie",
+          "fr": "Je n'exclurais pas une dérogation, pourvu qu'elle ne compromette pas les garanties"
+        },
+        {
+          "it": "Affinché l'accordo abbia effetto, occorre sottoscriverlo",
+          "fr": "Pour que l'accord prenne effet, il faut le signer"
+        },
+        {
+          "it": "A meno che non emergano nuovi elementi, procederemo come previsto",
+          "fr": "À moins que de nouveaux éléments n'apparaissent, nous procéderons comme prévu"
+        },
+        {
+          "it": "Siamo disposti a collaborare a condizione che siano rispettati i termini",
+          "fr": "Nous sommes disposés à collaborer à condition que les délais soient respectés"
+        },
+        {
+          "it": "Provvederemo agli adempimenti necessari, purché le istruzioni siano chiare",
+          "fr": "Nous accomplirons les formalités nécessaires, pourvu que les instructions soient claires"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-008-01",
+      "niveau": "C1",
+      "apres": "C1-008",
+      "titre": "Prosodie et groupes de sens — Dislocation et reprise pronominale",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Tenendo conto dei rilievi, riformulerei il secondo punto",
+          "fr": "En tenant compte des observations, je reformulerais le deuxième point"
+        },
+        {
+          "it": "Avendo riscontrato un'incongruenza, ho chiesto un chiarimento",
+          "fr": "Ayant constaté une incohérence, j'ai demandé une clarification"
+        },
+        {
+          "it": "Il differimento della scadenza comporta una revisione del calendario",
+          "fr": "Le report de l'échéance entraîne une révision du calendrier"
+        },
+        {
+          "it": "Prima di deliberare, il consiglio intende acquisire ulteriori pareri",
+          "fr": "Avant de délibérer, le conseil entend recueillir d'autres avis"
+        },
+        {
+          "it": "Il conseguimento degli obiettivi dipende dalla continuità dell'intervento",
+          "fr": "L'atteinte des objectifs dépend de la continuité de l'intervention"
+        },
+        {
+          "it": "La revoca del provvedimento richiederebbe una motivazione esplicita",
+          "fr": "La révocation de la mesure exigerait une motivation explicite"
+        },
+        {
+          "it": "Di questo aspetto ne parleremo in separata sede",
+          "fr": "Nous parlerons de cet aspect séparément"
+        },
+        {
+          "it": "Le conseguenze le valuteremo soltanto dopo la sperimentazione",
+          "fr": "Les conséquences, nous ne les évaluerons qu'après l'expérimentation"
+        },
+        {
+          "it": "A quella domanda non so ancora rispondere",
+          "fr": "À cette question, je ne sais pas encore répondre"
+        },
+        {
+          "it": "Quel chiarimento gliel'ho già fornito per iscritto",
+          "fr": "Cette clarification, je la lui ai déjà fournie par écrit"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-010-01",
+      "niveau": "C1",
+      "apres": "C1-010",
+      "titre": "Prosodie et groupes de sens — Modalisation épistémique",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "È proprio questo dettaglio che cambia la prospettiva",
+          "fr": "C'est précisément ce détail qui change la perspective"
+        },
+        {
+          "it": "Non è il prezzo a preoccuparmi, bensì l'affidabilità",
+          "fr": "Ce n'est pas le prix qui m'inquiète, mais la fiabilité"
+        },
+        {
+          "it": "È sulla qualità del servizio che vorrei richiamare l'attenzione",
+          "fr": "C'est sur la qualité du service que je voudrais attirer l'attention"
+        },
+        {
+          "it": "Ciò che conta è che il criterio sia applicato in modo uniforme",
+          "fr": "Ce qui importe, c'est que le critère soit appliqué uniformément"
+        },
+        {
+          "it": "Secondo fonti non ancora verificate, l'intesa sarebbe imminente",
+          "fr": "Selon des sources non encore vérifiées, l'accord serait imminent"
+        },
+        {
+          "it": "È verosimile che il dato sia stato sottostimato",
+          "fr": "Il est vraisemblable que la donnée ait été sous-estimée"
+        },
+        {
+          "it": "Non disponiamo di riscontri sufficienti per avvalorare tale ipotesi",
+          "fr": "Nous ne disposons pas de confirmations suffisantes pour étayer cette hypothèse"
+        },
+        {
+          "it": "A quanto pare, il documento non sarebbe ancora definitivo",
+          "fr": "Apparemment, le document ne serait pas encore définitif"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-015-01",
+      "niveau": "C1",
+      "apres": "C1-015",
+      "titre": "Prosodie et groupes de sens — Connecteurs de concession et rectification",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Ti andrebbe di dare un'occhiata alla bozza?",
+          "fr": "Cela te dirait de jeter un coup d'œil au brouillon ?"
+        },
+        {
+          "it": "Le sarei grato se potesse esaminare la documentazione",
+          "fr": "Je vous serais reconnaissant de bien vouloir examiner la documentation"
+        },
+        {
+          "it": "Resto a disposizione per ogni eventuale chiarimento",
+          "fr": "Je reste à votre disposition pour toute clarification éventuelle"
+        },
+        {
+          "it": "La scelta del registro dipende dal rapporto con il destinatario",
+          "fr": "Le choix du registre dépend du rapport avec le destinataire"
+        },
+        {
+          "it": "Non si tratta di un rifiuto, anzi è un invito a precisare meglio",
+          "fr": "Il ne s'agit pas d'un refus, c'est au contraire une invitation à mieux préciser"
+        },
+        {
+          "it": "Il problema non è quantitativo, semmai organizzativo",
+          "fr": "Le problème n'est pas quantitatif, il est plutôt organisationnel"
+        },
+        {
+          "it": "Ciononostante, non rinuncerei a verificare la proposta",
+          "fr": "Malgré cela, je ne renoncerais pas à vérifier la proposition"
+        },
+        {
+          "it": "A ben vedere, le due posizioni non sono del tutto inconciliabili",
+          "fr": "À bien y regarder, les deux positions ne sont pas totalement inconciliables"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-020-01",
+      "niveau": "C1",
+      "apres": "C1-020",
+      "titre": "Prosodie et groupes de sens — Argumenter à partir de preuves",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Vorrei articolare il ragionamento in tre passaggi",
+          "fr": "Je voudrais structurer le raisonnement en trois étapes"
+        },
+        {
+          "it": "Prima di affrontare le obiezioni, occorre chiarire la premessa",
+          "fr": "Avant d'aborder les objections, il faut clarifier le préalable"
+        },
+        {
+          "it": "Vengo ora alle implicazioni pratiche della proposta",
+          "fr": "J'en viens maintenant aux implications pratiques de la proposition"
+        },
+        {
+          "it": "Per concludere, distinguerei le misure immediate da quelle strutturali",
+          "fr": "Pour conclure, je distinguerais les mesures immédiates des mesures structurelles"
+        },
+        {
+          "it": "I risultati sembrano corroborare l'ipotesi iniziale",
+          "fr": "Les résultats semblent corroborer l'hypothèse initiale"
+        },
+        {
+          "it": "Un caso isolato non basta a confutare una tendenza",
+          "fr": "Un cas isolé ne suffit pas à réfuter une tendance"
+        },
+        {
+          "it": "A sostegno della tesi citerei soltanto dati verificabili",
+          "fr": "À l'appui de la thèse, je ne citerais que des données vérifiables"
+        },
+        {
+          "it": "Occorre esplicitare i limiti metodologici prima di avanzare conclusioni",
+          "fr": "Il faut expliciter les limites méthodologiques avant de formuler des conclusions"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-023-01",
+      "niveau": "C1",
+      "apres": "C1-023",
+      "titre": "Prosodie et groupes de sens — Médiation d'un désaccord",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "La conclusione presuppone un nesso che resta da dimostrare",
+          "fr": "La conclusion suppose un lien qui reste à démontrer"
+        },
+        {
+          "it": "Accoglierei l'obiezione come uno stimolo a precisare la tesi",
+          "fr": "J'accueillerais l'objection comme une incitation à préciser la thèse"
+        },
+        {
+          "it": "Subordiniamo l'accettazione della proposta a una verifica dei costi",
+          "fr": "Nous subordonnons l'acceptation de la proposition à une vérification des coûts"
+        },
+        {
+          "it": "In cambio di una proroga, potremmo fornire garanzie aggiuntive",
+          "fr": "En échange d'une prolongation, nous pourrions fournir des garanties supplémentaires"
+        },
+        {
+          "it": "Non intendiamo rinunciare al requisito minimo di sicurezza",
+          "fr": "Nous n'entendons pas renoncer à l'exigence minimale de sécurité"
+        },
+        {
+          "it": "Fisserei una revisione dell'accordo tra sei mesi",
+          "fr": "Je fixerais une révision de l'accord dans six mois"
+        },
+        {
+          "it": "Se ho ben compreso, la vostra riserva riguarda la procedura",
+          "fr": "Si j'ai bien compris, votre réserve concerne la procédure"
+        },
+        {
+          "it": "Mi sembra che stiate attribuendo significati diversi allo stesso termine",
+          "fr": "Il me semble que vous attribuez des significations différentes au même terme"
+        },
+        {
+          "it": "Potremmo distinguere gli interessi comuni dalle richieste specifiche",
+          "fr": "Nous pourrions distinguer les intérêts communs des demandes spécifiques"
+        },
+        {
+          "it": "Prima di proporre una soluzione, vorrei accertarmi di aver capito entrambe le parti",
+          "fr": "Avant de proposer une solution, je voudrais m'assurer d'avoir compris les deux parties"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-025-01",
+      "niveau": "C1",
+      "apres": "C1-025",
+      "titre": "Prosodie et groupes de sens — Rapport d'activité et indicateurs",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Mi consenta di riprendere il filo del discorso",
+          "fr": "Permettez-moi de reprendre le fil du discours"
+        },
+        {
+          "it": "Vorrei tornare brevemente al punto sollevato in precedenza",
+          "fr": "Je voudrais revenir brièvement au point soulevé précédemment"
+        },
+        {
+          "it": "Senza interrompere il suo ragionamento, aggiungerei una precisazione",
+          "fr": "Sans interrompre votre raisonnement, j'ajouterais une précision"
+        },
+        {
+          "it": "Le cedo volentieri la parola, poi riprenderò la questione",
+          "fr": "Je vous cède volontiers la parole, puis je reprendrai la question"
+        },
+        {
+          "it": "Il consuntivo evidenzia uno scostamento rispetto al preventivo",
+          "fr": "Le bilan réalisé met en évidence un écart par rapport au budget prévisionnel"
+        },
+        {
+          "it": "La quota è salita dal venti al venticinque per cento",
+          "fr": "La part est passée de vingt à vingt-cinq pour cent"
+        },
+        {
+          "it": "L'aumento equivale a cinque punti percentuali",
+          "fr": "L'augmentation équivaut à cinq points de pourcentage"
+        },
+        {
+          "it": "Ritengo opportuno distinguere la variazione relativa da quella assoluta",
+          "fr": "J'estime opportun de distinguer la variation relative de la variation absolue"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-030-01",
+      "niveau": "C1",
+      "apres": "C1-030",
+      "titre": "Prosodie et groupes de sens — Correspondance administrative",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Ho maturato esperienza nella gestione di situazioni conflittuali",
+          "fr": "J'ai acquis de l'expérience dans la gestion de situations conflictuelles"
+        },
+        {
+          "it": "Mi sono assunto la responsabilità di coordinare il passaggio",
+          "fr": "J'ai pris la responsabilité de coordonner la transition"
+        },
+        {
+          "it": "Ritengo che la capacità di ascolto sia stata determinante",
+          "fr": "J'estime que la capacité d'écoute a été déterminante"
+        },
+        {
+          "it": "Vorrei valorizzare queste competenze in un contesto più ampio",
+          "fr": "Je voudrais valoriser ces compétences dans un contexte plus large"
+        },
+        {
+          "it": "Con riferimento alla comunicazione ricevuta, chiedo un chiarimento",
+          "fr": "En référence à la communication reçue, je demande une clarification"
+        },
+        {
+          "it": "Si prega di indicare la decorrenza del provvedimento",
+          "fr": "Veuillez indiquer la date de prise d'effet de la mesure"
+        },
+        {
+          "it": "Gradirei ricevere conferma dell'avvenuta acquisizione dell'istanza",
+          "fr": "Je souhaiterais recevoir confirmation de la prise en compte de la demande"
+        },
+        {
+          "it": "Resto in attesa di un riscontro scritto entro il termine indicato",
+          "fr": "Je reste dans l'attente d'une réponse écrite dans le délai indiqué"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-035-01",
+      "niveau": "C1",
+      "apres": "C1-035",
+      "titre": "Prosodie et groupes de sens — Comprendre un article d'opinion",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Vorrei comprendere quali siano le alternative e i rispettivi rischi",
+          "fr": "Je voudrais comprendre quelles sont les alternatives et leurs risques respectifs"
+        },
+        {
+          "it": "Se ho capito bene, l'esame non permette da solo di formulare una diagnosi",
+          "fr": "Si j'ai bien compris, l'examen ne permet pas à lui seul d'établir un diagnostic"
+        },
+        {
+          "it": "Mi potrebbe spiegare quali sintomi richiedano un controllo?",
+          "fr": "Pourriez-vous m'expliquer quels symptômes nécessitent un contrôle ?"
+        },
+        {
+          "it": "Prima di decidere, avrei bisogno di chiarire alcuni aspetti del percorso",
+          "fr": "Avant de décider, j'aurais besoin de clarifier certains aspects du parcours"
+        },
+        {
+          "it": "L'editoriale adotta un taglio esplicitamente critico",
+          "fr": "L'éditorial adopte un angle explicitement critique"
+        },
+        {
+          "it": "L'autore attribuisce agli oppositori una posizione che andrebbe verificata",
+          "fr": "L'auteur attribue aux opposants une position qu'il conviendrait de vérifier"
+        },
+        {
+          "it": "Il dato citato non coincide necessariamente con la conclusione dell'articolo",
+          "fr": "La donnée citée ne coïncide pas nécessairement avec la conclusion de l'article"
+        },
+        {
+          "it": "Distinguerei la ricostruzione dei fatti dalla presa di posizione",
+          "fr": "Je distinguerais la reconstitution des faits de la prise de position"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-038-01",
+      "niveau": "C1",
+      "apres": "C1-038",
+      "titre": "Prosodie et groupes de sens — Numérique et gouvernance des données",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Cercherei la fonte primaria prima di condividere il contenuto",
+          "fr": "Je chercherais la source primaire avant de partager le contenu"
+        },
+        {
+          "it": "Non possiamo stabilirne l'attendibilità senza ulteriori riscontri",
+          "fr": "Nous ne pouvons pas en établir la fiabilité sans confirmations supplémentaires"
+        },
+        {
+          "it": "L'intervistato ha risposto solo in parte alla domanda",
+          "fr": "L'interviewé n'a répondu qu'en partie à la question"
+        },
+        {
+          "it": "Alla richiesta di precisazioni, ha spostato l'attenzione sui risultati",
+          "fr": "À la demande de précisions, il a déplacé l'attention vers les résultats"
+        },
+        {
+          "it": "Mi pare che la replica attenui la portata dell'impegno iniziale",
+          "fr": "Il me semble que la réponse atténue la portée de l'engagement initial"
+        },
+        {
+          "it": "Non dedurrei un'intenzione precisa da una semplice esitazione",
+          "fr": "Je ne déduirais pas une intention précise d'une simple hésitation"
+        },
+        {
+          "it": "La raccolta dei dati dovrebbe essere proporzionata alla finalità",
+          "fr": "La collecte des données devrait être proportionnée à la finalité"
+        },
+        {
+          "it": "La rimozione del nome non garantisce di per sé l'anonimato",
+          "fr": "La suppression du nom ne garantit pas en soi l'anonymat"
+        },
+        {
+          "it": "Chiederei di precisare chi possa accedere ai dati e per quanto tempo",
+          "fr": "Je demanderais de préciser qui peut accéder aux données et pendant combien de temps"
+        },
+        {
+          "it": "È opportuno documentare le modifiche apportate alle informazioni",
+          "fr": "Il est opportun de documenter les modifications apportées aux informations"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-040-01",
+      "niveau": "C1",
+      "apres": "C1-040",
+      "titre": "Prosodie et groupes de sens — Transition énergétique et arbitrages",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Una risposta formulata con sicurezza può contenere informazioni inesatte",
+          "fr": "Une réponse formulée avec assurance peut contenir des informations inexactes"
+        },
+        {
+          "it": "La qualità del risultato dipende anche dal contesto d'uso",
+          "fr": "La qualité du résultat dépend aussi du contexte d'utilisation"
+        },
+        {
+          "it": "Non affiderei una decisione delicata a un sistema privo di supervisione",
+          "fr": "Je ne confierais pas une décision délicate à un système dépourvu de supervision"
+        },
+        {
+          "it": "Occorre verificare le fonti e rendere espliciti i criteri di valutazione",
+          "fr": "Il faut vérifier les sources et expliciter les critères d'évaluation"
+        },
+        {
+          "it": "La produzione annua non coincide con la disponibilità in ogni momento",
+          "fr": "La production annuelle ne coïncide pas avec la disponibilité à chaque instant"
+        },
+        {
+          "it": "L'accumulo consente di spostare nel tempo una parte dell'energia",
+          "fr": "Le stockage permet de décaler dans le temps une partie de l'énergie"
+        },
+        {
+          "it": "Confronterei gli scenari a parità di ipotesi di consumo",
+          "fr": "Je comparerais les scénarios à hypothèses de consommation identiques"
+        },
+        {
+          "it": "La scelta dipende dal compromesso tra investimento e continuità del servizio",
+          "fr": "Le choix dépend du compromis entre investissement et continuité de service"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-045-01",
+      "niveau": "C1",
+      "apres": "C1-045",
+      "titre": "Prosodie et groupes de sens — Architecture et patrimoine",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Un risultato isolato non permette di valutare l'efficacia dell'intero programma",
+          "fr": "Un résultat isolé ne permet pas d'évaluer l'efficacité de l'ensemble du programme"
+        },
+        {
+          "it": "Il confronto è attendibile soltanto se le condizioni sono comparabili",
+          "fr": "La comparaison n'est fiable que si les conditions sont comparables"
+        },
+        {
+          "it": "Terrei conto del recupero oltre che del carico allenante",
+          "fr": "Je tiendrais compte de la récupération autant que de la charge d'entraînement"
+        },
+        {
+          "it": "Se il rendimento calasse sistematicamente, rivedrei le ipotesi di partenza",
+          "fr": "Si les performances diminuaient systématiquement, je reverrais les hypothèses de départ"
+        },
+        {
+          "it": "Il restauro mira a preservare le caratteristiche dell'edificio",
+          "fr": "La restauration vise à préserver les caractéristiques du bâtiment"
+        },
+        {
+          "it": "Una nuova destinazione d'uso può richiedere interventi compatibili con il contesto",
+          "fr": "Une nouvelle affectation peut exiger des interventions compatibles avec le contexte"
+        },
+        {
+          "it": "Cercherei un equilibrio tra accessibilità e conservazione",
+          "fr": "Je chercherais un équilibre entre accessibilité et conservation"
+        },
+        {
+          "it": "Il valore storico non dipende unicamente dall'aspetto esteriore",
+          "fr": "La valeur historique ne dépend pas uniquement de l'aspect extérieur"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-050-01",
+      "niveau": "C1",
+      "apres": "C1-050",
+      "titre": "Prosodie et groupes de sens — Lire un récit littéraire",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Eventualmente potremmo concordare una seconda riunione",
+          "fr": "Le cas échéant, nous pourrions convenir d'une deuxième réunion"
+        },
+        {
+          "it": "Attualmente non disponiamo di una conferma",
+          "fr": "Actuellement, nous ne disposons pas d'une confirmation"
+        },
+        {
+          "it": "Non si può pretendere che tutti condividano la stessa opinione",
+          "fr": "On ne peut pas exiger que tout le monde partage la même opinion"
+        },
+        {
+          "it": "Il significato va determinato in base alla frase e non alla somiglianza con il francese",
+          "fr": "Le sens doit être déterminé à partir de la phrase et non de la ressemblance avec le français"
+        },
+        {
+          "it": "Si chiedeva se quella scelta fosse stata davvero necessaria",
+          "fr": "Il se demandait si ce choix avait vraiment été nécessaire"
+        },
+        {
+          "it": "La voce narrante non coincide necessariamente con l'autore",
+          "fr": "La voix narrative ne coïncide pas nécessairement avec l'auteur"
+        },
+        {
+          "it": "Il dettaglio acquista significato soltanto a posteriori",
+          "fr": "Le détail n'acquiert de sens qu'a posteriori"
+        },
+        {
+          "it": "Interpreto il silenzio del personaggio come un possibile segno di esitazione",
+          "fr": "J'interprète le silence du personnage comme un signe possible d'hésitation"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-053-01",
+      "niveau": "C1",
+      "apres": "C1-053",
+      "titre": "Prosodie et groupes de sens — Expliquer un concept à un non-spécialiste",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "A mio avviso, l'ambiguità finale arricchisce la chiave di lettura",
+          "fr": "À mon avis, l'ambiguïté finale enrichit la clé de lecture"
+        },
+        {
+          "it": "Comprendo che altri spettatori possano trovare la scelta meno convincente",
+          "fr": "Je comprends que d'autres spectateurs puissent trouver le choix moins convaincant"
+        },
+        {
+          "it": "Una consuetudine locale può essere fraintesa fuori dal suo contesto",
+          "fr": "Un usage local peut être mal interprété hors de son contexte"
+        },
+        {
+          "it": "Non darei per scontato che tutti condividano le stesse aspettative",
+          "fr": "Je ne tiendrais pas pour acquis que tous partagent les mêmes attentes"
+        },
+        {
+          "it": "Cercherei di spiegare l'intenzione senza giustificare ogni comportamento",
+          "fr": "Je chercherais à expliquer l'intention sans justifier chaque comportement"
+        },
+        {
+          "it": "Potremmo concordare modalità di interazione accettabili per entrambe le parti",
+          "fr": "Nous pourrions convenir de modalités d'interaction acceptables pour les deux parties"
+        },
+        {
+          "it": "Per rendere l'idea, ricorrerei a un esempio concreto",
+          "fr": "Pour donner une idée, je recourrais à un exemple concret"
+        },
+        {
+          "it": "L'analogia è utile, ma non descrive tutti gli aspetti del fenomeno",
+          "fr": "L'analogie est utile, mais elle ne décrit pas tous les aspects du phénomène"
+        },
+        {
+          "it": "In questo contesto, il termine assume un significato più circoscritto",
+          "fr": "Dans ce contexte, le terme revêt un sens plus restreint"
+        },
+        {
+          "it": "Verificherei la comprensione chiedendo una riformulazione con parole proprie",
+          "fr": "Je vérifierais la compréhension en demandant une reformulation avec ses propres mots"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-055-01",
+      "niveau": "C1",
+      "apres": "C1-055",
+      "titre": "Prosodie et groupes de sens — Rédiger une synthèse comparative",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Il documento distingue le operazioni obbligatorie da quelle facoltative",
+          "fr": "Le document distingue les opérations obligatoires des opérations facultatives"
+        },
+        {
+          "it": "L'avvertenza si applica soltanto in presenza delle condizioni indicate",
+          "fr": "L'avertissement ne s'applique qu'en présence des conditions indiquées"
+        },
+        {
+          "it": "Riassumerei i passaggi indispensabili senza omettere le precauzioni",
+          "fr": "Je résumerais les étapes indispensables sans omettre les précautions"
+        },
+        {
+          "it": "Per ulteriori dettagli, rinvierei il destinatario alla sezione pertinente",
+          "fr": "Pour davantage de détails, je renverrais le destinataire à la section pertinente"
+        },
+        {
+          "it": "I due contributi affrontano la questione da prospettive complementari",
+          "fr": "Les deux contributions abordent la question sous des perspectives complémentaires"
+        },
+        {
+          "it": "Il primo insiste sulle cause, mentre il secondo analizza le conseguenze",
+          "fr": "Le premier insiste sur les causes, tandis que le second analyse les conséquences"
+        },
+        {
+          "it": "Organizzerei la sintesi intorno a criteri comuni",
+          "fr": "J'organiserais la synthèse autour de critères communs"
+        },
+        {
+          "it": "Non attribuirei a entrambi una conclusione sostenuta da uno solo",
+          "fr": "Je n'attribuerais pas aux deux une conclusion défendue par un seul"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C1-060-01",
+      "niveau": "C1",
+      "apres": "C1-060",
+      "titre": "Prosodie et groupes de sens — Synthèse C1 et adaptation spontanée",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Mi correggo: intendevo riferirmi al periodo precedente",
+          "fr": "Je me corrige : je voulais faire référence à la période précédente"
+        },
+        {
+          "it": "Non mi viene il termine esatto, ma posso descriverne la funzione",
+          "fr": "Le terme exact ne me vient pas, mais je peux en décrire la fonction"
+        },
+        {
+          "it": "Provo a formulare la stessa idea in modo più preciso",
+          "fr": "Je vais essayer de formuler la même idée de façon plus précise"
+        },
+        {
+          "it": "Se ho usato un'espressione ambigua, la chiarisco subito",
+          "fr": "Si j'ai employé une expression ambiguë, je la clarifie immédiatement"
+        },
+        {
+          "it": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a una verifica",
+          "fr": "Tout en partageant l'objectif, je subordonnerais sa mise en œuvre à une vérification"
+        },
+        {
+          "it": "A seconda del destinatario, adatterei il registro senza modificare il contenuto",
+          "fr": "Selon le destinataire, j'adapterais le registre sans modifier le contenu"
+        },
+        {
+          "it": "Non darei per risolto il disaccordo finché non ne fossero chiarite le cause",
+          "fr": "Je ne considérerais pas le désaccord comme résolu tant que ses causes n'auraient pas été clarifiées"
+        },
+        {
+          "it": "Alla luce delle nuove informazioni, sono disposto a rivedere la mia valutazione",
+          "fr": "À la lumière des nouvelles informations, je suis disposé à revoir mon évaluation"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-005-01",
+      "niveau": "C2",
+      "apres": "C2-005",
+      "titre": "Prosodie et groupes de sens — Subjonctif indépendant et optatif",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Domani sarebbe partito, finalmente. Perché rimandare ancora?",
+          "fr": "Demain il partirait, enfin. Pourquoi remettre encore à plus tard ?"
+        },
+        {
+          "it": "Possibile che nessuno avesse notato quel dettaglio?",
+          "fr": "Était-il possible que personne n'ait remarqué ce détail ?"
+        },
+        {
+          "it": "Il giudizio sembra appartenere al personaggio più che al narratore",
+          "fr": "Le jugement semble appartenir au personnage plutôt qu'au narrateur"
+        },
+        {
+          "it": "L'ambiguità della voce narrante è parte dell'effetto ricercato",
+          "fr": "L'ambiguïté de la voix narrative fait partie de l'effet recherché"
+        },
+        {
+          "it": "Magari fosse così semplice",
+          "fr": "Si seulement c'était aussi simple"
+        },
+        {
+          "it": "Voglia il cielo che non si ripeta",
+          "fr": "Fasse le ciel que cela ne se reproduise pas"
+        },
+        {
+          "it": "Che si proceda pure, purché restino ferme le garanzie",
+          "fr": "Que l'on procède donc, pourvu que les garanties demeurent"
+        },
+        {
+          "it": "Sia chiaro che non intendo sottrarmi al confronto",
+          "fr": "Qu'il soit clair que je n'entends pas me soustraire à la discussion"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-008-01",
+      "niveau": "C2",
+      "apres": "C2-008",
+      "titre": "Prosodie et groupes de sens — Portée de la négation",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Ciò non toglie che la misura meriti di essere discussa",
+          "fr": "Cela n'empêche pas que la mesure mérite d'être discutée"
+        },
+        {
+          "it": "Non farei di un'eccezione la regola generale",
+          "fr": "Je ne ferais pas d'une exception la règle générale"
+        },
+        {
+          "it": "Se davvero avessimo avuto carta bianca, avremmo agito altrimenti",
+          "fr": "Si nous avions vraiment eu carte blanche, nous aurions agi autrement"
+        },
+        {
+          "it": "Non fosse stato per il suo intervento, la discussione si sarebbe arenata",
+          "fr": "Sans son intervention, la discussion se serait enlisée"
+        },
+        {
+          "it": "A voler essere rigorosi, quella conclusione non è ancora giustificata",
+          "fr": "À vouloir être rigoureux, cette conclusion n'est pas encore justifiée"
+        },
+        {
+          "it": "Non darei per scontato che l'alternativa avrebbe funzionato",
+          "fr": "Je ne tiendrais pas pour acquis que l'alternative aurait fonctionné"
+        },
+        {
+          "it": "Non tutti i rilievi sono privi di fondamento",
+          "fr": "Toutes les observations ne sont pas dénuées de fondement"
+        },
+        {
+          "it": "Non è detto che la mancata risposta equivalga a un rifiuto",
+          "fr": "Il n'est pas certain que l'absence de réponse équivaille à un refus"
+        },
+        {
+          "it": "Non nego che vi siano difficoltà, nego che siano insormontabili",
+          "fr": "Je ne nie pas qu'il y ait des difficultés, je nie qu'elles soient insurmontables"
+        },
+        {
+          "it": "Non è tanto la conclusione che contesto quanto il percorso che vi conduce",
+          "fr": "Ce n'est pas tant la conclusion que je conteste que le chemin qui y conduit"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-010-01",
+      "niveau": "C2",
+      "apres": "C2-010",
+      "titre": "Prosodie et groupes de sens — Relatives complexes et antécédents",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Alla luce dei chiarimenti pervenuti, rivedremo il parere",
+          "fr": "À la lumière des éclaircissements reçus, nous reverrons notre avis"
+        },
+        {
+          "it": "A fronte di un incremento dei costi, occorre ridefinire le priorità",
+          "fr": "Face à une hausse des coûts, il faut redéfinir les priorités"
+        },
+        {
+          "it": "In virtù dell'accordo, ciascuna parte può chiedere una revisione",
+          "fr": "En vertu de l'accord, chaque partie peut demander une révision"
+        },
+        {
+          "it": "Al netto delle oscillazioni stagionali, il quadro resta incerto",
+          "fr": "Abstraction faite des variations saisonnières, la situation reste incertaine"
+        },
+        {
+          "it": "Il verbale, alla cui stesura ho contribuito, è disponibile",
+          "fr": "Le procès-verbal, à la rédaction duquel j'ai contribué, est disponible"
+        },
+        {
+          "it": "La commissione ha consultato i tecnici, alcuni dei quali hanno espresso riserve",
+          "fr": "La commission a consulté les techniciens, dont certains ont exprimé des réserves"
+        },
+        {
+          "it": "Preciserei a quale documento si riferisce il pronome",
+          "fr": "Je préciserais à quel document le pronom renvoie"
+        },
+        {
+          "it": "Eviterei una relativa che lasci incerto l'antecedente",
+          "fr": "J'éviterais une relative qui laisse l'antécédent incertain"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-015-01",
+      "niveau": "C2",
+      "apres": "C2-015",
+      "titre": "Prosodie et groupes de sens — Euphémisme et intensification",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Cerchiamo di trovare il bandolo della matassa",
+          "fr": "Essayons de trouver le fil de l'écheveau"
+        },
+        {
+          "it": "Non farei leva sulla paura per ottenere il consenso",
+          "fr": "Je ne miserais pas sur la peur pour obtenir l'adhésion"
+        },
+        {
+          "it": "Veniamo al dunque senza eludere le questioni scomode",
+          "fr": "Venons-en au fait sans éluder les questions gênantes"
+        },
+        {
+          "it": "Non vorrei mettere altra carne al fuoco prima di aver chiarito il punto",
+          "fr": "Je ne voudrais pas ouvrir d'autres chantiers avant d'avoir clarifié ce point"
+        },
+        {
+          "it": "Definire l'esito interlocutorio è un modo diplomatico per non parlare di fallimento",
+          "fr": "Qualifier le résultat de provisoire est une manière diplomatique de ne pas parler d'échec"
+        },
+        {
+          "it": "Non è propriamente un modello di chiarezza",
+          "fr": "Ce n'est pas à proprement parler un modèle de clarté"
+        },
+        {
+          "it": "Dire che tutti sono indignati sarebbe un'esagerazione",
+          "fr": "Dire que tout le monde est indigné serait une exagération"
+        },
+        {
+          "it": "Preferisco nominare il problema senza ingigantirlo",
+          "fr": "Je préfère nommer le problème sans le grossir"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-020-01",
+      "niveau": "C2",
+      "apres": "C2-020",
+      "titre": "Prosodie et groupes de sens — Argumentation et charge de la preuve",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Su questo punto, e soltanto su questo, siamo d'accordo",
+          "fr": "Sur ce point, et sur ce point seulement, nous sommes d'accord"
+        },
+        {
+          "it": "Una cosa è formulare un'ipotesi, un'altra è dimostrarla",
+          "fr": "Une chose est de formuler une hypothèse, une autre de la démontrer"
+        },
+        {
+          "it": "Vorrei separare chiaramente la premessa dalla conclusione",
+          "fr": "Je voudrais séparer clairement la prémisse de la conclusion"
+        },
+        {
+          "it": "La pausa serve a rendere percepibile il passaggio logico",
+          "fr": "La pause sert à rendre perceptible la transition logique"
+        },
+        {
+          "it": "Spetta a chi formula l'ipotesi indicare come potrebbe essere verificata",
+          "fr": "Il revient à celui qui formule l'hypothèse d'indiquer comment elle pourrait être vérifiée"
+        },
+        {
+          "it": "L'assenza di confutazione non equivale a una conferma",
+          "fr": "L'absence de réfutation n'équivaut pas à une confirmation"
+        },
+        {
+          "it": "Quali elementi autorizzano il passaggio dalla premessa alla conclusione?",
+          "fr": "Quels éléments autorisent le passage de la prémisse à la conclusion ?"
+        },
+        {
+          "it": "Non trasferirei l'onere della prova a chi chiede un chiarimento",
+          "fr": "Je ne transférerais pas la charge de la preuve à celui qui demande un éclaircissement"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-023-01",
+      "niveau": "C2",
+      "apres": "C2-023",
+      "titre": "Prosodie et groupes de sens — Rhétorique, anaphore et parallélisme",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "L'ipotesi causale richiede riscontri indipendenti",
+          "fr": "L'hypothèse causale exige des confirmations indépendantes"
+        },
+        {
+          "it": "La correlazione osservata non permette di escludere spiegazioni alternative",
+          "fr": "La corrélation observée ne permet pas d'exclure d'autres explications"
+        },
+        {
+          "it": "Concedo che la misura possa ridurre i tempi, ma a quali condizioni?",
+          "fr": "Je concède que la mesure peut réduire les délais, mais à quelles conditions ?"
+        },
+        {
+          "it": "Anche accogliendo la premessa, la conclusione non ne discende",
+          "fr": "Même en acceptant la prémisse, la conclusion n'en découle pas"
+        },
+        {
+          "it": "Non contesterei il principio, bensì l'applicazione indiscriminata",
+          "fr": "Je ne contesterais pas le principe, mais son application indiscriminée"
+        },
+        {
+          "it": "Riformulerei l'obiezione nella versione più convincente prima di rispondervi",
+          "fr": "Je reformulerais l'objection dans sa version la plus convaincante avant d'y répondre"
+        },
+        {
+          "it": "Non basta promettere, non basta annunciare, occorre rendere conto",
+          "fr": "Il ne suffit pas de promettre, il ne suffit pas d'annoncer, il faut rendre des comptes"
+        },
+        {
+          "it": "Più trasparente è il criterio, più agevole è il controllo",
+          "fr": "Plus le critère est transparent, plus le contrôle est aisé"
+        },
+        {
+          "it": "La ripetizione rafforza l'effetto retorico ma non dimostra la tesi",
+          "fr": "La répétition renforce l'effet rhétorique mais ne démontre pas la thèse"
+        },
+        {
+          "it": "Terrei distinta l'efficacia persuasiva dalla solidità logica",
+          "fr": "Je distinguerais l'efficacité persuasive de la solidité logique"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-025-01",
+      "niveau": "C2",
+      "apres": "C2-025",
+      "titre": "Prosodie et groupes de sens — Négociation et sauvegarde des intérêts",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Se ho ben compreso, non contesti l'obiettivo ma il metodo",
+          "fr": "Si j'ai bien compris, tu ne contestes pas l'objectif mais la méthode"
+        },
+        {
+          "it": "La divergenza verte sul criterio di attribuzione delle risorse",
+          "fr": "La divergence porte sur le critère d'attribution des ressources"
+        },
+        {
+          "it": "Vorrei rispondere al merito dell'obiezione anziché alle intenzioni presunte",
+          "fr": "Je voudrais répondre au fond de l'objection plutôt qu'aux intentions présumées"
+        },
+        {
+          "it": "Su quale presupposto siamo effettivamente in disaccordo?",
+          "fr": "Sur quelle prémisse sommes-nous effectivement en désaccord ?"
+        },
+        {
+          "it": "La concessione sarebbe praticabile a fronte di una garanzia equivalente",
+          "fr": "La concession serait réalisable moyennant une garantie équivalente"
+        },
+        {
+          "it": "Distinguerei le condizioni inderogabili da quelle negoziabili",
+          "fr": "Je distinguerais les conditions non négociables de celles qui le sont"
+        },
+        {
+          "it": "Prima di impegnarci, definiamo i criteri di verifica reciproca",
+          "fr": "Avant de nous engager, définissons les critères de vérification réciproque"
+        },
+        {
+          "it": "Potremmo concordare una clausola di revisione senza riaprire l'intero accordo",
+          "fr": "Nous pourrions convenir d'une clause de révision sans rouvrir l'ensemble de l'accord"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-030-01",
+      "niveau": "C2",
+      "apres": "C2-030",
+      "titre": "Prosodie et groupes de sens — Langue administrative et accessibilité",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Allo stato attuale possiamo confermare soltanto i seguenti elementi",
+          "fr": "En l'état actuel, nous pouvons seulement confirmer les éléments suivants"
+        },
+        {
+          "it": "Non sarebbe responsabile anticipare una data che non siamo in grado di garantire",
+          "fr": "Il ne serait pas responsable d'annoncer une date que nous ne sommes pas en mesure de garantir"
+        },
+        {
+          "it": "Forniremo un aggiornamento non appena disporremo di riscontri attendibili",
+          "fr": "Nous fournirons une mise à jour dès que nous disposerons de confirmations fiables"
+        },
+        {
+          "it": "Distingueremo le misure già attuate da quelle ancora allo studio",
+          "fr": "Nous distinguerons les mesures déjà mises en œuvre de celles encore à l'étude"
+        },
+        {
+          "it": "Il termine decorre dalla data di ricezione della comunicazione",
+          "fr": "Le délai court à compter de la date de réception de la communication"
+        },
+        {
+          "it": "Il provvedimento specifica gli adempimenti richiesti",
+          "fr": "La décision précise les formalités requises"
+        },
+        {
+          "it": "Indicherei in modo esplicito a chi spetta presentare la domanda",
+          "fr": "J'indiquerais explicitement à qui il revient de présenter la demande"
+        },
+        {
+          "it": "La formulazione semplificata non deve modificare gli obblighi previsti",
+          "fr": "La formulation simplifiée ne doit pas modifier les obligations prévues"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-035-01",
+      "niveau": "C2",
+      "apres": "C2-035",
+      "titre": "Prosodie et groupes de sens — Discours scientifique et limites",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Una quota passata dal dieci al dodici per cento è cresciuta di due punti percentuali",
+          "fr": "Une proportion passée de dix à douze pour cent a augmenté de deux points de pourcentage"
+        },
+        {
+          "it": "La variazione relativa in questo caso è del venti per cento",
+          "fr": "La variation relative est dans ce cas de vingt pour cent"
+        },
+        {
+          "it": "Il dato aggregato può celare andamenti divergenti nei sottogruppi",
+          "fr": "La donnée agrégée peut masquer des évolutions divergentes dans les sous-groupes"
+        },
+        {
+          "it": "Non estenderei il risultato all'intera popolazione senza valutarne la rappresentatività",
+          "fr": "Je n'étendrais pas le résultat à toute la population sans en évaluer la représentativité"
+        },
+        {
+          "it": "L'esito andrebbe replicato in condizioni differenti",
+          "fr": "Le résultat devrait être répliqué dans des conditions différentes"
+        },
+        {
+          "it": "I dati sono compatibili con l'ipotesi ma non la dimostrano in via esclusiva",
+          "fr": "Les données sont compatibles avec l'hypothèse mais ne la démontrent pas de façon exclusive"
+        },
+        {
+          "it": "La validità esterna dello studio dipende dalla popolazione considerata",
+          "fr": "La validité externe de l'étude dépend de la population considérée"
+        },
+        {
+          "it": "Indicherei quali osservazioni potrebbero mettere in discussione la spiegazione proposta",
+          "fr": "J'indiquerais quelles observations pourraient remettre en question l'explication proposée"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-038-01",
+      "niveau": "C2",
+      "apres": "C2-038",
+      "titre": "Prosodie et groupes de sens — Technologies et intelligence artificielle",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Confronterei i criteri di selezione dei fatti nelle diverse testate",
+          "fr": "Je comparerais les critères de sélection des faits dans les différents médias"
+        },
+        {
+          "it": "Non attribuirei al giornalista parole che appartengono alla persona intervistata",
+          "fr": "Je n'attribuerais pas au journaliste des paroles qui appartiennent à la personne interrogée"
+        },
+        {
+          "it": "Le riprese della notizia risalgono tutte allo stesso comunicato",
+          "fr": "Les reprises de la nouvelle remontent toutes au même communiqué"
+        },
+        {
+          "it": "La data di pubblicazione non coincide necessariamente con quella dell'evento",
+          "fr": "La date de publication ne coïncide pas nécessairement avec celle de l'événement"
+        },
+        {
+          "it": "Verificherei la provenienza del dato prima di utilizzarlo",
+          "fr": "Je vérifierais la provenance de la donnée avant de l'utiliser"
+        },
+        {
+          "it": "Una rettifica dovrebbe essere visibile quanto l'affermazione che corregge",
+          "fr": "Une rectification devrait être aussi visible que l'affirmation qu'elle corrige"
+        },
+        {
+          "it": "La scorrevolezza di una risposta non ne garantisce l'attendibilità",
+          "fr": "La fluidité d'une réponse n'en garantit pas la fiabilité"
+        },
+        {
+          "it": "La prestazione andrebbe misurata su compiti rappresentativi dell'uso previsto",
+          "fr": "La performance devrait être mesurée sur des tâches représentatives de l'usage prévu"
+        },
+        {
+          "it": "Non delegherei una decisione delicata senza prevedere una verifica",
+          "fr": "Je ne déléguerais pas une décision délicate sans prévoir une vérification"
+        },
+        {
+          "it": "Il sistema dovrebbe rendere riconoscibili le situazioni in cui non dispone di elementi sufficienti",
+          "fr": "Le système devrait rendre reconnaissables les situations où il ne dispose pas d'éléments suffisants"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-040-01",
+      "niveau": "C2",
+      "apres": "C2-040",
+      "titre": "Prosodie et groupes de sens — Économie et effets distributifs",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Una maggiore potenza installata non implica di per sé una maggiore autonomia",
+          "fr": "Une puissance installée supérieure n'implique pas en soi une autonomie supérieure"
+        },
+        {
+          "it": "Il confronto dovrebbe considerare lo stesso periodo e lo stesso perimetro",
+          "fr": "La comparaison devrait porter sur la même période et le même périmètre"
+        },
+        {
+          "it": "Distinguerei il fabbisogno energetico dal costo sostenuto",
+          "fr": "Je distinguerais le besoin énergétique du coût supporté"
+        },
+        {
+          "it": "Valuterei le conseguenze lungo il ciclo di vita anziché limitarmi alla fase di utilizzo",
+          "fr": "J'évaluerais les conséquences sur l'ensemble du cycle de vie plutôt que de me limiter à la phase d'utilisation"
+        },
+        {
+          "it": "Un incremento medio non implica che tutti ne abbiano beneficiato",
+          "fr": "Une augmentation moyenne n'implique pas que tous en aient bénéficié"
+        },
+        {
+          "it": "L'incidenza della spesa varia in funzione del reddito",
+          "fr": "L'incidence de la dépense varie en fonction du revenu"
+        },
+        {
+          "it": "Esaminerei separatamente gli effetti sui diversi gruppi",
+          "fr": "J'examinerais séparément les effets sur les différents groupes"
+        },
+        {
+          "it": "Una valutazione complessiva non dovrebbe occultare i costi concentrati su una minoranza",
+          "fr": "Une évaluation globale ne devrait pas occulter les coûts concentrés sur une minorité"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-045-01",
+      "niveau": "C2",
+      "apres": "C2-045",
+      "titre": "Prosodie et groupes de sens — Histoire et stratification du patrimoine",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Un singolo riscontro cronometrico non basta a stabilire una tendenza",
+          "fr": "Un seul résultat chronométrique ne suffit pas à établir une tendance"
+        },
+        {
+          "it": "La prestazione va interpretata alla luce delle condizioni della prova",
+          "fr": "La performance doit être interprétée à la lumière des conditions de l'épreuve"
+        },
+        {
+          "it": "Confronterei rilevazioni ottenute in condizioni quanto più possibile simili",
+          "fr": "Je comparerais des relevés obtenus dans des conditions aussi similaires que possible"
+        },
+        {
+          "it": "Il miglioramento osservato non consente di attribuire il merito a un solo fattore",
+          "fr": "L'amélioration observée ne permet pas d'attribuer le mérite à un seul facteur"
+        },
+        {
+          "it": "La stratificazione degli interventi costituisce essa stessa una testimonianza storica",
+          "fr": "La stratification des interventions constitue en elle-même un témoignage historique"
+        },
+        {
+          "it": "Ripristinare un aspetto precedente non equivale sempre a conservare la storia",
+          "fr": "Rétablir un aspect antérieur n'équivaut pas toujours à conserver l'histoire"
+        },
+        {
+          "it": "Renderei leggibili le diverse fasi senza cancellarne le tracce",
+          "fr": "Je rendrais lisibles les différentes phases sans en effacer les traces"
+        },
+        {
+          "it": "La scelta espositiva dovrebbe essere motivata e distinguibile dal reperto",
+          "fr": "Le choix de présentation devrait être motivé et distinguable de l'objet historique"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-050-01",
+      "niveau": "C2",
+      "apres": "C2-050",
+      "titre": "Prosodie et groupes de sens — Théâtre et dialogue implicite",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Tra le pietre tace il vento, ma la soglia trattiene ancora un'eco",
+          "fr": "Entre les pierres se tait le vent, mais le seuil retient encore un écho"
+        },
+        {
+          "it": "La pausa metrica entra in tensione con la continuità sintattica",
+          "fr": "La pause métrique entre en tension avec la continuité syntaxique"
+        },
+        {
+          "it": "Leggerei il passo rispettandone le relazioni di senso",
+          "fr": "Je lirais le passage en respectant ses relations de sens"
+        },
+        {
+          "it": "La ricorrenza dei suoni può contribuire all'atmosfera senza determinarla da sola",
+          "fr": "La récurrence des sons peut contribuer à l'atmosphère sans la déterminer à elle seule"
+        },
+        {
+          "it": "Non era questo che volevo sentirti dire",
+          "fr": "Ce n'était pas cela que je voulais t'entendre dire"
+        },
+        {
+          "it": "La didascalia suggerisce un'esitazione che contrasta con le parole",
+          "fr": "L'indication scénique suggère une hésitation qui contraste avec les paroles"
+        },
+        {
+          "it": "La cortesia apparente può celare un conflitto non dichiarato",
+          "fr": "La courtoisie apparente peut dissimuler un conflit non déclaré"
+        },
+        {
+          "it": "Interpreterei la battuta in relazione a ciò che la precede",
+          "fr": "J'interpréterais la réplique en relation avec ce qui la précède"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-053-01",
+      "niveau": "C2",
+      "apres": "C2-053",
+      "titre": "Prosodie et groupes de sens — Traduction et équivalence fonctionnelle",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Distinguerei una variante geografica da un errore di costruzione",
+          "fr": "Je distinguerais une variante géographique d'une erreur de construction"
+        },
+        {
+          "it": "Non dedurrei la competenza di una persona dal solo accento",
+          "fr": "Je ne déduirais pas la compétence d'une personne de son seul accent"
+        },
+        {
+          "it": "Il termine circola soprattutto in determinati ambienti professionali",
+          "fr": "Le terme circule surtout dans certains milieux professionnels"
+        },
+        {
+          "it": "Un prestito può assumere un significato diverso da quello della lingua d'origine",
+          "fr": "Un emprunt peut prendre un sens différent de celui de la langue d'origine"
+        },
+        {
+          "it": "Spiegherei il tecnicismo prima di utilizzarlo come abbreviazione",
+          "fr": "J'expliquerais le terme technique avant de l'utiliser comme raccourci"
+        },
+        {
+          "it": "La scelta lessicale dovrebbe rispondere a un'esigenza comunicativa concreta",
+          "fr": "Le choix lexical devrait répondre à un besoin communicatif concret"
+        },
+        {
+          "it": "La resa letterale conserva le parole ma perde l'ironia",
+          "fr": "Le rendu littéral conserve les mots mais perd l'ironie"
+        },
+        {
+          "it": "Il calco risulta comprensibile ma poco idiomatico",
+          "fr": "Le calque est compréhensible mais peu idiomatique"
+        },
+        {
+          "it": "Ricercherei un equivalente che produca un effet analogo sul destinatario",
+          "fr": "Je chercherais un équivalent qui produise un effet analogue sur le destinataire"
+        },
+        {
+          "it": "Segnalerei le sfumature che non possono essere conservate simultaneamente",
+          "fr": "Je signalerais les nuances qui ne peuvent être conservées simultanément"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-055-01",
+      "niveau": "C2",
+      "apres": "C2-055",
+      "titre": "Prosodie et groupes de sens — Critique d'art et jugement esthétique",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Un comportamento può assumere significati diversi in contesti differenti",
+          "fr": "Un comportement peut prendre des significations différentes dans des contextes différents"
+        },
+        {
+          "it": "Non attribuirei automaticamente l'equivoco alla nazionalità degli interlocutori",
+          "fr": "Je n'attribuerais pas automatiquement le malentendu à la nationalité des interlocuteurs"
+        },
+        {
+          "it": "Chiederei quale aspettativa ciascuno abbia associato alla situazione",
+          "fr": "Je demanderais quelle attente chacun a associée à la situation"
+        },
+        {
+          "it": "Proporrei una riformulazione che renda esplicite le aspettative reciproche",
+          "fr": "Je proposerais une reformulation qui rende explicites les attentes réciproques"
+        },
+        {
+          "it": "Il contrasto cromatico orienta lo sguardo verso il margine della tela",
+          "fr": "Le contraste chromatique oriente le regard vers le bord de la toile"
+        },
+        {
+          "it": "La scelta compositiva può suggerire una tensione senza imporne il significato",
+          "fr": "Le choix de composition peut suggérer une tension sans en imposer le sens"
+        },
+        {
+          "it": "Motiverei il giudizio richiamando elementi precisi dell'opera",
+          "fr": "Je motiverais le jugement en évoquant des éléments précis de l'œuvre"
+        },
+        {
+          "it": "Non confonderei la mia reazione personale con un dato oggettivo",
+          "fr": "Je ne confondrais pas ma réaction personnelle avec une donnée objective"
+        }
+      ],
+      "paires_minimales": []
+    },
+    {
+      "id": "SH-C2-060-01",
+      "niveau": "C2",
+      "apres": "C2-060",
+      "titre": "Prosodie et groupes de sens — Synthèse C2 et autonomie communicative",
+      "mode": "vocal",
+      "consigne_fr": "Repérez les groupes de souffle, les pauses et la mise en relief. Répétez à vitesse réduite puis normale, en préservant la clarté. Le résultat mesure le texte reconnu et non la qualité acoustique.",
+      "vitesse_initiale": 0.92,
+      "vitesse_finale": 1.08,
+      "segments": [
+        {
+          "it": "Mi correggo: il dato si riferisce al periodo precedente",
+          "fr": "Je me corrige : la donnée se rapporte à la période précédente"
+        },
+        {
+          "it": "Non mi viene il termine preciso, ma posso illustrarne il funzionamento",
+          "fr": "Le terme précis ne me vient pas, mais je peux en illustrer le fonctionnement"
+        },
+        {
+          "it": "La domanda mi induce a precisare un presupposto che avevo lasciato implicito",
+          "fr": "La question m'amène à préciser une prémisse que j'avais laissée implicite"
+        },
+        {
+          "it": "Preferisco sospendere il giudizio piuttosto che improvvisare una risposta infondata",
+          "fr": "Je préfère suspendre mon jugement plutôt qu'improviser une réponse infondée"
+        },
+        {
+          "it": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a condizioni verificabili",
+          "fr": "Tout en partageant l'objectif, je subordonnerais sa mise en œuvre à des conditions vérifiables"
+        },
+        {
+          "it": "A seconda del destinatario, modulerei il registro preservando le sfumature rilevanti",
+          "fr": "Selon le destinataire, je modulerais le registre en préservant les nuances pertinentes"
+        },
+        {
+          "it": "La sintesi deve dare conto tanto delle convergenze quanto delle divergenze significative",
+          "fr": "La synthèse doit rendre compte tant des convergences que des divergences significatives"
+        },
+        {
+          "it": "Alla luce di nuovi elementi, sono disposto a rivedere persino una convinzione consolidata",
+          "fr": "À la lumière de nouveaux éléments, je suis disposé à revoir même une conviction bien établie"
+        }
+      ],
+      "paires_minimales": []
+    }
+  ]
+}

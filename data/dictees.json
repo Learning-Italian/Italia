@@ -1,0 +1,2925 @@
+{
+  "version_format": 1,
+  "statut_moteur": "exploite_par_ITALIA_V0.7.5",
+  "activites": [
+    {
+      "id": "DICT-A1-004-01",
+      "niveau": "A1",
+      "apres": "A1-004",
+      "titre": "Prénom et lettres",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez les noms de lettres. Écrivez les lettres correspondantes, puis écrivez la phrase entendue.",
+      "items": [
+        {
+          "audio_it": "emme",
+          "reponse_attendue": "M",
+          "type": "lettre"
+        },
+        {
+          "audio_it": "acca",
+          "reponse_attendue": "H",
+          "type": "lettre"
+        },
+        {
+          "audio_it": "ci",
+          "reponse_attendue": "C",
+          "type": "lettre"
+        },
+        {
+          "audio_it": "erre, o, esse, esse, i",
+          "reponse_attendue": "Rossi",
+          "type": "nom"
+        },
+        {
+          "audio_it": "Come si scrive?",
+          "reponse_attendue": "Come si scrive?",
+          "type": "phrase"
+        }
+      ],
+      "correction_proposee": {
+        "lettres_et_noms": "Ignorer la casse et les espaces superflus.",
+        "phrases": "Ignorer la casse et la ponctuation finale, mais conserver les accents et les consonnes doubles."
+      }
+    },
+    {
+      "id": "DICT-A1-010-01",
+      "niveau": "A1",
+      "apres": "A1-010",
+      "titre": "Nombres et prix",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez les nombres en toutes lettres. Réécoutez librement. Faites attention aux consonnes doubles.",
+      "items": [
+        {
+          "audio_it": "trenta",
+          "reponse_attendue": "trenta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "cinquanta",
+          "reponse_attendue": "cinquanta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "sessanta",
+          "reponse_attendue": "sessanta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "ventuno",
+          "reponse_attendue": "ventuno",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "ventotto",
+          "reponse_attendue": "ventotto",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Costa trenta euro",
+          "reponse_attendue": "Costa trenta euro",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Ho ventotto euro",
+          "reponse_attendue": "Ho ventotto euro",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-015-01",
+      "niveau": "A1",
+      "apres": "A1-015",
+      "titre": "Articles et pluriels",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez les groupes de mots ou les phrases, y compris les articles et les apostrophes.",
+      "items": [
+        {
+          "audio_it": "il telefono",
+          "reponse_attendue": "il telefono",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "lo studente",
+          "reponse_attendue": "lo studente",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "l’ufficio",
+          "reponse_attendue": "l’ufficio",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "i libri",
+          "reponse_attendue": "i libri",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "gli amici",
+          "reponse_attendue": "gli amici",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "gli studenti",
+          "reponse_attendue": "gli studenti",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "le case",
+          "reponse_attendue": "le case",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "le macchine",
+          "reponse_attendue": "le macchine",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Ho due libri",
+          "reponse_attendue": "Ho due libri",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Gli studenti sono italiani",
+          "reponse_attendue": "Gli studenti sono italiani",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-022-01",
+      "niveau": "A1",
+      "apres": "A1-022",
+      "titre": "Verbes au présent",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Parlo italiano",
+          "reponse_attendue": "Parlo italiano"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Abito in Francia",
+          "reponse_attendue": "Abito in Francia"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prendo un caffè",
+          "reponse_attendue": "Prendo un caffè"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Dormo bene",
+          "reponse_attendue": "Dormo bene"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Capisco l’italiano",
+          "reponse_attendue": "Capisco l’italiano"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preferisco il caffè",
+          "reponse_attendue": "Preferisco il caffè"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Finisco il lavoro",
+          "reponse_attendue": "Finisco il lavoro"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-027-01",
+      "niveau": "A1",
+      "apres": "A1-027",
+      "titre": "Les heures",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "È l’una",
+          "reponse_attendue": "È l’una"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sono le due",
+          "reponse_attendue": "Sono le due"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sono le otto e mezza",
+          "reponse_attendue": "Sono le otto e mezza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sono le sette e un quarto",
+          "reponse_attendue": "Sono le sette e un quarto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Parto alle nove",
+          "reponse_attendue": "Parto alle nove"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il venerdì studio italiano",
+          "reponse_attendue": "Il venerdì studio italiano"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-030-01",
+      "niveau": "A1",
+      "apres": "A1-030",
+      "titre": "Ma journée",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi sveglio alle sette",
+          "reponse_attendue": "Mi sveglio alle sette"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi alzo alle otto",
+          "reponse_attendue": "Mi alzo alle otto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi lavo",
+          "reponse_attendue": "Mi lavo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi vesto",
+          "reponse_attendue": "Mi vesto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prendo un caffè",
+          "reponse_attendue": "Prendo un caffè"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi riposo la domenica",
+          "reponse_attendue": "Mi riposo la domenica"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-036-01",
+      "niveau": "A1",
+      "apres": "A1-036",
+      "titre": "Une réservation",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Ho una prenotazione",
+          "reponse_attendue": "Ho una prenotazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei una camera",
+          "reponse_attendue": "Vorrei una camera"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La chiave è nella camera",
+          "reponse_attendue": "La chiave è nella camera"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Dov’è il bagno?",
+          "reponse_attendue": "Dov’è il bagno?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vengo da Milano",
+          "reponse_attendue": "Vengo da Milano"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei un biglietto per Roma",
+          "reponse_attendue": "Vorrei un biglietto per Roma"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-042-01",
+      "niveau": "A1",
+      "apres": "A1-042",
+      "titre": "Les achats",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei del formaggio",
+          "reponse_attendue": "Vorrei del formaggio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei questa camicia",
+          "reponse_attendue": "Vorrei questa camicia"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Quanto costano quelle scarpe?",
+          "reponse_attendue": "Quanto costano quelle scarpe?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pago con la carta",
+          "reponse_attendue": "Pago con la carta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei lo scontrino, per favore",
+          "reponse_attendue": "Vorrei lo scontrino, per favore"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Costa cento euro",
+          "reponse_attendue": "Costa cento euro"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A1-048-01",
+      "niveau": "A1",
+      "apres": "A1-048",
+      "titre": "Texte récapitulatif A1",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et les consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Buongiorno, mi chiamo Anna. Sono italiana.",
+          "reponse_attendue": "Buongiorno, mi chiamo Anna. Sono italiana."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Oggi vado in centro in autobus.",
+          "reponse_attendue": "Oggi vado in centro in autobus."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei un biglietto per Roma, per favore.",
+          "reponse_attendue": "Vorrei un biglietto per Roma, per favore."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il treno parte alle nove.",
+          "reponse_attendue": "Il treno parte alle nove."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La stazione è vicino all’albergo.",
+          "reponse_attendue": "La stazione è vicino all’albergo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prendo un caffè e pago con la carta.",
+          "reponse_attendue": "Prendo un caffè e pago con la carta."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Grazie, buona giornata!",
+          "reponse_attendue": "Grazie, buona giornata!"
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-005-01",
+      "niveau": "A2",
+      "apres": "A2-005",
+      "titre": "Le passato prossimo",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Ieri ho lavorato tutto il giorno.",
+          "reponse_attendue": "Ieri ho lavorato tutto il giorno."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sono arrivato alla stazione alle nove.",
+          "reponse_attendue": "Sono arrivato alla stazione alle nove."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ho scritto un messaggio a Luca.",
+          "reponse_attendue": "Ho scritto un messaggio a Luca."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sabato abbiamo visitato un museo.",
+          "reponse_attendue": "Sabato abbiamo visitato un museo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non ho ancora mangiato.",
+          "reponse_attendue": "Non ho ancora mangiato."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non ho visto nessuno.",
+          "reponse_attendue": "Non ho visto nessuno."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-010-01",
+      "niveau": "A2",
+      "apres": "A2-010",
+      "titre": "Pronoms directs",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Il portafoglio? Lo cerco.",
+          "reponse_attendue": "Il portafoglio? Lo cerco."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non trovo le chiavi.",
+          "reponse_attendue": "Non trovo le chiavi."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non le vedo.",
+          "reponse_attendue": "Non le vedo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ho preso il treno.",
+          "reponse_attendue": "Ho preso il treno."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ieri ho visto un film italiano.",
+          "reponse_attendue": "Ieri ho visto un film italiano."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Alla fine abbiamo preso un taxi.",
+          "reponse_attendue": "Alla fine abbiamo preso un taxi."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-015-01",
+      "niveau": "A2",
+      "apres": "A2-015",
+      "titre": "Comparaisons",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi piace viaggiare in Italia.",
+          "reponse_attendue": "Mi piace viaggiare in Italia."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Questo albergo è più economico di quello.",
+          "reponse_attendue": "Questo albergo è più economico di quello."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il treno è veloce come l’autobus.",
+          "reponse_attendue": "Il treno è veloce come l’autobus."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Oggi parlo italiano meglio di ieri.",
+          "reponse_attendue": "Oggi parlo italiano meglio di ieri."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È il ristorante migliore della città.",
+          "reponse_attendue": "È il ristorante migliore della città."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Questa camera è comodissima.",
+          "reponse_attendue": "Questa camera è comodissima."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-020-01",
+      "niveau": "A2",
+      "apres": "A2-020",
+      "titre": "Projets au futur",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Domani partirò per Roma.",
+          "reponse_attendue": "Domani partirò per Roma."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Organizzeremo una gita per domenica.",
+          "reponse_attendue": "Organizzeremo una gita per domenica."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La settimana prossima avrò più tempo.",
+          "reponse_attendue": "La settimana prossima avrò più tempo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sabato farò una passeggiata.",
+          "reponse_attendue": "Sabato farò una passeggiata."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ci torno domani.",
+          "reponse_attendue": "Ci torno domani."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ne prendo due.",
+          "reponse_attendue": "Ne prendo due."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-025-01",
+      "niveau": "A2",
+      "apres": "A2-025",
+      "titre": "Demandes polies",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Posso spostare l’appuntamento a venerdì?",
+          "reponse_attendue": "Posso spostare l’appuntamento a venerdì?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Devo richiamare alle dieci.",
+          "reponse_attendue": "Devo richiamare alle dieci."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Gira a destra dopo la farmacia.",
+          "reponse_attendue": "Gira a destra dopo la farmacia."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non entrare, è pericoloso.",
+          "reponse_attendue": "Non entrare, è pericoloso."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Potrebbe aiutarmi, per favore?",
+          "reponse_attendue": "Potrebbe aiutarmi, per favore?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei un’informazione sul treno.",
+          "reponse_attendue": "Vorrei un’informazione sul treno."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-030-01",
+      "niveau": "A2",
+      "apres": "A2-030",
+      "titre": "Descriptions à l’imparfait",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Da bambino ero molto tranquillo.",
+          "reponse_attendue": "Da bambino ero molto tranquillo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Avevo molti giocattoli.",
+          "reponse_attendue": "Avevo molti giocattoli."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Da piccolo giocavo spesso in giardino.",
+          "reponse_attendue": "Da piccolo giocavo spesso in giardino."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima lavoravo in centro.",
+          "reponse_attendue": "Prima lavoravo in centro."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il ristorante era affollato.",
+          "reponse_attendue": "Il ristorante era affollato."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Faceva caldo e c’era molta gente.",
+          "reponse_attendue": "Faceva caldo e c’era molta gente."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-035-01",
+      "niveau": "A2",
+      "apres": "A2-035",
+      "titre": "Un problème de transport",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mentre aspettavo, è arrivato il treno.",
+          "reponse_attendue": "Mentre aspettavo, è arrivato il treno."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il treno era in ritardo, quindi ho preso un taxi.",
+          "reponse_attendue": "Il treno era in ritardo, quindi ho preso un taxi."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L’anno scorso ho cambiato lavoro.",
+          "reponse_attendue": "L’anno scorso ho cambiato lavoro."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La doccia non funziona.",
+          "reponse_attendue": "La doccia non funziona."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ho perso la coincidenza perché il treno era in ritardo.",
+          "reponse_attendue": "Ho perso la coincidenza perché il treno era in ritardo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il treno è stato cancellato, quindi chiedo un rimborso.",
+          "reponse_attendue": "Il treno è stato cancellato, quindi chiedo un rimborso."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-040-01",
+      "niveau": "A2",
+      "apres": "A2-040",
+      "titre": "Description d’un lieu",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Aggiungi dell’olio e del sale.",
+          "reponse_attendue": "Aggiungi dell’olio e del sale."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mangio molta verdura a pranzo.",
+          "reponse_attendue": "Mangio molta verdura a pranzo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Bevo poca acqua durante il giorno.",
+          "reponse_attendue": "Bevo poca acqua durante il giorno."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È un collega che conosco da anni.",
+          "reponse_attendue": "È un collega che conosco da anni."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi piace il paese dove abito.",
+          "reponse_attendue": "Mi piace il paese dove abito."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È un posto che offre un bel panorama.",
+          "reponse_attendue": "È un posto che offre un bel panorama."
+        }
+      ]
+    },
+    {
+      "id": "DICT-A2-045-01",
+      "niveau": "A2",
+      "apres": "A2-045",
+      "titre": "Texte récapitulatif A2",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez et écrivez. Réécoute libre. Respectez les accents et consonnes doubles.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Secondo me il treno è più comodo.",
+          "reponse_attendue": "Secondo me il treno è più comodo."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Volentieri, ma domani non posso.",
+          "reponse_attendue": "Volentieri, ma domani non posso."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ti scrivo per confermare l’appuntamento.",
+          "reponse_attendue": "Ti scrivo per confermare l’appuntamento."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pioveva quando siamo arrivati a Firenze.",
+          "reponse_attendue": "Pioveva quando siamo arrivati a Firenze."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ho già prenotato una camera.",
+          "reponse_attendue": "Ho già prenotato una camera."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi piacerebbe visitare il centro storico.",
+          "reponse_attendue": "Mi piacerebbe visitare il centro storico."
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Domani partirò presto perché il treno è alle otto.",
+          "reponse_attendue": "Domani partirò presto perché il treno è alle otto."
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-005-01",
+      "niveau": "B1",
+      "apres": "B1-005",
+      "titre": "Un récit personnel",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Non lo vedevo da molti anni",
+          "reponse_attendue": "Non lo vedevo da molti anni",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Per fortuna avevo portato con me il numero dell'albergo",
+          "reponse_attendue": "Per fortuna avevo portato con me il numero dell'albergo",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "All'inizio pensavo di aver perso le chiavi",
+          "reponse_attendue": "All'inizio pensavo di aver perso le chiavi",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Ero deluso dal risultato, ma non ho smesso di allenarmi",
+          "reponse_attendue": "Ero deluso dal risultato, ma non ho smesso di allenarmi",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Nonostante le difficoltà, ho fatto molti progressi",
+          "reponse_attendue": "Nonostante le difficoltà, ho fatto molti progressi",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Ho raggiunto il mio obiettivo grazie a un allenamento regolare",
+          "reponse_attendue": "Ho raggiunto il mio obiettivo grazie a un allenamento regolare",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-010-01",
+      "niveau": "B1",
+      "apres": "B1-010",
+      "titre": "Une opinion",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Ho lavorato in un negozio prima di cambiare mestiere",
+          "reponse_attendue": "Ho lavorato in un negozio prima di cambiare mestiere",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Mi ha chiesto se avevo bisogno di aiuto",
+          "reponse_attendue": "Mi ha chiesto se avevo bisogno di aiuto",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "In breve, i due amici trovano una soluzione insieme",
+          "reponse_attendue": "In breve, i due amici trovano una soluzione insieme",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Il prossimo anno seguirò un corso di italiano",
+          "reponse_attendue": "Il prossimo anno seguirò un corso di italiano",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "È utile esercitarsi ogni giorno perché aiuta a ricordare",
+          "reponse_attendue": "È utile esercitarsi ogni giorno perché aiuta a ricordare",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Per esempio, posso ascoltare un breve dialogo durante una pausa",
+          "reponse_attendue": "Per esempio, posso ascoltare un breve dialogo durante una pausa",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-015-01",
+      "niveau": "B1",
+      "apres": "B1-015",
+      "titre": "Un souhait",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Dipende dal prezzo e dalla durata del viaggio",
+          "reponse_attendue": "Dipende dal prezzo e dalla durata del viaggio",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Dovresti fare una pausa prima di continuare",
+          "reponse_attendue": "Dovresti fare una pausa prima di continuare",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Se hai tempo, possiamo andare al mercato",
+          "reponse_attendue": "Se hai tempo, possiamo andare al mercato",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Non sono sicuro che sia la strada giusta",
+          "reponse_attendue": "Non sono sicuro che sia la strada giusta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Spero che tu trovi un lavoro interessante",
+          "reponse_attendue": "Spero che tu trovi un lavoro interessante",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Voglio che i ragazzi imparino a lavorare insieme",
+          "reponse_attendue": "Voglio che i ragazzi imparino a lavorare insieme",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-020-01",
+      "niveau": "B1",
+      "apres": "B1-020",
+      "titre": "Une réclamation",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Bisogna che tutti partecipino alla riunione",
+          "reponse_attendue": "Bisogna che tutti partecipino alla riunione",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Capisco il tuo punto di vista, ma non sono d'accordo",
+          "reponse_attendue": "Capisco il tuo punto di vista, ma non sono d'accordo",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Da una parte è comodo, dall'altra costa di più",
+          "reponse_attendue": "Da una parte è comodo, dall'altra costa di più",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Potrebbe confermarmi la disponibilità per due persone?",
+          "reponse_attendue": "Potrebbe confermarmi la disponibilità per due persone?",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Vorrei che mi proponesse una soluzione",
+          "reponse_attendue": "Vorrei che mi proponesse una soluzione",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "La camera non corrisponde alla descrizione",
+          "reponse_attendue": "La camera non corrisponde alla descrizione",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-025-01",
+      "niveau": "B1",
+      "apres": "B1-025",
+      "titre": "Un message administratif",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Il riscaldamento non funziona da ieri",
+          "reponse_attendue": "Il riscaldamento non funziona da ieri",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Il dolore peggiora quando cammino",
+          "reponse_attendue": "Il dolore peggiora quando cammino",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Se ho capito bene, ci incontriamo domani alle nove",
+          "reponse_attendue": "Se ho capito bene, ci incontriamo domani alle nove",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Potrebbe farmi un piccolo sconto?",
+          "reponse_attendue": "Potrebbe farmi un piccolo sconto?",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "La richiesta viene inviata per posta",
+          "reponse_attendue": "La richiesta viene inviata per posta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Entro quale data devo consegnare i documenti?",
+          "reponse_attendue": "Entro quale data devo consegnare i documenti?",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-030-01",
+      "niveau": "B1",
+      "apres": "B1-030",
+      "titre": "Un texte sur l’environnement",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "La consegna è prevista per la prossima settimana",
+          "reponse_attendue": "La consegna è prevista per la prossima settimana",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Avevamo prenotato il treno, ma c'è stato uno sciopero",
+          "reponse_attendue": "Avevamo prenotato il treno, ma c'è stato uno sciopero",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Il sindaco ha dichiarato che i lavori erano quasi finiti",
+          "reponse_attendue": "Il sindaco ha dichiarato che i lavori erano quasi finiti",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Per proteggere i dati, uso una password diversa",
+          "reponse_attendue": "Per proteggere i dati, uso una password diversa",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Cerco di ridurre il consumo di energia per risparmiare",
+          "reponse_attendue": "Cerco di ridurre il consumo di energia per risparmiare",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Dato che abito vicino al lavoro, vado spesso a piedi",
+          "reponse_attendue": "Dato che abito vicino al lavoro, vado spesso a piedi",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-035-01",
+      "niveau": "B1",
+      "apres": "B1-035",
+      "titre": "Un échange professionnel",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "Organizzo le sedute affinché ci sia tempo per recuperare",
+          "reponse_attendue": "Organizzo le sedute affinché ci sia tempo per recuperare",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Ogni famiglia conserva le proprie ricette",
+          "reponse_attendue": "Ogni famiglia conserva le proprie ricette",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Firenze è una città che offre molto agli amanti dell'arte",
+          "reponse_attendue": "Firenze è una città che offre molto agli amanti dell'arte",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Sono felice di poter aiutare i miei amici",
+          "reponse_attendue": "Sono felice di poter aiutare i miei amici",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Seguo un corso per sviluppare nuove competenze",
+          "reponse_attendue": "Seguo un corso per sviluppare nuove competenze",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Vorrei un lavoro con più responsabilità",
+          "reponse_attendue": "Vorrei un lavoro con più responsabilità",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-040-01",
+      "niveau": "B1",
+      "apres": "B1-040",
+      "titre": "Un courrier personnel",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "In città ci sono più servizi rispetto alla campagna",
+          "reponse_attendue": "In città ci sono più servizi rispetto alla campagna",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "La partenza è stata rinviata di mezz'ora",
+          "reponse_attendue": "La partenza è stata rinviata di mezz'ora",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Secondo lei, imparare cose nuove è fondamentale",
+          "reponse_attendue": "Secondo lei, imparare cose nuove è fondamentale",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "L'articolo parla delle abitudini di viaggio",
+          "reponse_attendue": "L'articolo parla delle abitudini di viaggio",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Mi sono trovato bene e spero di tornarci presto",
+          "reponse_attendue": "Mi sono trovato bene e spero di tornarci presto",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Fammi sapere quando verrai a trovarmi",
+          "reponse_attendue": "Fammi sapere quando verrai a trovarmi",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B1-045-01",
+      "niveau": "B1",
+      "apres": "B1-045",
+      "titre": "Texte récapitulatif B1",
+      "mode": "ecran",
+      "consigne_fr": "Écoutez chaque phrase, puis écrivez-la. Les accents, les consonnes doubles et les mots sont contrôlés.",
+      "items": [
+        {
+          "audio_it": "In attesa di un Suo riscontro, porgo cordiali saluti",
+          "reponse_attendue": "In attesa di un Suo riscontro, porgo cordiali saluti",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Innanzitutto vorrei spiegare perché pratico sport",
+          "reponse_attendue": "Innanzitutto vorrei spiegare perché pratico sport",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Nonostante il costo, questa soluzione mi sembra utile",
+          "reponse_attendue": "Nonostante il costo, questa soluzione mi sembra utile",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Non conosco il termine preciso, ma posso spiegare di che cosa si tratta",
+          "reponse_attendue": "Non conosco il termine preciso, ma posso spiegare di che cosa si tratta",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Avevamo organizzato tutto, ma abbiamo dovuto cambiare programma",
+          "reponse_attendue": "Avevamo organizzato tutto, ma abbiamo dovuto cambiare programma",
+          "type": "phrase"
+        },
+        {
+          "audio_it": "Secondo me, sarebbe meglio trovare un compromesso",
+          "reponse_attendue": "Secondo me, sarebbe meglio trovare un compromesso",
+          "type": "phrase"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-005-01",
+      "niveau": "B2",
+      "apres": "B2-005",
+      "titre": "Dictée de synthèse — Concordance et choix du mode",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi dispiace che tu non abbia ricevuto l'invito",
+          "reponse_attendue": "Mi dispiace che tu non abbia ricevuto l'invito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non sapevo che avessero già firmato il contratto",
+          "reponse_attendue": "Non sapevo che avessero già firmato il contratto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sospetto che abbiano frainteso le istruzioni",
+          "reponse_attendue": "Sospetto che abbiano frainteso le istruzioni"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pensavo che avesse avvisato tutti prima di partire",
+          "reponse_attendue": "Pensavo che avesse avvisato tutti prima di partire"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È evidente che la situazione è cambiata",
+          "reponse_attendue": "È evidente che la situazione è cambiata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Dubito che la notizia sia attendibile",
+          "reponse_attendue": "Dubito che la notizia sia attendibile"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sono sicuro che abbiamo rispettato la scadenza",
+          "reponse_attendue": "Sono sicuro che abbiamo rispettato la scadenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non ero sicuro che avessero ricevuto il documento",
+          "reponse_attendue": "Non ero sicuro che avessero ricevuto il documento"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-010-01",
+      "niveau": "B2",
+      "apres": "B2-010",
+      "titre": "Dictée de synthèse — But, conséquence et conditions",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Benché sia costoso, il progetto merita attenzione",
+          "reponse_attendue": "Benché sia costoso, il progetto merita attenzione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Nonostante le difficoltà, siamo riusciti a concludere",
+          "reponse_attendue": "Nonostante le difficoltà, siamo riusciti a concludere"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pur riconoscendo i rischi, ritengo che valga la pena tentare",
+          "reponse_attendue": "Pur riconoscendo i rischi, ritengo che valga la pena tentare"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sebbene il metodo sia efficace, richiede molto tempo",
+          "reponse_attendue": "Sebbene il metodo sia efficace, richiede molto tempo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ti spiego il procedimento affinché tu possa ripeterlo",
+          "reponse_attendue": "Ti spiego il procedimento affinché tu possa ripeterlo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Era così stanco che si addormentò subito",
+          "reponse_attendue": "Era così stanco che si addormentò subito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preparo un riepilogo perché tutti possano seguire il dibattito",
+          "reponse_attendue": "Preparo un riepilogo perché tutti possano seguire il dibattito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Accetterei a condizione che i costi fossero chiari",
+          "reponse_attendue": "Accetterei a condizione che i costi fossero chiari"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-015-01",
+      "niveau": "B2",
+      "apres": "B2-015",
+      "titre": "Dictée de synthèse — Si impersonnel et passivant",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Il regolamento è stato modificato di recente",
+          "reponse_attendue": "Il regolamento è stato modificato di recente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "I candidati verranno informati per iscritto",
+          "reponse_attendue": "I candidati verranno informati per iscritto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le richieste vengono esaminate in ordine di arrivo",
+          "reponse_attendue": "Le richieste vengono esaminate in ordine di arrivo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il documento è stato restituito perché mancava una firma",
+          "reponse_attendue": "Il documento è stato restituito perché mancava una firma"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In questa sala si parla a bassa voce",
+          "reponse_attendue": "In questa sala si parla a bassa voce"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Si prevedono ulteriori controlli",
+          "reponse_attendue": "Si prevedono ulteriori controlli"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Si valutano le offerte in base alla qualità e al prezzo",
+          "reponse_attendue": "Si valutano le offerte in base alla qualità e al prezzo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ci si comporta con rispetto anche quando non si è d'accordo",
+          "reponse_attendue": "Ci si comporta con rispetto anche quando non si è d'accordo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-020-01",
+      "niveau": "B2",
+      "apres": "B2-020",
+      "titre": "Dictée de synthèse — Reformuler et synthétiser",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Poiché mancano alcuni dati, è prematuro decidere",
+          "reponse_attendue": "Poiché mancano alcuni dati, è prematuro decidere"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il piano è ambizioso; tuttavia, le risorse sono limitate",
+          "reponse_attendue": "Il piano è ambizioso; tuttavia, le risorse sono limitate"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "I risultati sono coerenti; pertanto, possiamo proseguire",
+          "reponse_attendue": "I risultati sono coerenti; pertanto, possiamo proseguire"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Inoltre, la proposta ridurrebbe i tempi di attesa",
+          "reponse_attendue": "Inoltre, la proposta ridurrebbe i tempi di attesa"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Per quanto riguarda i costi, occorre un'ulteriore verifica",
+          "reponse_attendue": "Per quanto riguarda i costi, occorre un'ulteriore verifica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A scanso di equivoci, non stiamo annullando il progetto",
+          "reponse_attendue": "A scanso di equivoci, non stiamo annullando il progetto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In sostanza, il nodo centrale è la mancanza di tempo",
+          "reponse_attendue": "In sostanza, il nodo centrale è la mancanza di tempo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In altre parole, proponiamo di procedere per tappe",
+          "reponse_attendue": "In altre parole, proponiamo di procedere per tappe"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-025-01",
+      "niveau": "B2",
+      "apres": "B2-025",
+      "titre": "Dictée de synthèse — Organiser une prise de parole",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Non possiamo rinunciare a tutte le garanzie",
+          "reponse_attendue": "Non possiamo rinunciare a tutte le garanzie"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Saremmo disposti a rivedere il prezzo entro certi limiti",
+          "reponse_attendue": "Saremmo disposti a rivedere il prezzo entro certi limiti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Potrei accettare una consegna più tarda se mi garantiste la qualità",
+          "reponse_attendue": "Potrei accettare una consegna più tarda se mi garantiste la qualità"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Proporrei di fissare un termine intermedio",
+          "reponse_attendue": "Proporrei di fissare un termine intermedio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di entrare nel merito, vorrei chiarire l'obiettivo",
+          "reponse_attendue": "Prima di entrare nel merito, vorrei chiarire l'obiettivo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Passiamo ora alle possibili alternative",
+          "reponse_attendue": "Passiamo ora alle possibili alternative"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Affronterò prima i vantaggi, poi i principali rischi",
+          "reponse_attendue": "Affronterò prima i vantaggi, poi i principali rischi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Per concludere, non esiste una soluzione adatta a tutti",
+          "reponse_attendue": "Per concludere, non esiste una soluzione adatta a tutti"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-030-01",
+      "niveau": "B2",
+      "apres": "B2-030",
+      "titre": "Dictée de synthèse — Correspondance formelle",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi sono occupato della gestione dei rapporti con i clienti",
+          "reponse_attendue": "Mi sono occupato della gestione dei rapporti con i clienti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ho imparato a coordinare persone con esigenze diverse",
+          "reponse_attendue": "Ho imparato a coordinare persone con esigenze diverse"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ritengo pertinente la mia esperienza nella gestione dei progetti",
+          "reponse_attendue": "Ritengo pertinente la mia esperienza nella gestione dei progetti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Abbiamo ridotto i ritardi migliorando l'organizzazione del lavoro",
+          "reponse_attendue": "Abbiamo ridotto i ritardi migliorando l'organizzazione del lavoro"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Gentile dottoressa, Le scrivo in merito alla Sua richiesta",
+          "reponse_attendue": "Gentile dottoressa, Le scrivo in merito alla Sua richiesta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In allegato trova il riepilogo delle condizioni concordate",
+          "reponse_attendue": "In allegato trova il riepilogo delle condizioni concordate"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le sarei grato se potesse inviarmi una copia del documento",
+          "reponse_attendue": "Le sarei grato se potesse inviarmi una copia del documento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In attesa di un riscontro, porgo cordiali saluti",
+          "reponse_attendue": "In attesa di un riscontro, porgo cordiali saluti"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-035-01",
+      "niveau": "B2",
+      "apres": "B2-035",
+      "titre": "Dictée de synthèse — Actualité et vérification des sources",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Il dolore si è accentuato negli ultimi giorni",
+          "reponse_attendue": "Il dolore si è accentuato negli ultimi giorni"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non so se i due sintomi siano collegati",
+          "reponse_attendue": "Non so se i due sintomi siano collegati"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Avverto questo fastidio da circa una settimana",
+          "reponse_attendue": "Avverto questo fastidio da circa una settimana"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei capire a che cosa serve questo accertamento",
+          "reponse_attendue": "Vorrei capire a che cosa serve questo accertamento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La notizia non è stata ancora confermata",
+          "reponse_attendue": "La notizia non è stata ancora confermata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il giornale precisa che si tratta di una stima",
+          "reponse_attendue": "Il giornale precisa che si tratta di una stima"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Stando al comunicato, l'incontro sarebbe stato rinviato",
+          "reponse_attendue": "Stando al comunicato, l'incontro sarebbe stato rinviato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di condividerla, controllerei la fonte originale",
+          "reponse_attendue": "Prima di condividerla, controllerei la fonte originale"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-040-01",
+      "niveau": "B2",
+      "apres": "B2-040",
+      "titre": "Dictée de synthèse — Ville, mobilité et politiques publiques",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "La potenza disponibile non coincide con l'energia accumulata",
+          "reponse_attendue": "La potenza disponibile non coincide con l'energia accumulata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La produzione varia in funzione delle condizioni meteorologiche",
+          "reponse_attendue": "La produzione varia in funzione delle condizioni meteorologiche"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'autonomia dipende dalla capacità di accumulo e dai consumi",
+          "reponse_attendue": "L'autonomia dipende dalla capacità di accumulo e dai consumi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Darei la priorità alla riduzione dei consumi evitabili",
+          "reponse_attendue": "Darei la priorità alla riduzione dei consumi evitabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Un servizio frequente renderebbe il trasporto pubblico più attraente",
+          "reponse_attendue": "Un servizio frequente renderebbe il trasporto pubblico più attraente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non basta limitare il traffico se mancano alternative praticabili",
+          "reponse_attendue": "Non basta limitare il traffico se mancano alternative praticabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il piano dovrebbe migliorare l'accessibilità senza penalizzare i residenti",
+          "reponse_attendue": "Il piano dovrebbe migliorare l'accessibilità senza penalizzare i residenti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Temo che alcune persone incontrino maggiori difficoltà negli spostamenti",
+          "reponse_attendue": "Temo che alcune persone incontrino maggiori difficoltà negli spostamenti"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-045-01",
+      "niveau": "B2",
+      "apres": "B2-045",
+      "titre": "Dictée de synthèse — Sport, préparation et performance",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Man mano che progredisco, aumento la complessità dei testi",
+          "reponse_attendue": "Man mano che progredisco, aumento la complessità dei testi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La ripetizione è utile purché non diventi puramente meccanica",
+          "reponse_attendue": "La ripetizione è utile purché non diventi puramente meccanica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preferisco alternare lo studio delle regole alla pratica concreta",
+          "reponse_attendue": "Preferisco alternare lo studio delle regole alla pratica concreta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Cerco di capire la causa dell'errore prima di ripetere l'esercizio",
+          "reponse_attendue": "Cerco di capire la causa dell'errore prima di ripetere l'esercizio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una prestazione isolata non riflette necessariamente il livello abituale",
+          "reponse_attendue": "Una prestazione isolata non riflette necessariamente il livello abituale"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il recupero fa parte della preparazione",
+          "reponse_attendue": "Il recupero fa parte della preparazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il risultato è incoraggiante, ma va inserito nel suo contesto",
+          "reponse_attendue": "Il risultato è incoraggiante, ma va inserito nel suo contesto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Confronterei prove svolte in condizioni simili",
+          "reponse_attendue": "Confronterei prove svolte in condizioni simili"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-050-01",
+      "niveau": "B2",
+      "apres": "B2-050",
+      "titre": "Dictée de synthèse — Registre familier et soutenu",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Il modo di parlare cambia in base al contesto e alla provenienza",
+          "reponse_attendue": "Il modo di parlare cambia in base al contesto e alla provenienza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una forma colloquiale non è necessariamente adatta a una lettera formale",
+          "reponse_attendue": "Una forma colloquiale non è necessariamente adatta a una lettera formale"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Chiedo di ripetere senza dare per scontato che l'altra persona sbagli",
+          "reponse_attendue": "Chiedo di ripetere senza dare per scontato che l'altra persona sbagli"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le varietà regionali fanno parte della ricchezza linguistica",
+          "reponse_attendue": "Le varietà regionali fanno parte della ricchezza linguistica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Si prega di confermare la propria presenza",
+          "reponse_attendue": "Si prega di confermare la propria presenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi scusi, potrebbe dedicarmi qualche minuto?",
+          "reponse_attendue": "Mi scusi, potrebbe dedicarmi qualche minuto?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le andrebbe di partecipare all'incontro di venerdì?",
+          "reponse_attendue": "Le andrebbe di partecipare all'incontro di venerdì?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ti dispiace darmi una mano?",
+          "reponse_attendue": "Ti dispiace darmi una mano?"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-055-01",
+      "niveau": "B2",
+      "apres": "B2-055",
+      "titre": "Dictée de synthèse — Décrire un processus et donner des instructions",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Ti riferisco solo ciò che è stato confermato",
+          "reponse_attendue": "Ti riferisco solo ciò che è stato confermato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Cerchiamo di distinguere i fatti dalle interpretazioni",
+          "reponse_attendue": "Cerchiamo di distinguere i fatti dalle interpretazioni"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In breve, occorre presentare la richiesta entro venerdì",
+          "reponse_attendue": "In breve, occorre presentare la richiesta entro venerdì"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Resta da chiarire se sia necessario un appuntamento",
+          "reponse_attendue": "Resta da chiarire se sia necessario un appuntamento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di iniziare, assicuratevi di avere tutto il materiale",
+          "reponse_attendue": "Prima di iniziare, assicuratevi di avere tutto il materiale"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una volta completata la verifica, si può procedere alla configurazione",
+          "reponse_attendue": "Una volta completata la verifica, si può procedere alla configurazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il passaggio successivo consiste nel salvare una copia dei dati",
+          "reponse_attendue": "Il passaggio successivo consiste nel salvare una copia dei dati"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Verifico che il sistema abbia registrato correttamente le modifiche",
+          "reponse_attendue": "Verifico che il sistema abbia registrato correttamente le modifiche"
+        }
+      ]
+    },
+    {
+      "id": "DICT-B2-060-01",
+      "niveau": "B2",
+      "apres": "B2-060",
+      "titre": "Dictée de synthèse — Synthèse B2 : défendre et adapter un point de vue",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi permetta di aggiungere una breve considerazione",
+          "reponse_attendue": "Mi permetta di aggiungere una breve considerazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Se non ho frainteso, la sua obiezione riguarda i tempi",
+          "reponse_attendue": "Se non ho frainteso, la sua obiezione riguarda i tempi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Posso intervenire su quest'ultimo punto?",
+          "reponse_attendue": "Posso intervenire su quest'ultimo punto?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi fermo qui e lascio la parola agli altri",
+          "reponse_attendue": "Mi fermo qui e lascio la parola agli altri"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Benché le esigenze siano diverse, esiste un terreno comune",
+          "reponse_attendue": "Benché le esigenze siano diverse, esiste un terreno comune"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Se avessimo valutato prima le alternative, avremmo evitato alcuni problemi",
+          "reponse_attendue": "Se avessimo valutato prima le alternative, avremmo evitato alcuni problemi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Proporrei di chiarire gli obiettivi e confrontare le alternative in base a criteri condivisi",
+          "reponse_attendue": "Proporrei di chiarire gli obiettivi e confrontare le alternative in base a criteri condivisi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Questa è la mia conclusione, ma sono disponibile a rivederla alla luce di nuovi elementi",
+          "reponse_attendue": "Questa è la mia conclusione, ma sono disponibile a rivederla alla luce di nuovi elementi"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-005-01",
+      "niveau": "C1",
+      "apres": "C1-005",
+      "titre": "Dictée de synthèse — Subordonnées finales et conditionnelles",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Per quanto convincente sia la proposta, resta un'incognita",
+          "reponse_attendue": "Per quanto convincente sia la proposta, resta un'incognita"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Benché il termine sia scaduto, si valuteranno eventuali deroghe",
+          "reponse_attendue": "Benché il termine sia scaduto, si valuteranno eventuali deroghe"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ammesso che i costi siano sostenibili, occorre comunque definire le priorità",
+          "reponse_attendue": "Ammesso che i costi siano sostenibili, occorre comunque definire le priorità"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non escluderei una deroga, purché non comprometta le garanzie",
+          "reponse_attendue": "Non escluderei una deroga, purché non comprometta le garanzie"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Affinché l'accordo abbia effetto, occorre sottoscriverlo",
+          "reponse_attendue": "Affinché l'accordo abbia effetto, occorre sottoscriverlo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A meno che non emergano nuovi elementi, procederemo come previsto",
+          "reponse_attendue": "A meno che non emergano nuovi elementi, procederemo come previsto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Siamo disposti a collaborare a condizione che siano rispettati i termini",
+          "reponse_attendue": "Siamo disposti a collaborare a condizione che siano rispettati i termini"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Provvederemo agli adempimenti necessari, purché le istruzioni siano chiare",
+          "reponse_attendue": "Provvederemo agli adempimenti necessari, purché le istruzioni siano chiare"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-010-01",
+      "niveau": "C1",
+      "apres": "C1-010",
+      "titre": "Dictée de synthèse — Modalisation épistémique",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "È proprio questo dettaglio che cambia la prospettiva",
+          "reponse_attendue": "È proprio questo dettaglio che cambia la prospettiva"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non è il prezzo a preoccuparmi, bensì l'affidabilità",
+          "reponse_attendue": "Non è il prezzo a preoccuparmi, bensì l'affidabilità"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È sulla qualità del servizio che vorrei richiamare l'attenzione",
+          "reponse_attendue": "È sulla qualità del servizio che vorrei richiamare l'attenzione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ciò che conta è che il criterio sia applicato in modo uniforme",
+          "reponse_attendue": "Ciò che conta è che il criterio sia applicato in modo uniforme"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Secondo fonti non ancora verificate, l'intesa sarebbe imminente",
+          "reponse_attendue": "Secondo fonti non ancora verificate, l'intesa sarebbe imminente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "È verosimile che il dato sia stato sottostimato",
+          "reponse_attendue": "È verosimile che il dato sia stato sottostimato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non disponiamo di riscontri sufficienti per avvalorare tale ipotesi",
+          "reponse_attendue": "Non disponiamo di riscontri sufficienti per avvalorare tale ipotesi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A quanto pare, il documento non sarebbe ancora definitivo",
+          "reponse_attendue": "A quanto pare, il documento non sarebbe ancora definitivo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-015-01",
+      "niveau": "C1",
+      "apres": "C1-015",
+      "titre": "Dictée de synthèse — Connecteurs de concession et rectification",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Ti andrebbe di dare un'occhiata alla bozza?",
+          "reponse_attendue": "Ti andrebbe di dare un'occhiata alla bozza?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le sarei grato se potesse esaminare la documentazione",
+          "reponse_attendue": "Le sarei grato se potesse esaminare la documentazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Resto a disposizione per ogni eventuale chiarimento",
+          "reponse_attendue": "Resto a disposizione per ogni eventuale chiarimento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La scelta del registro dipende dal rapporto con il destinatario",
+          "reponse_attendue": "La scelta del registro dipende dal rapporto con il destinatario"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non si tratta di un rifiuto, anzi è un invito a precisare meglio",
+          "reponse_attendue": "Non si tratta di un rifiuto, anzi è un invito a precisare meglio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il problema non è quantitativo, semmai organizzativo",
+          "reponse_attendue": "Il problema non è quantitativo, semmai organizzativo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ciononostante, non rinuncerei a verificare la proposta",
+          "reponse_attendue": "Ciononostante, non rinuncerei a verificare la proposta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A ben vedere, le due posizioni non sono del tutto inconciliabili",
+          "reponse_attendue": "A ben vedere, le due posizioni non sono del tutto inconciliabili"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-020-01",
+      "niveau": "C1",
+      "apres": "C1-020",
+      "titre": "Dictée de synthèse — Argumenter à partir de preuves",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei articolare il ragionamento in tre passaggi",
+          "reponse_attendue": "Vorrei articolare il ragionamento in tre passaggi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di affrontare le obiezioni, occorre chiarire la premessa",
+          "reponse_attendue": "Prima di affrontare le obiezioni, occorre chiarire la premessa"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vengo ora alle implicazioni pratiche della proposta",
+          "reponse_attendue": "Vengo ora alle implicazioni pratiche della proposta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Per concludere, distinguerei le misure immediate da quelle strutturali",
+          "reponse_attendue": "Per concludere, distinguerei le misure immediate da quelle strutturali"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "I risultati sembrano corroborare l'ipotesi iniziale",
+          "reponse_attendue": "I risultati sembrano corroborare l'ipotesi iniziale"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Un caso isolato non basta a confutare una tendenza",
+          "reponse_attendue": "Un caso isolato non basta a confutare una tendenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A sostegno della tesi citerei soltanto dati verificabili",
+          "reponse_attendue": "A sostegno della tesi citerei soltanto dati verificabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Occorre esplicitare i limiti metodologici prima di avanzare conclusioni",
+          "reponse_attendue": "Occorre esplicitare i limiti metodologici prima di avanzare conclusioni"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-025-01",
+      "niveau": "C1",
+      "apres": "C1-025",
+      "titre": "Dictée de synthèse — Rapport d'activité et indicateurs",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi consenta di riprendere il filo del discorso",
+          "reponse_attendue": "Mi consenta di riprendere il filo del discorso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei tornare brevemente al punto sollevato in precedenza",
+          "reponse_attendue": "Vorrei tornare brevemente al punto sollevato in precedenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Senza interrompere il suo ragionamento, aggiungerei una precisazione",
+          "reponse_attendue": "Senza interrompere il suo ragionamento, aggiungerei una precisazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Le cedo volentieri la parola, poi riprenderò la questione",
+          "reponse_attendue": "Le cedo volentieri la parola, poi riprenderò la questione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il consuntivo evidenzia uno scostamento rispetto al preventivo",
+          "reponse_attendue": "Il consuntivo evidenzia uno scostamento rispetto al preventivo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La quota è salita dal venti al venticinque per cento",
+          "reponse_attendue": "La quota è salita dal venti al venticinque per cento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'aumento equivale a cinque punti percentuali",
+          "reponse_attendue": "L'aumento equivale a cinque punti percentuali"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ritengo opportuno distinguere la variazione relativa da quella assoluta",
+          "reponse_attendue": "Ritengo opportuno distinguere la variazione relativa da quella assoluta"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-030-01",
+      "niveau": "C1",
+      "apres": "C1-030",
+      "titre": "Dictée de synthèse — Correspondance administrative",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Ho maturato esperienza nella gestione di situazioni conflittuali",
+          "reponse_attendue": "Ho maturato esperienza nella gestione di situazioni conflittuali"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi sono assunto la responsabilità di coordinare il passaggio",
+          "reponse_attendue": "Mi sono assunto la responsabilità di coordinare il passaggio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ritengo che la capacità di ascolto sia stata determinante",
+          "reponse_attendue": "Ritengo che la capacità di ascolto sia stata determinante"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei valorizzare queste competenze in un contesto più ampio",
+          "reponse_attendue": "Vorrei valorizzare queste competenze in un contesto più ampio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Con riferimento alla comunicazione ricevuta, chiedo un chiarimento",
+          "reponse_attendue": "Con riferimento alla comunicazione ricevuta, chiedo un chiarimento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Si prega di indicare la decorrenza del provvedimento",
+          "reponse_attendue": "Si prega di indicare la decorrenza del provvedimento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Gradirei ricevere conferma dell'avvenuta acquisizione dell'istanza",
+          "reponse_attendue": "Gradirei ricevere conferma dell'avvenuta acquisizione dell'istanza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Resto in attesa di un riscontro scritto entro il termine indicato",
+          "reponse_attendue": "Resto in attesa di un riscontro scritto entro il termine indicato"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-035-01",
+      "niveau": "C1",
+      "apres": "C1-035",
+      "titre": "Dictée de synthèse — Comprendre un article d'opinion",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei comprendere quali siano le alternative e i rispettivi rischi",
+          "reponse_attendue": "Vorrei comprendere quali siano le alternative e i rispettivi rischi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Se ho capito bene, l'esame non permette da solo di formulare una diagnosi",
+          "reponse_attendue": "Se ho capito bene, l'esame non permette da solo di formulare una diagnosi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Mi potrebbe spiegare quali sintomi richiedano un controllo?",
+          "reponse_attendue": "Mi potrebbe spiegare quali sintomi richiedano un controllo?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di decidere, avrei bisogno di chiarire alcuni aspetti del percorso",
+          "reponse_attendue": "Prima di decidere, avrei bisogno di chiarire alcuni aspetti del percorso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'editoriale adotta un taglio esplicitamente critico",
+          "reponse_attendue": "L'editoriale adotta un taglio esplicitamente critico"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'autore attribuisce agli oppositori una posizione che andrebbe verificata",
+          "reponse_attendue": "L'autore attribuisce agli oppositori una posizione che andrebbe verificata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il dato citato non coincide necessariamente con la conclusione dell'articolo",
+          "reponse_attendue": "Il dato citato non coincide necessariamente con la conclusione dell'articolo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Distinguerei la ricostruzione dei fatti dalla presa di posizione",
+          "reponse_attendue": "Distinguerei la ricostruzione dei fatti dalla presa di posizione"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-040-01",
+      "niveau": "C1",
+      "apres": "C1-040",
+      "titre": "Dictée de synthèse — Transition énergétique et arbitrages",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Una risposta formulata con sicurezza può contenere informazioni inesatte",
+          "reponse_attendue": "Una risposta formulata con sicurezza può contenere informazioni inesatte"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La qualità del risultato dipende anche dal contesto d'uso",
+          "reponse_attendue": "La qualità del risultato dipende anche dal contesto d'uso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non affiderei una decisione delicata a un sistema privo di supervisione",
+          "reponse_attendue": "Non affiderei una decisione delicata a un sistema privo di supervisione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Occorre verificare le fonti e rendere espliciti i criteri di valutazione",
+          "reponse_attendue": "Occorre verificare le fonti e rendere espliciti i criteri di valutazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La produzione annua non coincide con la disponibilità in ogni momento",
+          "reponse_attendue": "La produzione annua non coincide con la disponibilità in ogni momento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'accumulo consente di spostare nel tempo una parte dell'energia",
+          "reponse_attendue": "L'accumulo consente di spostare nel tempo una parte dell'energia"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Confronterei gli scenari a parità di ipotesi di consumo",
+          "reponse_attendue": "Confronterei gli scenari a parità di ipotesi di consumo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La scelta dipende dal compromesso tra investimento e continuità del servizio",
+          "reponse_attendue": "La scelta dipende dal compromesso tra investimento e continuità del servizio"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-045-01",
+      "niveau": "C1",
+      "apres": "C1-045",
+      "titre": "Dictée de synthèse — Architecture et patrimoine",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Un risultato isolato non permette di valutare l'efficacia dell'intero programma",
+          "reponse_attendue": "Un risultato isolato non permette di valutare l'efficacia dell'intero programma"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il confronto è attendibile soltanto se le condizioni sono comparabili",
+          "reponse_attendue": "Il confronto è attendibile soltanto se le condizioni sono comparabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Terrei conto del recupero oltre che del carico allenante",
+          "reponse_attendue": "Terrei conto del recupero oltre che del carico allenante"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Se il rendimento calasse sistematicamente, rivedrei le ipotesi di partenza",
+          "reponse_attendue": "Se il rendimento calasse sistematicamente, rivedrei le ipotesi di partenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il restauro mira a preservare le caratteristiche dell'edificio",
+          "reponse_attendue": "Il restauro mira a preservare le caratteristiche dell'edificio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una nuova destinazione d'uso può richiedere interventi compatibili con il contesto",
+          "reponse_attendue": "Una nuova destinazione d'uso può richiedere interventi compatibili con il contesto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Cercherei un equilibrio tra accessibilità e conservazione",
+          "reponse_attendue": "Cercherei un equilibrio tra accessibilità e conservazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il valore storico non dipende unicamente dall'aspetto esteriore",
+          "reponse_attendue": "Il valore storico non dipende unicamente dall'aspetto esteriore"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-050-01",
+      "niveau": "C1",
+      "apres": "C1-050",
+      "titre": "Dictée de synthèse — Lire un récit littéraire",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Eventualmente potremmo concordare una seconda riunione",
+          "reponse_attendue": "Eventualmente potremmo concordare una seconda riunione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Attualmente non disponiamo di una conferma",
+          "reponse_attendue": "Attualmente non disponiamo di una conferma"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non si può pretendere che tutti condividano la stessa opinione",
+          "reponse_attendue": "Non si può pretendere che tutti condividano la stessa opinione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il significato va determinato in base alla frase e non alla somiglianza con il francese",
+          "reponse_attendue": "Il significato va determinato in base alla frase e non alla somiglianza con il francese"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Si chiedeva se quella scelta fosse stata davvero necessaria",
+          "reponse_attendue": "Si chiedeva se quella scelta fosse stata davvero necessaria"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La voce narrante non coincide necessariamente con l'autore",
+          "reponse_attendue": "La voce narrante non coincide necessariamente con l'autore"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il dettaglio acquista significato soltanto a posteriori",
+          "reponse_attendue": "Il dettaglio acquista significato soltanto a posteriori"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Interpreto il silenzio del personaggio come un possibile segno di esitazione",
+          "reponse_attendue": "Interpreto il silenzio del personaggio come un possibile segno di esitazione"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-055-01",
+      "niveau": "C1",
+      "apres": "C1-055",
+      "titre": "Dictée de synthèse — Rédiger une synthèse comparative",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Il documento distingue le operazioni obbligatorie da quelle facoltative",
+          "reponse_attendue": "Il documento distingue le operazioni obbligatorie da quelle facoltative"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'avvertenza si applica soltanto in presenza delle condizioni indicate",
+          "reponse_attendue": "L'avvertenza si applica soltanto in presenza delle condizioni indicate"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Riassumerei i passaggi indispensabili senza omettere le precauzioni",
+          "reponse_attendue": "Riassumerei i passaggi indispensabili senza omettere le precauzioni"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Per ulteriori dettagli, rinvierei il destinatario alla sezione pertinente",
+          "reponse_attendue": "Per ulteriori dettagli, rinvierei il destinatario alla sezione pertinente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "I due contributi affrontano la questione da prospettive complementari",
+          "reponse_attendue": "I due contributi affrontano la questione da prospettive complementari"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il primo insiste sulle cause, mentre il secondo analizza le conseguenze",
+          "reponse_attendue": "Il primo insiste sulle cause, mentre il secondo analizza le conseguenze"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Organizzerei la sintesi intorno a criteri comuni",
+          "reponse_attendue": "Organizzerei la sintesi intorno a criteri comuni"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non attribuirei a entrambi una conclusione sostenuta da uno solo",
+          "reponse_attendue": "Non attribuirei a entrambi una conclusione sostenuta da uno solo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C1-060-01",
+      "niveau": "C1",
+      "apres": "C1-060",
+      "titre": "Dictée de synthèse — Synthèse C1 et adaptation spontanée",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi correggo: intendevo riferirmi al periodo precedente",
+          "reponse_attendue": "Mi correggo: intendevo riferirmi al periodo precedente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non mi viene il termine esatto, ma posso descriverne la funzione",
+          "reponse_attendue": "Non mi viene il termine esatto, ma posso descriverne la funzione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Provo a formulare la stessa idea in modo più preciso",
+          "reponse_attendue": "Provo a formulare la stessa idea in modo più preciso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Se ho usato un'espressione ambigua, la chiarisco subito",
+          "reponse_attendue": "Se ho usato un'espressione ambigua, la chiarisco subito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a una verifica",
+          "reponse_attendue": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a una verifica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A seconda del destinatario, adatterei il registro senza modificare il contenuto",
+          "reponse_attendue": "A seconda del destinatario, adatterei il registro senza modificare il contenuto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non darei per risolto il disaccordo finché non ne fossero chiarite le cause",
+          "reponse_attendue": "Non darei per risolto il disaccordo finché non ne fossero chiarite le cause"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Alla luce delle nuove informazioni, sono disposto a rivedere la mia valutazione",
+          "reponse_attendue": "Alla luce delle nuove informazioni, sono disposto a rivedere la mia valutazione"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-005-01",
+      "niveau": "C2",
+      "apres": "C2-005",
+      "titre": "Dictée de synthèse — Subjonctif indépendant et optatif",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Domani sarebbe partito, finalmente. Perché rimandare ancora?",
+          "reponse_attendue": "Domani sarebbe partito, finalmente. Perché rimandare ancora?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Possibile che nessuno avesse notato quel dettaglio?",
+          "reponse_attendue": "Possibile che nessuno avesse notato quel dettaglio?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il giudizio sembra appartenere al personaggio più che al narratore",
+          "reponse_attendue": "Il giudizio sembra appartenere al personaggio più che al narratore"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'ambiguità della voce narrante è parte dell'effetto ricercato",
+          "reponse_attendue": "L'ambiguità della voce narrante è parte dell'effetto ricercato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Magari fosse così semplice",
+          "reponse_attendue": "Magari fosse così semplice"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Voglia il cielo che non si ripeta",
+          "reponse_attendue": "Voglia il cielo che non si ripeta"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Che si proceda pure, purché restino ferme le garanzie",
+          "reponse_attendue": "Che si proceda pure, purché restino ferme le garanzie"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Sia chiaro che non intendo sottrarmi al confronto",
+          "reponse_attendue": "Sia chiaro che non intendo sottrarmi al confronto"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-010-01",
+      "niveau": "C2",
+      "apres": "C2-010",
+      "titre": "Dictée de synthèse — Relatives complexes et antécédents",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Alla luce dei chiarimenti pervenuti, rivedremo il parere",
+          "reponse_attendue": "Alla luce dei chiarimenti pervenuti, rivedremo il parere"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A fronte di un incremento dei costi, occorre ridefinire le priorità",
+          "reponse_attendue": "A fronte di un incremento dei costi, occorre ridefinire le priorità"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "In virtù dell'accordo, ciascuna parte può chiedere una revisione",
+          "reponse_attendue": "In virtù dell'accordo, ciascuna parte può chiedere una revisione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Al netto delle oscillazioni stagionali, il quadro resta incerto",
+          "reponse_attendue": "Al netto delle oscillazioni stagionali, il quadro resta incerto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il verbale, alla cui stesura ho contribuito, è disponibile",
+          "reponse_attendue": "Il verbale, alla cui stesura ho contribuito, è disponibile"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La commissione ha consultato i tecnici, alcuni dei quali hanno espresso riserve",
+          "reponse_attendue": "La commissione ha consultato i tecnici, alcuni dei quali hanno espresso riserve"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preciserei a quale documento si riferisce il pronome",
+          "reponse_attendue": "Preciserei a quale documento si riferisce il pronome"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Eviterei una relativa che lasci incerto l'antecedente",
+          "reponse_attendue": "Eviterei una relativa che lasci incerto l'antecedente"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-015-01",
+      "niveau": "C2",
+      "apres": "C2-015",
+      "titre": "Dictée de synthèse — Euphémisme et intensification",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Cerchiamo di trovare il bandolo della matassa",
+          "reponse_attendue": "Cerchiamo di trovare il bandolo della matassa"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non farei leva sulla paura per ottenere il consenso",
+          "reponse_attendue": "Non farei leva sulla paura per ottenere il consenso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Veniamo al dunque senza eludere le questioni scomode",
+          "reponse_attendue": "Veniamo al dunque senza eludere le questioni scomode"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non vorrei mettere altra carne al fuoco prima di aver chiarito il punto",
+          "reponse_attendue": "Non vorrei mettere altra carne al fuoco prima di aver chiarito il punto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Definire l'esito interlocutorio è un modo diplomatico per non parlare di fallimento",
+          "reponse_attendue": "Definire l'esito interlocutorio è un modo diplomatico per non parlare di fallimento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non è propriamente un modello di chiarezza",
+          "reponse_attendue": "Non è propriamente un modello di chiarezza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Dire che tutti sono indignati sarebbe un'esagerazione",
+          "reponse_attendue": "Dire che tutti sono indignati sarebbe un'esagerazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preferisco nominare il problema senza ingigantirlo",
+          "reponse_attendue": "Preferisco nominare il problema senza ingigantirlo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-020-01",
+      "niveau": "C2",
+      "apres": "C2-020",
+      "titre": "Dictée de synthèse — Argumentation et charge de la preuve",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Su questo punto, e soltanto su questo, siamo d'accordo",
+          "reponse_attendue": "Su questo punto, e soltanto su questo, siamo d'accordo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una cosa è formulare un'ipotesi, un'altra è dimostrarla",
+          "reponse_attendue": "Una cosa è formulare un'ipotesi, un'altra è dimostrarla"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei separare chiaramente la premessa dalla conclusione",
+          "reponse_attendue": "Vorrei separare chiaramente la premessa dalla conclusione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La pausa serve a rendere percepibile il passaggio logico",
+          "reponse_attendue": "La pausa serve a rendere percepibile il passaggio logico"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Spetta a chi formula l'ipotesi indicare come potrebbe essere verificata",
+          "reponse_attendue": "Spetta a chi formula l'ipotesi indicare come potrebbe essere verificata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'assenza di confutazione non equivale a una conferma",
+          "reponse_attendue": "L'assenza di confutazione non equivale a una conferma"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Quali elementi autorizzano il passaggio dalla premessa alla conclusione?",
+          "reponse_attendue": "Quali elementi autorizzano il passaggio dalla premessa alla conclusione?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non trasferirei l'onere della prova a chi chiede un chiarimento",
+          "reponse_attendue": "Non trasferirei l'onere della prova a chi chiede un chiarimento"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-025-01",
+      "niveau": "C2",
+      "apres": "C2-025",
+      "titre": "Dictée de synthèse — Négociation et sauvegarde des intérêts",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Se ho ben compreso, non contesti l'obiettivo ma il metodo",
+          "reponse_attendue": "Se ho ben compreso, non contesti l'obiettivo ma il metodo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La divergenza verte sul criterio di attribuzione delle risorse",
+          "reponse_attendue": "La divergenza verte sul criterio di attribuzione delle risorse"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Vorrei rispondere al merito dell'obiezione anziché alle intenzioni presunte",
+          "reponse_attendue": "Vorrei rispondere al merito dell'obiezione anziché alle intenzioni presunte"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Su quale presupposto siamo effettivamente in disaccordo?",
+          "reponse_attendue": "Su quale presupposto siamo effettivamente in disaccordo?"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La concessione sarebbe praticabile a fronte di una garanzia equivalente",
+          "reponse_attendue": "La concessione sarebbe praticabile a fronte di una garanzia equivalente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Distinguerei le condizioni inderogabili da quelle negoziabili",
+          "reponse_attendue": "Distinguerei le condizioni inderogabili da quelle negoziabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Prima di impegnarci, definiamo i criteri di verifica reciproca",
+          "reponse_attendue": "Prima di impegnarci, definiamo i criteri di verifica reciproca"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Potremmo concordare una clausola di revisione senza riaprire l'intero accordo",
+          "reponse_attendue": "Potremmo concordare una clausola di revisione senza riaprire l'intero accordo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-030-01",
+      "niveau": "C2",
+      "apres": "C2-030",
+      "titre": "Dictée de synthèse — Langue administrative et accessibilité",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Allo stato attuale possiamo confermare soltanto i seguenti elementi",
+          "reponse_attendue": "Allo stato attuale possiamo confermare soltanto i seguenti elementi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non sarebbe responsabile anticipare una data che non siamo in grado di garantire",
+          "reponse_attendue": "Non sarebbe responsabile anticipare una data che non siamo in grado di garantire"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Forniremo un aggiornamento non appena disporremo di riscontri attendibili",
+          "reponse_attendue": "Forniremo un aggiornamento non appena disporremo di riscontri attendibili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Distingueremo le misure già attuate da quelle ancora allo studio",
+          "reponse_attendue": "Distingueremo le misure già attuate da quelle ancora allo studio"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il termine decorre dalla data di ricezione della comunicazione",
+          "reponse_attendue": "Il termine decorre dalla data di ricezione della comunicazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il provvedimento specifica gli adempimenti richiesti",
+          "reponse_attendue": "Il provvedimento specifica gli adempimenti richiesti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Indicherei in modo esplicito a chi spetta presentare la domanda",
+          "reponse_attendue": "Indicherei in modo esplicito a chi spetta presentare la domanda"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La formulazione semplificata non deve modificare gli obblighi previsti",
+          "reponse_attendue": "La formulazione semplificata non deve modificare gli obblighi previsti"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-035-01",
+      "niveau": "C2",
+      "apres": "C2-035",
+      "titre": "Dictée de synthèse — Discours scientifique et limites",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Una quota passata dal dieci al dodici per cento è cresciuta di due punti percentuali",
+          "reponse_attendue": "Una quota passata dal dieci al dodici per cento è cresciuta di due punti percentuali"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La variazione relativa in questo caso è del venti per cento",
+          "reponse_attendue": "La variazione relativa in questo caso è del venti per cento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il dato aggregato può celare andamenti divergenti nei sottogruppi",
+          "reponse_attendue": "Il dato aggregato può celare andamenti divergenti nei sottogruppi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non estenderei il risultato all'intera popolazione senza valutarne la rappresentatività",
+          "reponse_attendue": "Non estenderei il risultato all'intera popolazione senza valutarne la rappresentatività"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'esito andrebbe replicato in condizioni differenti",
+          "reponse_attendue": "L'esito andrebbe replicato in condizioni differenti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "I dati sono compatibili con l'ipotesi ma non la dimostrano in via esclusiva",
+          "reponse_attendue": "I dati sono compatibili con l'ipotesi ma non la dimostrano in via esclusiva"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La validità esterna dello studio dipende dalla popolazione considerata",
+          "reponse_attendue": "La validità esterna dello studio dipende dalla popolazione considerata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Indicherei quali osservazioni potrebbero mettere in discussione la spiegazione proposta",
+          "reponse_attendue": "Indicherei quali osservazioni potrebbero mettere in discussione la spiegazione proposta"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-040-01",
+      "niveau": "C2",
+      "apres": "C2-040",
+      "titre": "Dictée de synthèse — Économie et effets distributifs",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Una maggiore potenza installata non implica di per sé una maggiore autonomia",
+          "reponse_attendue": "Una maggiore potenza installata non implica di per sé una maggiore autonomia"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il confronto dovrebbe considerare lo stesso periodo e lo stesso perimetro",
+          "reponse_attendue": "Il confronto dovrebbe considerare lo stesso periodo e lo stesso perimetro"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Distinguerei il fabbisogno energetico dal costo sostenuto",
+          "reponse_attendue": "Distinguerei il fabbisogno energetico dal costo sostenuto"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Valuterei le conseguenze lungo il ciclo di vita anziché limitarmi alla fase di utilizzo",
+          "reponse_attendue": "Valuterei le conseguenze lungo il ciclo di vita anziché limitarmi alla fase di utilizzo"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Un incremento medio non implica che tutti ne abbiano beneficiato",
+          "reponse_attendue": "Un incremento medio non implica che tutti ne abbiano beneficiato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "L'incidenza della spesa varia in funzione del reddito",
+          "reponse_attendue": "L'incidenza della spesa varia in funzione del reddito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Esaminerei separatamente gli effetti sui diversi gruppi",
+          "reponse_attendue": "Esaminerei separatamente gli effetti sui diversi gruppi"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Una valutazione complessiva non dovrebbe occultare i costi concentrati su una minoranza",
+          "reponse_attendue": "Una valutazione complessiva non dovrebbe occultare i costi concentrati su una minoranza"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-045-01",
+      "niveau": "C2",
+      "apres": "C2-045",
+      "titre": "Dictée de synthèse — Histoire et stratification du patrimoine",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Un singolo riscontro cronometrico non basta a stabilire una tendenza",
+          "reponse_attendue": "Un singolo riscontro cronometrico non basta a stabilire una tendenza"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La prestazione va interpretata alla luce delle condizioni della prova",
+          "reponse_attendue": "La prestazione va interpretata alla luce delle condizioni della prova"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Confronterei rilevazioni ottenute in condizioni quanto più possibile simili",
+          "reponse_attendue": "Confronterei rilevazioni ottenute in condizioni quanto più possibile simili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il miglioramento osservato non consente di attribuire il merito a un solo fattore",
+          "reponse_attendue": "Il miglioramento osservato non consente di attribuire il merito a un solo fattore"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La stratificazione degli interventi costituisce essa stessa una testimonianza storica",
+          "reponse_attendue": "La stratificazione degli interventi costituisce essa stessa una testimonianza storica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Ripristinare un aspetto precedente non equivale sempre a conservare la storia",
+          "reponse_attendue": "Ripristinare un aspetto precedente non equivale sempre a conservare la storia"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Renderei leggibili le diverse fasi senza cancellarne le tracce",
+          "reponse_attendue": "Renderei leggibili le diverse fasi senza cancellarne le tracce"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La scelta espositiva dovrebbe essere motivata e distinguibile dal reperto",
+          "reponse_attendue": "La scelta espositiva dovrebbe essere motivata e distinguibile dal reperto"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-050-01",
+      "niveau": "C2",
+      "apres": "C2-050",
+      "titre": "Dictée de synthèse — Théâtre et dialogue implicite",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Tra le pietre tace il vento, ma la soglia trattiene ancora un'eco",
+          "reponse_attendue": "Tra le pietre tace il vento, ma la soglia trattiene ancora un'eco"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La pausa metrica entra in tensione con la continuità sintattica",
+          "reponse_attendue": "La pausa metrica entra in tensione con la continuità sintattica"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Leggerei il passo rispettandone le relazioni di senso",
+          "reponse_attendue": "Leggerei il passo rispettandone le relazioni di senso"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La ricorrenza dei suoni può contribuire all'atmosfera senza determinarla da sola",
+          "reponse_attendue": "La ricorrenza dei suoni può contribuire all'atmosfera senza determinarla da sola"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non era questo che volevo sentirti dire",
+          "reponse_attendue": "Non era questo che volevo sentirti dire"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La didascalia suggerisce un'esitazione che contrasta con le parole",
+          "reponse_attendue": "La didascalia suggerisce un'esitazione che contrasta con le parole"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La cortesia apparente può celare un conflitto non dichiarato",
+          "reponse_attendue": "La cortesia apparente può celare un conflitto non dichiarato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Interpreterei la battuta in relazione a ciò che la precede",
+          "reponse_attendue": "Interpreterei la battuta in relazione a ciò che la precede"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-055-01",
+      "niveau": "C2",
+      "apres": "C2-055",
+      "titre": "Dictée de synthèse — Critique d'art et jugement esthétique",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Un comportamento può assumere significati diversi in contesti differenti",
+          "reponse_attendue": "Un comportamento può assumere significati diversi in contesti differenti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non attribuirei automaticamente l'equivoco alla nazionalità degli interlocutori",
+          "reponse_attendue": "Non attribuirei automaticamente l'equivoco alla nazionalità degli interlocutori"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Chiederei quale aspettativa ciascuno abbia associato alla situazione",
+          "reponse_attendue": "Chiederei quale aspettativa ciascuno abbia associato alla situazione"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Proporrei una riformulazione che renda esplicite le aspettative reciproche",
+          "reponse_attendue": "Proporrei una riformulazione che renda esplicite le aspettative reciproche"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Il contrasto cromatico orienta lo sguardo verso il margine della tela",
+          "reponse_attendue": "Il contrasto cromatico orienta lo sguardo verso il margine della tela"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La scelta compositiva può suggerire una tensione senza imporne il significato",
+          "reponse_attendue": "La scelta compositiva può suggerire una tensione senza imporne il significato"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Motiverei il giudizio richiamando elementi precisi dell'opera",
+          "reponse_attendue": "Motiverei il giudizio richiamando elementi precisi dell'opera"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non confonderei la mia reazione personale con un dato oggettivo",
+          "reponse_attendue": "Non confonderei la mia reazione personale con un dato oggettivo"
+        }
+      ]
+    },
+    {
+      "id": "DICT-C2-060-01",
+      "niveau": "C2",
+      "apres": "C2-060",
+      "titre": "Dictée de synthèse — Synthèse C2 et autonomie communicative",
+      "mode": "ecran",
+      "consigne_fr": "Écrivez chaque phrase entendue. Contrôlez accents, apostrophes, consonnes doubles et formes verbales.",
+      "items": [
+        {
+          "type": "phrase",
+          "audio_it": "Mi correggo: il dato si riferisce al periodo precedente",
+          "reponse_attendue": "Mi correggo: il dato si riferisce al periodo precedente"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Non mi viene il termine preciso, ma posso illustrarne il funzionamento",
+          "reponse_attendue": "Non mi viene il termine preciso, ma posso illustrarne il funzionamento"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La domanda mi induce a precisare un presupposto che avevo lasciato implicito",
+          "reponse_attendue": "La domanda mi induce a precisare un presupposto che avevo lasciato implicito"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Preferisco sospendere il giudizio piuttosto che improvvisare una risposta infondata",
+          "reponse_attendue": "Preferisco sospendere il giudizio piuttosto che improvvisare una risposta infondata"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a condizioni verificabili",
+          "reponse_attendue": "Pur condividendo l'obiettivo, ne subordinerei l'attuazione a condizioni verificabili"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "A seconda del destinatario, modulerei il registro preservando le sfumature rilevanti",
+          "reponse_attendue": "A seconda del destinatario, modulerei il registro preservando le sfumature rilevanti"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "La sintesi deve dare conto tanto delle convergenze quanto delle divergenze significative",
+          "reponse_attendue": "La sintesi deve dare conto tanto delle convergenze quanto delle divergenze significative"
+        },
+        {
+          "type": "phrase",
+          "audio_it": "Alla luce di nuovi elementi, sono disposto a rivedere persino una convinzione consolidata",
+          "reponse_attendue": "Alla luce di nuovi elementi, sono disposto a rivedere persino una convinzione consolidata"
+        }
+      ]
+    }
+  ]
+}
