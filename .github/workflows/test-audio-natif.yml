@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Installer le convertisseur audio libre
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Extraire deux syllabes natives du corpus GEMMA figé
         run: |
           python - <<'PY'
