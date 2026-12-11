@@ -1,0 +1,26 @@
+name: TonePerfect — recette publique sans clé ni audio
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/toneperfect_probe.py'
+      - 'recette/test_toneperfect_probe.py'
+      - '.github/workflows/toneperfect-public.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tests locaux — échantillons fictifs, aucune précision mesurée
+        run: python -m unittest discover -s recette -p test_toneperfect_probe.py -v
+      - name: Capacités et références italiennes, aucune clé ni voix transmise
+        run: python recette/toneperfect_probe.py --public-check
