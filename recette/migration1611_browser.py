@@ -23,13 +23,23 @@ def run(browser,source,version):
  with tempfile.TemporaryDirectory() as d:
   root=pathlib.Path(d);site=root/'Italia';shutil.copytree(source,site)
   (root/'check.html').write_text('<!doctype html><title>Recette</title>')
+  (site/'bootstrap-recipe.html').write_text('<!doctype html><title>Installation initiale isolée</title>')
   key=root/'local-key.pem';cert=root/'local-cert.pem'
   subprocess.run(['openssl','req','-x509','-newkey','rsa:2048','-nodes','-keyout',str(key),'-out',str(cert),'-days','1','-subj','/CN=localhost','-addext','subjectAltName=DNS:localhost,IP:127.0.0.1'],check=True,capture_output=True)
   server=subprocess.Popen(['node',str(R/'recette/migration1611_https.cjs'),d,str(key),str(cert)],stdout=subprocess.PIPE,text=True)
   port=int(server.stdout.readline().strip());origin=f'https://127.0.0.1:{port}';base=origin+'/Italia/'
   c=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True,ignore_https_errors=True)
   try:
-   p=c.new_page();p.on('console',lambda msg:print('CONSOLE',msg.type,msg.text,flush=True) if msg.type in ('warning','error') else None);p.on('requestfailed',lambda req:print('FAILED_REQUEST',req.url,req.failure,flush=True));p.on('pageerror',lambda e:print('PAGE_ERROR',e,flush=True));c.on('serviceworker',lambda w:print('WORKER',w.url,flush=True));p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
+   p=c.new_page();p.on('console',lambda msg:print('CONSOLE',msg.type,msg.text,flush=True) if msg.type in ('warning','error') else None);p.on('requestfailed',lambda req:print('FAILED_REQUEST',req.url,req.failure,flush=True));p.on('pageerror',lambda e:print('PAGE_ERROR',e,flush=True));c.on('serviceworker',lambda w:print('WORKER',w.url,flush=True));p.goto(base+'bootstrap-recipe.html',wait_until='domcontentloaded')
+   cdp=c.new_cdp_session(p)
+   cdp.on('ServiceWorker.workerErrorReported',lambda e:print('WORKER_ERROR',json.dumps(e),flush=True))
+   cdp.on('ServiceWorker.workerVersionUpdated',lambda e:print('WORKER_STATE',json.dumps(e),flush=True))
+   cdp.send('ServiceWorker.enable')
+   p.evaluate("async()=>{const r=await navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'});return r.scope}")
+   # Install the exact old worker without simultaneous course-page fetches.
+   until(lambda:p.evaluate("async()=> (await navigator.serviceWorker.getRegistration())?.active?.state==='activated'"),45)
+   print('BOOTSTRAP_INSTALLED',p.evaluate('()=>caches.keys()'),flush=True)
+   p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
    print('TRANSPORT',p.evaluate('()=>({secure:isSecureContext,protocol:performance.getEntriesByType("navigation")[0].nextHopProtocol})'),flush=True)
    assert p.evaluate('()=>isSecureContext && performance.getEntriesByType("navigation")[0].nextHopProtocol==="h2"')
    try:until(lambda:p.evaluate('()=>!!navigator.serviceWorker.controller'),45)
