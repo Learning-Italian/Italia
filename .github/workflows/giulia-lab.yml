@@ -1,0 +1,46 @@
+name: Giulia — recette navigateur des 32 étapes et des vrais fichiers audio
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/giulia_lab_*'
+      - '.github/workflows/giulia-lab.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: giulia-lecon-pilote-recherche
+          path: giulia-voix-pilote
+          run-id: 48786657583
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Assembler le prototype isolé
+        run: |
+          cp recette/giulia_lab_page.html giulia-voix-pilote/index.html
+          cp recette/giulia_lab_style.css giulia-voix-pilote/lab.css
+          cp recette/giulia_lab_app.js giulia-voix-pilote/lab.js
+          cp recette/giulia_voice_bank.cjs giulia-voix-pilote/giulia_voice_bank.cjs.js
+          cp recette/giulia_rehearsal.cjs giulia-voix-pilote/rehearsal.js
+          echo 'window.ItaliaRehearsal=Object.freeze({rehearsal});' >> giulia-voix-pilote/rehearsal.js
+      - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - run: python recette/giulia_lab_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: giulia-recette-32-etapes
+          path: |
+            giulia-voix-pilote/
+            rapport-giulia-browser.json
+          retention-days: 30
