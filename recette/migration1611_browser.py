@@ -1,4 +1,4 @@
-import contextlib,functools,http.server,json,pathlib,shutil,tempfile,threading,time
+import contextlib,functools,http.server,json,pathlib,shutil,tempfile,threading,time,subprocess
 from playwright.sync_api import sync_playwright,expect
 R=pathlib.Path.cwd()
 class RecipeServer(http.server.ThreadingHTTPServer):
@@ -23,11 +23,15 @@ def run(browser,source,version):
  with tempfile.TemporaryDirectory() as d:
   root=pathlib.Path(d);site=root/'Italia';shutil.copytree(source,site)
   (root/'check.html').write_text('<!doctype html><title>Recette</title>')
-  server=RecipeServer(('127.0.0.1',0),functools.partial(NoConditionalCache,directory=d));threading.Thread(target=server.serve_forever,daemon=True).start()
-  origin=f'http://127.0.0.1:{server.server_port}';base=origin+'/Italia/'
-  c=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True)
+  key=root/'local-key.pem';cert=root/'local-cert.pem'
+  subprocess.run(['openssl','req','-x509','-newkey','rsa:2048','-nodes','-keyout',str(key),'-out',str(cert),'-days','1','-subj','/CN=localhost','-addext','subjectAltName=DNS:localhost,IP:127.0.0.1'],check=True,capture_output=True)
+  server=subprocess.Popen(['node',str(R/'recette/migration1611_https.cjs'),d,str(key),str(cert)],stdout=subprocess.PIPE,text=True)
+  port=int(server.stdout.readline().strip());origin=f'https://127.0.0.1:{port}';base=origin+'/Italia/'
+  c=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True,ignore_https_errors=True)
   try:
    p=c.new_page();p.on('console',lambda msg:print('CONSOLE',msg.type,msg.text,flush=True) if msg.type in ('warning','error') else None);p.on('requestfailed',lambda req:print('FAILED_REQUEST',req.url,req.failure,flush=True));p.on('pageerror',lambda e:print('PAGE_ERROR',e,flush=True));c.on('serviceworker',lambda w:print('WORKER',w.url,flush=True));p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
+   print('TRANSPORT',p.evaluate('()=>({secure:isSecureContext,protocol:performance.getEntriesByType("navigation")[0].nextHopProtocol})'),flush=True)
+   assert p.evaluate('()=>isSecureContext && performance.getEntriesByType("navigation")[0].nextHopProtocol==="h2"')
    try:until(lambda:p.evaluate('()=>!!navigator.serviceWorker.controller'),45)
    except AssertionError:
     print('OLD_REGISTRATION',p.evaluate('async()=>{const r=await navigator.serviceWorker.getRegistration();return {active:r?.active?.state,waiting:r?.waiting?.state,installing:r?.installing?.state,caches:await caches.keys()}}'),flush=True);raise
@@ -54,9 +58,9 @@ def run(browser,source,version):
    page.goto(base+'mise-a-jour.html');expect(page.locator('h1')).to_have_text('ITALIA — Mise à jour sécurisée');page.locator('#update').click();expect(page.locator('#open')).to_be_visible(timeout=20000)
    c.set_offline(True);page.goto(base,wait_until='domcontentloaded');page.locator('nav [data-route="library"]').tap();expect(page.get_by_role('heading',name='Bibliothèque',exact=True)).to_be_visible()
    print('PASS_MIGRATION',version,'->1.6.11','nonempty_progress_preserved=True','foreign_future_caches_preserved=True','offline_library=True',flush=True)
-  finally:c.close();server.shutdown();server.server_close()
+  finally:c.close();server.terminate();server.wait(timeout=10)
 with sync_playwright() as pw:
- b=pw.chromium.launch()
+ b=pw.chromium.launch(args=['--ignore-certificate-errors'])
  try:
   run(b,R/'old152','1.5.2')
  finally:b.close()

@@ -27,7 +27,16 @@ jobs:
           run-id: 48786657583
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: bank
+      - uses: actions/cache@v4
+        id: candidate-cache
+        with:
+          path: |
+            old169
+            candidate1611
+            migration-identity.json
+          key: italia1611-exact-16f18b99a34648a30bb1f7c0a0938ee7b3173584de08708009bbde55b0c2da4a
       - name: Reconstruction de la version avec le même encodeur que l’archive originale
+        if: steps.candidate-cache.outputs.cache-hit != 'true'
         run: |
           docker run --rm -v "$PWD:/work" -w /work debian:13-slim bash -ec 'apt-get update -qq && apt-get install -y --no-install-recommends python3 ffmpeg >/dev/null && ffmpeg -version | head -1 && python3 recette/migration1611_build.py'
           sudo chown -R "$(id -u):$(id -g)" old169 candidate1611 migration-identity.json
@@ -37,4 +46,13 @@ jobs:
           path: old152
           persist-credentials: false
       - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - name: Vérifier l'identité de la version exacte avant le test
+        run: |
+          python - <<'PY'
+          import hashlib,pathlib,json
+          p=pathlib.Path('candidate1611')
+          tree=hashlib.sha256(''.join(f'{x.relative_to(p).as_posix()}\0{hashlib.sha256(x.read_bytes()).hexdigest()}\n' for x in sorted(p.rglob('*')) if x.is_file()).encode()).hexdigest()
+          assert tree=='16f18b99a34648a30bb1f7c0a0938ee7b3173584de08708009bbde55b0c2da4a',tree
+          print('VERIFIED_EXACT_RELEASE',tree)
+          PY
       - run: python recette/migration1611_browser.py
