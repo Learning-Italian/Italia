@@ -1,0 +1,43 @@
+name: ITALIA — contrôle lecture native HTTPS
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/test-audio-natif-browser.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - name: Vérifier lecture audio native et absence de service worker
+        run: |
+          python - <<'PY'
+          import urllib.request,hashlib,base64,re
+          from playwright.sync_api import sync_playwright
+          url='https://learning-italian.github.io//Italia/test-29-8-audio.html'
+          with urllib.request.urlopen(url,timeout=20) as r:
+              html=r.read().decode()
+              assert r.status==200 and r.geturl()==url
+          b=base64.b64decode(re.search(r'src="data:audio/mpeg;base64,([A-Za-z0-9+/=]+)"',html)[1],validate=True)
+          assert hashlib.sha256(b).hexdigest()=='fb1fd9cfac6c39acb6a9b4e589e0a34c64e4024f76b8f0a8112deef7878764aa'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              page=browser.new_page(viewport={'width':393,'height':852},is_mobile=True,has_touch=True)
+              page.goto(url,wait_until='domcontentloaded')
+              assert page.locator('h1').inner_text()=='ITALIA — test 29.8 · audio'
+              assert page.evaluate('() => isSecureContext && !navigator.serviceWorker.controller')
+              assert page.locator('#pair').input_value()=='0'
+              page.locator('#listen').click()
+              page.locator('#status').filter(has_text='Référence terminée').wait_for(timeout=15000)
+              d=page.locator('#native').evaluate('(a) => ({ended:a.ended,duration:a.duration,currentTime:a.currentTime,error:!!a.error})')
+              assert d['ended'] and not d['error'] and d['duration']>0,d
+              print('HTTP 200, exact embedded MP3, native playback complete in Chromium:',d)
+              browser.close()
+          PY
