@@ -13,22 +13,26 @@ from sklearn.pipeline import make_pipeline
 def collect_all():
  raw=download('https://data.mendeley.com/public-api/zip/dm5n5dzrp2/download/1')
  assert hashlib.sha256(raw).hexdigest()==PIN,'Dataset checksum mismatch'
- waves={};tables={}
- def walk(data,depth=0):
+ waves={};tables={};ambiguous=set();locations={}
+ def walk(data,depth=0,parent=''):
   if depth>1:raise ValueError('Nested archive limit')
   with zipfile.ZipFile(io.BytesIO(data)) as z:
    assert sum(x.file_size for x in z.infolist())<=LIMIT
    for info in z.infolist():
     n=Path(info.filename).name
-    if n.lower().endswith('.zip') and depth==0:walk(z.read(info),depth+1)
+    if n.lower().endswith('.zip') and depth==0:walk(z.read(info),depth+1,parent+'/'+info.filename)
     elif re.fullmatch(r'[A-Za-z0-9]+\.wav',n,re.I):
      v=z.read(info)
-     if n.upper() in waves and waves[n.upper()]!=v:raise ValueError('Duplicate recording differs')
-     waves[n.upper()]=v
+     key=n.upper()
+     locations.setdefault(key,[]).append(parent+'/'+info.filename)
+     if key in waves and waves[key]!=v:ambiguous.add(key)
+     else:waves[key]=v
     elif n in ('Stops.csv','Nasals.csv','Liquids.csv','Affricates.csv','Fricatives.csv'):
      tables[n]=list(csv.DictReader(io.StringIO(z.read(info).decode('utf-8-sig'))))
  walk(raw)
  assert len(tables)==5, sorted(tables)
+ print('Ambiguous basenames excluded:',len(ambiguous),json.dumps({k:locations[k] for k in sorted(ambiguous)[:8]}),flush=True)
+ for key in ambiguous:waves.pop(key,None)
  return waves,tables
 def vec(raw):
  f=features(raw)
@@ -85,7 +89,7 @@ def main():
       x=[];y=[]
       for r in rs:x.extend([r['diff'],-r['diff']]);y.extend([1,0])
       return make_pipeline(StandardScaler(with_mean=False),LogisticRegression(C=.25,fit_intercept=False,max_iter=1000,random_state=0)).fit(x,y)
-     if len({r['speaker'] for r in train})<3:
+     if len({r['speaker'] for r in train})<3 or len(train)<6:
       result.extend(dict(consonant=c,speaker=sp,status='abstain') for _ in test);continue
      inner=[]
      for val in sorted({r['speaker'] for r in train}):
