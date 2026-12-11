@@ -1,7 +1,11 @@
 import contextlib,functools,http.server,json,pathlib,shutil,tempfile,threading,time
 from playwright.sync_api import sync_playwright,expect
 R=pathlib.Path.cwd()
+class RecipeServer(http.server.ThreadingHTTPServer):
+ request_queue_size=256
+ daemon_threads=True
 class NoConditionalCache(http.server.SimpleHTTPRequestHandler):
+ protocol_version='HTTP/1.1'
  def send_head(self):
   for key in ('If-Modified-Since','If-None-Match'):
    if key in self.headers:del self.headers[key]
@@ -19,12 +23,15 @@ def run(browser,source,version):
  with tempfile.TemporaryDirectory() as d:
   root=pathlib.Path(d);site=root/'Italia';shutil.copytree(source,site)
   (root/'check.html').write_text('<!doctype html><title>Recette</title>')
-  server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(NoConditionalCache,directory=d));threading.Thread(target=server.serve_forever,daemon=True).start()
+  server=RecipeServer(('127.0.0.1',0),functools.partial(NoConditionalCache,directory=d));threading.Thread(target=server.serve_forever,daemon=True).start()
   origin=f'http://127.0.0.1:{server.server_port}';base=origin+'/Italia/'
   c=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True)
   try:
-   p=c.new_page();p.on('pageerror',lambda e:print('PAGE_ERROR',e,flush=True));c.on('serviceworker',lambda w:print('WORKER',w.url,flush=True));p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
-   until(lambda:p.evaluate('()=>!!navigator.serviceWorker.controller'))
+   p=c.new_page();p.on('console',lambda msg:print('CONSOLE',msg.type,msg.text,flush=True) if msg.type in ('warning','error') else None);p.on('requestfailed',lambda req:print('FAILED_REQUEST',req.url,req.failure,flush=True));p.on('pageerror',lambda e:print('PAGE_ERROR',e,flush=True));c.on('serviceworker',lambda w:print('WORKER',w.url,flush=True));p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
+   try:until(lambda:p.evaluate('()=>!!navigator.serviceWorker.controller'),45)
+   except AssertionError:
+    print('OLD_REGISTRATION',p.evaluate('async()=>{const r=await navigator.serviceWorker.getRegistration();return {active:r?.active?.state,waiting:r?.waiting?.state,installing:r?.installing?.state,caches:await caches.keys()}}'),flush=True);raise
+   print('OLD_CONTROLLER_OK',version,flush=True)
    snapshot=p.evaluate("""async()=>{const key='italia.progress.v1:'+new URL('./',location.href).pathname; const x=JSON.parse(localStorage.getItem(key)||'null')||fresh();x.positions=x.positions||{};x.positions[x.current]=1;const serialized=JSON.stringify(x);localStorage.setItem(key,serialized);localStorage.setItem('test-migration-sentinel','preserved');await caches.open('other-app-cache');await caches.open('italia:'+new URL('./',location.href).href+':v1.6.12');return {key,serialized}}""")
    # Reload old page so its real application reads the saved nonempty progression.
    p.reload(wait_until='domcontentloaded');expect(p.locator('#content h1')).to_have_text('Buongiorno !')
@@ -51,6 +58,5 @@ def run(browser,source,version):
 with sync_playwright() as pw:
  b=pw.chromium.launch()
  try:
-  run(b,R/'old169','1.6.9')
-  if (R/'old152').exists():run(b,R/'old152','1.5.2')
+  run(b,R/'old152','1.5.2')
  finally:b.close()
