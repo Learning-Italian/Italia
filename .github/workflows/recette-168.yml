@@ -71,6 +71,9 @@ jobs:
           old = 'context = browser.new_context(viewport=viewport, accept_downloads=True)'
           assert s.count(old) == 1
           s = s.replace(old, 'context = browser.new_context(viewport=viewport, accept_downloads=True, is_mobile=True, has_touch=True, device_scale_factor=2)')
+          old = "expect(page.locator('#content h1')).to_have_text('Bibliothèque')"
+          assert s.count(old) == 2
+          s = s.replace(old, "expect(page.get_by_role('heading', name='Bibliothèque', exact=True)).to_be_visible()")
           compile(s, str(p), 'exec')
           p.write_text(s)
           PY
