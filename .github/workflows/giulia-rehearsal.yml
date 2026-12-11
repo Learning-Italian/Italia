@@ -1,0 +1,26 @@
+name: Giulia — recette de séquencement de la leçon réelle 1.6.9
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/giulia_rehearsal*'
+      - '.github/workflows/giulia-rehearsal.yml'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extraire le script original sans modifier la leçon
+        run: |
+          echo 'b06c61cb2c317f16e814f9fd123538fb561a23b4744c9df2286fe520be222462  ITALIA_1.6.9_Sources_et_tests.zip' | sha256sum --check
+          unzip -p ITALIA_1.6.9_Sources_et_tests.zip pilot-core.js > "$RUNNER_TEMP/pilot-original.cjs"
+          PILOT_CORE="$RUNNER_TEMP/pilot-original.cjs" node --test recette/giulia_rehearsal.test.cjs

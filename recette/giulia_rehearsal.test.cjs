@@ -1,0 +1,15 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {rehearsal}=require('./giulia_rehearsal.cjs');
+const P=require(process.env.PILOT_CORE);
+function setup(overrides={}){
+ const log=[];let online=true,engine;
+ engine=rehearsal({items:P.items,say:async p=>{log.push(['say',p.lang,p.text]);return {status:'ended'}},listen:async p=>{log.push(['listen',p.language,p.itemId]);return {status:'heard',text:'test'}},stopMedia:()=>log.push(['stop']),isOnline:()=>online,...overrides});
+ return {engine,log,offline:()=>{online=false},online:()=>{online=true}};
+}
+test('all original six blocks and all lesson items run in order, no grade',async()=>{const {engine,log}=setup();await engine.run();assert.equal(P.blocks.length,6);assert.equal(engine.snapshot.index,P.items.length);assert.equal(engine.snapshot.status,'finished');assert.equal(engine.snapshot.events.length,P.items.filter(x=>x.type==='question').length);assert.ok(engine.snapshot.events.every(x=>x.outcome==='transcript_received'));assert.ok(log.filter(x=>x[0]==='listen').every(x=>x[1]==='it-IT'));for(let i=0;i<log.length;i++)if(log[i][0]==='listen')assert.deepEqual(log[i-1],['say','fr-FR','À toi.']);});
+test('failed audio does not activate microphone or advance',async()=>{let mic=0;const {engine}=setup({say:async()=>({status:'failed'}),listen:async()=>{mic++}});await engine.run();assert.equal(engine.snapshot.index,0);assert.equal(engine.snapshot.status,'audio_unavailable');assert.equal(mic,0);});
+test('offline start refuses playback',async()=>{const s=setup();s.offline();await s.engine.run();assert.equal(s.engine.snapshot.status,'offline');assert.equal(s.log.length,0);});
+test('pause during playback cannot activate mic or advance',async()=>{let resolve;const {engine}=setup({say:()=>new Promise(r=>resolve=r)});const p=engine.run();engine.stop();resolve({status:'ended'});await p;assert.equal(engine.snapshot.index,0);assert.equal(engine.snapshot.status,'paused');});
+test('two uncertain answers pause without grading or advancement',async()=>{const q=P.items.find(x=>x.type==='question');const {engine}=setup({items:[q],listen:async()=>({status:'heard',text:'',ambiguous:true})});await engine.run();assert.equal(engine.snapshot.index,0);assert.equal(engine.snapshot.status,'uncertain');assert.equal(engine.snapshot.events.length,2);assert.ok(engine.snapshot.events.every(x=>x.outcome==='unassessed'));});
+test('network loss while listening preserves completed item, explicit resume',async()=>{let resolve;let online=true,calls=0;const q=P.items.find(x=>x.type==='question');const e=rehearsal({items:[P.items[0],q],say:async()=>({status:'ended'}),listen:()=>{calls++;return calls===1?new Promise(r=>resolve=r):Promise.resolve({status:'heard',text:'test'});},stopMedia:()=>{},isOnline:()=>online});const p=e.run();while(!resolve)await new Promise(r=>setImmediate(r));online=false;resolve({status:'heard',text:'test'});await p;assert.equal(e.snapshot.index,1);assert.equal(e.snapshot.status,'offline');online=true;assert.equal(calls,1);await e.run();assert.equal(e.snapshot.status,'finished');assert.equal(calls,2);});
