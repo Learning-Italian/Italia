@@ -3,6 +3,9 @@ on:
   push:
     branches:
       - recette/italia-1.6.8
+    paths:
+      - 'ITALIA_1.6.8_Sources_et_tests.zip'
+      - '.github/workflows/recette-168.yml'
 permissions:
   contents: read
 jobs:
@@ -74,6 +77,19 @@ jobs:
           old = "expect(page.locator('#content h1')).to_have_text('Bibliothèque')"
           assert s.count(old) == 2
           s = s.replace(old, "expect(page.get_by_role('heading', name='Bibliothèque', exact=True)).to_be_visible()")
+          # Le diagnostic vocal matériel ne doit pas bloquer la recette DOM.
+          # Les API vocales ci-dessous sont simulées uniquement dans cette page de test.
+          needle = '    errors = []'
+          assert s.count(needle) == 1
+          stub = """    context.add_init_script('''if (location.pathname.endsWith('/diagnostic-vocal.html')) {
+              for (const k of ['SpeechRecognition','webkitSpeechRecognition']) Object.defineProperty(window,k,{configurable:true,value:undefined});
+              Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices:()=>[]}});
+            }''')
+              print('Diagnostic : API vocales simulées ; interface et export uniquement.')"""
+          # Construire explicitement les lignes de code, sans modifier l'application.
+          stub = '\n'.join(["    context.add_init_script(\"\"\"if (location.pathname.endsWith('/diagnostic-vocal.html')) { for (const k of ['SpeechRecognition','webkitSpeechRecognition']) Object.defineProperty(window,k,{configurable:true,value:undefined}); Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices:()=>[]}}); }\"\"\")","    print('Diagnostic : API vocales simulées ; interface et export uniquement.')"])
+          s = s.replace(needle, stub+'\n'+needle)
+          s = s.replace('.click()', '.tap()')
           compile(s, str(p), 'exec')
           p.write_text(s)
           PY
