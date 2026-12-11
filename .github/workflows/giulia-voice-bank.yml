@@ -1,0 +1,22 @@
+name: Giulia — lecture bilingue sécurisée, recette unitaire
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/giulia_voice_bank*'
+      - '.github/workflows/giulia-voice-bank.yml'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check recette/giulia_voice_bank.cjs && node --test recette/giulia_voice_bank.test.cjs
