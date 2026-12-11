@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
       - name: Installer le laboratoire indépendant
         run: |
-          npm install --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1
+          npm install --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1 esbuild@0.25.12
           python -m pip install playwright==1.57.0 huggingface_hub==0.36.0
           python -m playwright install --with-deps chromium
           sudo apt-get update

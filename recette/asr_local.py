@@ -10,12 +10,12 @@ HTML='''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="v
 JS='''let asr;
 window.prepare=async()=>{
  const t=performance.now();
- const {pipeline,env}=await import('/lib/transformers.web.min.js');
+ const {pipeline,env}=await import('/lib/asr-bundle.mjs');
  env.allowRemoteModels=false; env.allowLocalModels=true;
  env.localModelPath='/models/'; env.useBrowserCache=false;
  if(!env.backends?.onnx?.wasm)throw Error('Moteur WASM non initialisé');
  env.backends.onnx.wasm.wasmPaths='/lib/';
- env.backends.onnx.wasm.numThreads=1;
+ env.backends.onnx.wasm.numThreads=1; env.backends.onnx.wasm.proxy=false;
  asr=await pipeline('automatic-speech-recognition','onnx-community/whisper-tiny',{device:'wasm',dtype:'q8'});
  return performance.now()-t;
 };
@@ -47,6 +47,9 @@ def norm(s):
  return ' '.join(re.findall(r"[^\W_]+",unicodedata.normalize('NFKC',s).casefold(),re.UNICODE))
 def prepare(root):
  (root/'lib').mkdir();(root/'audio').mkdir()
+ bundle_entry=ROOT/'recette'/'bundle-entry.mjs'
+ bundle_entry.write_text("export {pipeline, env} from '@huggingface/transformers';\n",encoding='utf-8')
+ subprocess.run([str(ROOT/'node_modules/.bin/esbuild'),str(bundle_entry),'--bundle','--platform=browser','--format=esm','--target=es2022','--conditions=browser','--loader:.wasm=file','--asset-names=[name]','--outfile='+str(root/'lib/asr-bundle.mjs')],check=True)
  dist=ROOT/'node_modules/@huggingface/transformers/dist'
  assert (dist/'transformers.web.min.js').is_file(), list(dist.iterdir())
  for p in dist.iterdir():
