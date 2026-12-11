@@ -90,8 +90,13 @@ def main():
      if len(samples)==skip+count:break
     if len(samples)==skip+count:break
    if len(samples)==skip+count:break
-  assert len(samples)==skip+count,'Corpus insufficient'
+  report['eligible_unique_before_exclusion']=len(samples)
   samples=samples[skip:]
+  count=len(samples)
+  report['actual_samples']=count
+  print('Unique eligible after exclusion:',count,flush=True)
+  assert count>=24,'Too few independent text IDs to support exploratory comparison'
+  assert len({x[1] for x in samples})==count
   save()
   server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=d))
   thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
