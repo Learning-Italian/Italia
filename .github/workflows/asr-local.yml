@@ -1,0 +1,43 @@
+name: Autonomie ASR WebAssembly hors connexion (laboratoire)
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/asr_local.py'
+      - '.github/workflows/asr-local.yml'
+permissions:
+  contents: read
+jobs:
+  asr-local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer le laboratoire indépendant
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1
+          python -m pip install playwright==1.57.0 huggingface_hub==0.36.0
+          python -m playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg
+      - name: Reconnaissance FR et IT hors réseau, navigateur mobile émulé
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_XET: '1'
+        run: python recette/asr_local.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-asr-local
+          path: resultat-asr-local.json
+          if-no-files-found: warn
+          retention-days: 7
