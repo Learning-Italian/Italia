@@ -1,0 +1,36 @@
+name: ITALIA — contrôle navigateur migration 1.6.11
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/migration-1611-patch.b64'
+      - 'recette/migration1611_*.py'
+      - '.github/workflows/migration1611.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  migration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: giulia-lecon-pilote-recherche
+          run-id: 48786657583
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: bank
+      - name: Reconstruction vérifiée des fichiers de migration
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg >/dev/null
+          python recette/migration1611_build.py
+      - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - run: python recette/migration1611_browser.py

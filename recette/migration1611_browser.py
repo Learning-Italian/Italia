@@ -1,0 +1,42 @@
+import contextlib,functools,http.server,json,pathlib,shutil,tempfile,threading,time
+from playwright.sync_api import sync_playwright,expect
+R=pathlib.Path.cwd()
+def until(fn,timeout=70):
+ end=time.monotonic()+timeout
+ while time.monotonic()<end:
+  if fn():return
+  time.sleep(.25)
+ raise AssertionError('État attendu non atteint')
+def run(browser,source,version):
+ with tempfile.TemporaryDirectory() as d:
+  root=pathlib.Path(d);site=root/'Italia';shutil.copytree(source,site)
+  (root/'check.html').write_text('<!doctype html><title>Recette</title>')
+  server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=d));threading.Thread(target=server.serve_forever,daemon=True).start()
+  origin=f'http://127.0.0.1:{server.server_port}';base=origin+'/Italia/'
+  c=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True)
+  try:
+   p=c.new_page();p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
+   until(lambda:p.evaluate('()=>!!navigator.serviceWorker.controller'))
+   snapshot=p.evaluate("""async()=>{const key='italia.progress.v1:'+new URL('./',location.href).pathname; const x=fresh();x.positions[x.current]=1;const serialized=JSON.stringify(x);localStorage.setItem(key,serialized);localStorage.setItem('test-migration-sentinel','preserved');await caches.open('other-app-cache');await caches.open('italia:'+new URL('./',location.href).href+':v1.6.12');return {key,serialized}}""")
+   # Reload old page so its real application reads the saved nonempty progression.
+   p.reload(wait_until='domcontentloaded');expect(p.locator('#content h1')).to_have_text('Buongiorno !')
+   assert p.evaluate('(k)=>localStorage.getItem(k)',snapshot['key'])==snapshot['serialized']
+   shutil.copytree(R/'candidate1611',site,dirs_exist_ok=True)
+   p.evaluate('async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update()}')
+   until(lambda:p.evaluate('async()=>!!(await navigator.serviceWorker.getRegistration()).waiting'))
+   expect(p.locator('footer')).to_contain_text('V'+version)
+   assert 'italia:'+base+':v'+version in p.evaluate('()=>caches.keys()')
+   check=c.new_page();check.goto(origin+'/check.html');p.close()
+   until(lambda:check.evaluate("""async base=>{const r=await navigator.serviceWorker.getRegistration(base);const k=await caches.keys();return r?.active?.state==='activated'&&k.includes('italia:'+base+':v1.6.11')&&!k.includes('italia:'+base+':v'+VERSION)}""".replace('VERSION',json.dumps(version)),base))
+   page=c.new_page();page.goto(base,wait_until='domcontentloaded');expect(page.locator('footer')).to_contain_text('V1.6.11');expect(page.locator('#content h1')).to_have_text('Buongiorno !')
+   result=page.evaluate("""async key=>({progress:localStorage.getItem(key),sentinel:localStorage.getItem('test-migration-sentinel'),caches:await caches.keys()})""",snapshot['key'])
+   assert result['progress']==snapshot['serialized'] and result['sentinel']=='preserved'
+   assert 'other-app-cache' in result['caches'] and 'italia:'+base+':v1.6.12' in result['caches']
+   page.goto(base+'mise-a-jour.html');expect(page.locator('h1')).to_have_text('ITALIA — Mise à jour sécurisée');page.locator('#update').click();expect(page.locator('#open')).to_be_visible(timeout=20000)
+   c.set_offline(True);page.goto(base,wait_until='domcontentloaded');page.locator('nav [data-route="library"]').tap();expect(page.get_by_role('heading',name='Bibliothèque',exact=True)).to_be_visible()
+   print('PASS_MIGRATION',version,'->1.6.11','nonempty_progress_preserved=True','foreign_future_caches_preserved=True','offline_library=True',flush=True)
+  finally:c.close();server.shutdown();server.server_close()
+with sync_playwright() as pw:
+ b=pw.chromium.launch()
+ try:run(b,R/'old169','1.6.9')
+ finally:b.close()
