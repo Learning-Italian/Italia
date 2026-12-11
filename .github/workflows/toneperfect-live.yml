@@ -1,0 +1,62 @@
+name: TonePerfect — essai vocal réel limité à un crédit
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/autorisation-toneperfect.json'
+permissions:
+  contents: read
+concurrency:
+  group: toneperfect-single-probe
+  cancel-in-progress: false
+jobs:
+  assess:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vérifier autorisation explicite et clé serveur
+        env:
+          TONEPERFECT_API_KEY: ${{ secrets.TONEPERFECT_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          d=json.loads(Path('recette/autorisation-toneperfect.json').read_text())
+          if d.get('authorized') is not True or d.get('max_credits')!=1 or not re.fullmatch(r'[A-Za-z0-9_-]{16,80}',d.get('attempt','')):
+              raise SystemExit('Autorisation absente ou invalide.')
+          if not os.environ.get('TONEPERFECT_API_KEY','').startswith('tp_live_'):
+              raise SystemExit('Clé réelle absente. Aucun appel effectué.')
+          PY
+      - name: Préparer un signal synthétique, aucune voix personnelle
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg
+          espeak-ng -v it -s 145 -w "$RUNNER_TEMP/italia-sample.wav" "Buongiorno, mi chiamo Marco."
+          ffmpeg -nostdin -loglevel error -y -i "$RUNNER_TEMP/italia-sample.wav" -ac 1 -ar 16000 -c:a pcm_s16le "$RUNNER_TEMP/italia-probe.wav"
+      - name: Un seul appel réel, sans répétition automatique
+        env:
+          TONEPERFECT_API_KEY: ${{ secrets.TONEPERFECT_API_KEY }}
+        run: |
+          attempt=$(python -c 'import json;print(json.load(open("recette/autorisation-toneperfect.json"))["attempt"])')
+          python recette/toneperfect_probe.py --audio "$RUNNER_TEMP/italia-probe.wav" --reference "Buongiorno, mi chiamo Marco." --attempt "$attempt" --output rapport-toneperfect.json --accept-transfer
+          python - <<'PY'
+          import json
+          r=json.load(open('rapport-toneperfect.json'))
+          print({k:r.get(k) for k in ('status','model_version','request_seconds','pedagogical_validation','test_only')})
+          if r['status']!='experimental_acoustic_result' or r['test_only']:
+              raise SystemExit('Aucune preuve de score acoustique réel exploitable.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-toneperfect-synthetique
+          path: rapport-toneperfect.json
+          if-no-files-found: warn
+          retention-days: 7
