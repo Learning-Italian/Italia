@@ -1,0 +1,30 @@
+name: GEMMA — contraste simple, double ou absent
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/gemma_three_way.py'
+      - '.github/workflows/gemma-three-way.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2
+      - run: python recette/gemma_three_way.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-gemma-trois-classes
+          path: rapport-gemma-trois-classes.json
+          if-no-files-found: warn
+          retention-days: 30
