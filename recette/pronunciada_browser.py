@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Isolated browser feasibility. Native recordings and artificially changed references only.
 No learner grading, no physical Android claim, no production deployment."""
-import functools,hashlib,http.server,json,math,os,pathlib,re,shutil,subprocess,tempfile,threading,zipfile
+import functools,hashlib,http.server,json,math,os,pathlib,re,shutil,subprocess,tempfile,threading,zipfile,statistics
 import pyarrow.parquet as pq
 from huggingface_hub import HfApi,hf_hub_download
 from playwright.sync_api import sync_playwright
@@ -48,10 +48,11 @@ def main():
  def save():out.write_text(json.dumps(report,indent=2,ensure_ascii=False,allow_nan=False))
  with tempfile.TemporaryDirectory() as d:
   root=pathlib.Path(d);api=HfApi()
-  rev=api.model_info(REPO).sha
+  rev='568fda17cd0064dc49fd4ded480e5dd7c002e3a0'
   assert re.fullmatch('[a-f0-9]{40}',rev)
   zpath=pathlib.Path(hf_hub_download(REPO,'browser/pronunciada-browser.zip',revision=rev))
   report['browser_bundle_revision']=rev;report['browser_bundle_sha256']=sha(zpath)
+  assert report['browser_bundle_sha256']=='b096f9a2c54b58a880e90b74bf75db7d4f27e513a7391f87c6e2eff82cd6bfa8','Unexpected browser archive'
   with zipfile.ZipFile(zpath) as z:
    expected=['pronunciada.js','pronunciada-wasm-main.js','pronunciada-wasm-main.wasm','models/model.onnx','models/pronunciada-it.bin']
    for p in expected:
@@ -66,6 +67,8 @@ def main():
   (root/'audio').mkdir()
   (root/'audio/silence.f32').write_bytes(bytes(64000))
   samples=[];seen=set()
+  skip=12;count=100
+  report['excluded_first_eligible']=skip;report['planned_samples']=count
   for name in sorted(api.list_repo_files(DATA,repo_type='dataset',revision=REV)):
    if not(name.startswith('it_it/test-') and name.endswith('.parquet')):continue
    f=hf_hub_download(DATA,name,repo_type='dataset',revision=REV)
@@ -84,10 +87,11 @@ def main():
      tmp.unlink()
      if not 64000<=dest.stat().st_size<=960000:dest.unlink();continue
      samples.append((sid,rid,ref,t,*c));seen.add(rid)
-     if len(samples)==12:break
-    if len(samples)==12:break
-   if len(samples)==12:break
-  assert len(samples)==12,'Corpus insufficient'
+     if len(samples)==skip+count:break
+    if len(samples)==skip+count:break
+   if len(samples)==skip+count:break
+  assert len(samples)==skip+count,'Corpus insufficient'
+  samples=samples[skip:]
   save()
   server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=d))
   thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
@@ -118,6 +122,8 @@ def main():
      assert isinstance(a,dict) and isinstance(b,dict), ('Invalid return type',type(a).__name__,type(b).__name__)
      if a.get('status')!='experimental' or b.get('status')!='experimental':
       report['rows'].append({'id':rid,'result':'abstain','reason':'signal_rejected'});save();continue
+     if a.get('warnings') or b.get('warnings') or a['words'][wi].get('omitted') or b['words'][wi].get('omitted'):
+      report['rows'].append({'id':rid,'result':'abstain','reason':'warning_or_omission','expected':old,'artificial_reference':repl,'native_ms':a['ms'],'changed_ms':b['ms']});save();continue
      x=a['words'][wi]['phones'][pi];y=b['words'][wi]['phones'][pi]
      assert x['ipa']==old and y['ipa']==repl and all(math.isfinite(z['prob']) for z in [x,y])
      delta=x['prob']-y['prob']
@@ -131,7 +137,15 @@ def main():
     report['browser_inference_validated']=True
     report['summary']={k:sum(r['result']==k for r in report['rows']) for k in ('correct_reference_preferred','wrong_reference_preferred','abstain')}
     report['silence_rejected']=True
+    report['summary']['total']=len(report['rows'])
+    report['summary']['correct_all']=report['summary']['correct_reference_preferred']/count
+    report['summary']['wrong_all']=report['summary']['wrong_reference_preferred']/count
+    report['by_contrast']={k:{v:sum(r.get('expected','')+'/'+r.get('artificial_reference','')==k and r['result']==v for r in report['rows']) for v in ('correct_reference_preferred','wrong_reference_preferred','abstain')} for k in sorted({r.get('expected','')+'/'+r.get('artificial_reference','') for r in report['rows']})}
+    times=sorted(r['native_ms'] for r in report['rows'] if 'native_ms' in r)
+    report['timings_ms']={'median':statistics.median(times),'p90':times[math.ceil(.9*len(times))-1],'max':max(times)} if times else None
+    report['exploratory_reference_discrimination_gate_met']=report['summary']['correct_all']>=.90 and report['summary']['wrong_all']<.05
     browser.close();save()
     print(json.dumps({k:v for k,v in report.items() if k!='rows'},indent=2))
+    assert report['exploratory_reference_discrimination_gate_met'],'Exploratory gate not met; no production enablement'
   finally:server.shutdown();server.server_close();thread.join()
 if __name__=='__main__':main()
