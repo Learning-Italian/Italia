@@ -8,7 +8,7 @@ import torch
 from huggingface_hub import hf_hub_download
 from kokoro import KModel,KPipeline
 REPO='hexgrad/Kokoro-82M'
-REV='b0bbc5ad2fbb5c0164e809871c41b00c0c3b0b19'
+REV='8542409da2986c0ab5d41b3cf0411f7a58caab38'
 ROWS=[
  ('fr-intro','fr','Bienvenue dans ton cours d’italien. Aujourd’hui, nous allons apprendre deux verbes essentiels.'),
  ('it-intro','it','Buongiorno! Oggi impariamo due verbi importanti.'),
