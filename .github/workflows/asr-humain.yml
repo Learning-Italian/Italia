@@ -1,0 +1,48 @@
+name: Comparatif ASR local sur parole humaine (FR IT)
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/asr_humain.py'
+      - '.github/workflows/asr-humain.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [whisper-base, whisper-small]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances locales
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1 esbuild@0.25.12
+          python -m pip install playwright==1.57.0 huggingface_hub==0.36.0 pyarrow==21.0.0
+          python -m playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg
+      - name: Corpus humain FLEURS, cache hors réseau, transcription réelle
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_XET: '1'
+          ITALIA_ASR_MODEL: onnx-community/${{ matrix.model }}
+        run: python recette/asr_humain.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-humain-${{ matrix.model }}
+          path: resultat-asr-local.json
+          if-no-files-found: warn
+          retention-days: 7
