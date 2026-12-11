@@ -50,6 +50,9 @@ def main():
  out=Path('resultat-gemma-classes.json')
  def save():out.write_text(json.dumps(report,indent=2,ensure_ascii=False,allow_nan=False))
  for cls,table in sorted(tables.items()):
+  unlabelled=[r for r in table if r.get('Form','').strip().upper() not in ('S','G','D')]
+  table=[r for r in table if r.get('Form','').strip().upper() in ('S','G','D')]
+  print('Rows without usable label:',cls,len(unlabelled),flush=True)
   forms=sorted({r['Form'].strip().upper() for r in table})
   print('Class',cls,'forms',forms,'rows',len(table),flush=True)
   assert len(forms)==2 and 'S' in forms and forms in (['G','S'],['D','S']),forms
@@ -110,7 +113,7 @@ def main():
    assert len(result)==len(items)
    return result
   a=ev(rows);b=ev(gold)
-  report['classes'][cls]={'complete_pairs':len(rows),'unpaired_entries':skipped,'available_raw_pairs':sum(r['diff'] is not None for r in rows),'raw':summary(a),'manual_duration_baseline':summary(b),'by_consonant':{c:{'raw':summary([r for r in a if r['consonant']==c]),'manual_duration_baseline':summary([r for r in b if r['consonant']==c])} for c in sorted({r['consonant'] for r in a})}}
+  report['classes'][cls]={'complete_pairs':len(rows),'unpaired_entries':skipped,'unlabelled_rows_excluded':len(unlabelled),'available_raw_pairs':sum(r['diff'] is not None for r in rows),'raw':summary(a),'manual_duration_baseline':summary(b),'by_consonant':{c:{'raw':summary([r for r in a if r['consonant']==c]),'manual_duration_baseline':summary([r for r in b if r['consonant']==c])} for c in sorted({r['consonant'] for r in a})}}
   save();print(json.dumps(report['classes'][cls],indent=2),flush=True)
  print(json.dumps(report,indent=2))
 if __name__=='__main__':main()
