@@ -37,8 +37,9 @@ def metadata():
   except Exception as e: errors.append(type(e).__name__+': '+str(e))
  raise RuntimeError('No public GEMMA file manifest: '+str(errors))
 def collect():
- files=metadata()
- print('GEMMA file manifest',[(f.get('filename'),f.get('size')) for f in files[:30]],flush=True)
+ # The publisher's public Download All archive, fixed to version 1.
+ files=[]
+ archive_url='https://data.mendeley.com/public-api/zip/dm5n5dzrp2/download/1'
  samples={}; measurements=[]; hashes={}
  def ingest(name,raw):
   name=Path(name).name
@@ -57,6 +58,9 @@ def collect():
     n=Path(info.filename).name
     if NAME.fullmatch(n) or n.lower().endswith('.csv'): ingest(n,z.read(info))
     elif n.lower().endswith('.zip') and (depth==0):unpack(z.read(info),depth+1)
+ raw=download(archive_url)
+ hashes['GEMMA-v1-download-all.zip']=hashlib.sha256(raw).hexdigest()
+ unpack(raw)
  for f in files:
   n=f.get('filename') or f.get('name') or ''
   if not (NAME.fullmatch(Path(n).name) or n.lower().endswith(('.zip','.csv'))):continue
