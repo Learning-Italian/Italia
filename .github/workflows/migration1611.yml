@@ -13,7 +13,7 @@ permissions:
 jobs:
   migration:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,10 +27,14 @@ jobs:
           run-id: 48786657583
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: bank
-      - name: Reconstruction vérifiée des fichiers de migration
+      - name: Reconstruction de la version avec le même encodeur que l’archive originale
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg >/dev/null
-          python recette/migration1611_build.py
+          docker run --rm -v "$PWD:/work" -w /work debian:13-slim bash -ec 'apt-get update -qq && apt-get install -y --no-install-recommends python3 ffmpeg >/dev/null && ffmpeg -version | head -1 && python3 recette/migration1611_build.py'
+          sudo chown -R "$(id -u):$(id -g)" old169 candidate1611 migration-identity.json
+      - uses: actions/checkout@v4
+        with:
+          ref: f24843b4f8a03664d24fc12c12ae5e05b4023b2e
+          path: old152
+          persist-credentials: false
       - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
       - run: python recette/migration1611_browser.py
