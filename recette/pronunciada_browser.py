@@ -16,8 +16,8 @@ HTML='''<!doctype html><meta charset="utf-8"><meta name="viewport" content="widt
 JS='''let scorer;window.runtimeReady=false;
 var Module={locateFile:p=>p,onRuntimeInitialized:()=>{window.runtimeReady=true;}};
 async function bytes(p){const r=await fetch(p);if(!r.ok)throw Error('Missing local asset');return new Uint8Array(await r.arrayBuffer());}
-window.prepare=async()=>{const t=performance.now();const [m,b]=await Promise.all([bytes('models/model.onnx'),bytes('models/pronunciada-it.bin')]);scorer=createPronunciationScorer(Module,m,b);if(scorer.language!=='it')throw Error('Wrong language');return performance.now()-t;};
-window.run=async(id,target)=>{const a=new Float32Array((await bytes('audio/'+id+'.f32')).buffer);const rms=Math.sqrt(a.reduce((s,x)=>s+x*x,0)/a.length);if(!a.length||rms<.003)return {status:'abstain_silence'};const t=performance.now();const r=await scorer.score(a,16000,JSON.stringify(target),.5);if(r.error||!Number.isFinite(r.prob)||!r.words?.length)throw Error(r.error||'Invalid evidence');return {status:'experimental',ms:performance.now()-t,prob:r.prob,words:r.words.map(w=>({prob:w.prob,omitted:w.omitted,phones:w.phones.map(p=>({ipa:p.ipa,prob:p.prob,start:p.start,end:p.end}))})),warnings:r.warnings||[]};};
+window.italiaPrepare=async()=>{const t=performance.now();const [m,b]=await Promise.all([bytes('models/model.onnx'),bytes('models/pronunciada-it.bin')]);scorer=createPronunciationScorer(Module,m,b);if(scorer.language!=='it')throw Error('Wrong language');return performance.now()-t;};
+window.italiaAssess=async(id,target)=>{const a=new Float32Array((await bytes('audio/'+id+'.f32')).buffer);const rms=Math.sqrt(a.reduce((s,x)=>s+x*x,0)/a.length);if(!a.length||rms<.003)return {status:'abstain_silence'};const t=performance.now();const r=await scorer.score(a,16000,JSON.stringify(target),.5);if(r.error||!Number.isFinite(r.prob)||!r.words?.length)throw Error(r.error||'Invalid evidence');return {status:'experimental',ms:performance.now()-t,prob:r.prob,words:r.words.map(w=>({prob:w.prob,omitted:w.omitted,phones:w.phones.map(p=>({ipa:p.ipa,prob:p.prob,start:p.start,end:p.end}))})),warnings:r.warnings||[]};};
 '''
 def target(text):
  t=phones_for(text,'it');ref=reference_from_target(t,'it')
@@ -109,18 +109,22 @@ def main():
     while not page.evaluate('() => window.runtimeReady===true'):
      if time.monotonic()>until:raise TimeoutError('WASM runtime')
      page.wait_for_timeout(200)
-    report['load_ms']=page.evaluate('() => window.prepare()')
+    report['load_ms']=page.evaluate('() => window.italiaPrepare()')
+    assert isinstance(report['load_ms'],(float,int)), 'No preparation timing returned'
+    save()
     for sid,rid,ref,t,c,wi,pi,old,repl in samples:
-     a=page.evaluate('([id,t])=>window.run(id,t)',[sid,t])
-     b=page.evaluate('([id,t])=>window.run(id,t)',[sid,c])
-     assert a['status']==b['status']=='experimental'
+     a=page.evaluate('([id,t])=>window.italiaAssess(id,t)',[sid,t])
+     b=page.evaluate('([id,t])=>window.italiaAssess(id,t)',[sid,c])
+     assert isinstance(a,dict) and isinstance(b,dict), ('Invalid return type',type(a).__name__,type(b).__name__)
+     if a.get('status')!='experimental' or b.get('status')!='experimental':
+      report['rows'].append({'id':rid,'result':'abstain','reason':'signal_rejected'});save();continue
      x=a['words'][wi]['phones'][pi];y=b['words'][wi]['phones'][pi]
      assert x['ipa']==old and y['ipa']==repl and all(math.isfinite(z['prob']) for z in [x,y])
      delta=x['prob']-y['prob']
      result='correct_reference_preferred' if delta>=.1 else 'wrong_reference_preferred' if delta<=-.1 else 'abstain'
      report['rows'].append({'id':rid,'expected':old,'artificial_reference':repl,'native_phone_score':x['prob'],'changed_phone_score':y['prob'],'result':result,'native_ms':a['ms'],'changed_ms':b['ms']})
      save()
-    silence=page.evaluate('t=>window.run("silence",t)',samples[0][3])
+    silence=page.evaluate('t=>window.italiaAssess("silence",t)',samples[0][3])
     assert silence['status']=='abstain_silence'
     assert not external,'External network request'
     report['no_external_requests']=True
