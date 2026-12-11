@@ -1,0 +1,30 @@
+name: GEMMA — limite de performance avec durées annotées
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/gemma_duration_oracle.py'
+      - '.github/workflows/gemma-duration-oracle.yml'
+permissions:
+  contents: read
+jobs:
+  oracle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2
+      - run: python recette/gemma_duration_oracle.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-durees-annotees
+          path: rapport-gemma-durees-annotees.json
+          if-no-files-found: warn
+          retention-days: 30
