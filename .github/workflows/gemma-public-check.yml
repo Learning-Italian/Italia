@@ -1,0 +1,18 @@
+name: ITALIA — contrôle HTTPS public du prototype
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/gemma-public-check.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Vérifier le fichier publié et son empreinte exacte
+        run: |
+          curl --fail --silent --show-error --location --max-time 25 -o /tmp/test.html -w 'HTTP %{http_code} URL %{url_effective}\n' https://learning-italian.github.io/Italia/test-29-8.html
+          echo '7c67447715ebd5505a7ae2357db73140630008354c2728a5b0c9b4c6333058db  /tmp/test.html' | sha256sum --check
