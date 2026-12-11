@@ -1,0 +1,54 @@
+name: Essai acoustique italien CNAM (hors produit)
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/essai-acoustique-cnam.yml'
+permissions:
+  contents: read
+jobs:
+  inference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer le moteur CPU
+        run: |
+          python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.57.3 numpy==2.2.6
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg
+      - name: Inférence acoustique réelle sur signal synthétique
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_XET: '1'
+        run: |
+          set -e
+          espeak-ng -v it -s 140 -w source.wav "Buongiorno, sono molto lieto di parlare italiano."
+          ffmpeg -nostdin -v error -i source.wav -ac 1 -ar 16000 -c:a pcm_s16le prova.wav
+          python - <<'PY'
+          import json, time, wave, hashlib
+          import numpy as np
+          import torch
+          from transformers import AutoModelForCTC, Wav2Vec2Processor
+          model_id = 'Cnam-LMSSC/wav2vec2-italian-phonemizer'
+          revision = '9373b68cac253d695196049f8df3f2985f3db4ae'
+          torch.set_num_threads(2)
+          p = Wav2Vec2Processor.from_pretrained(model_id, revision=revision, trust_remote_code=False)
+          m = AutoModelForCTC.from_pretrained(model_id, revision=revision, use_safetensors=True, trust_remote_code=False).eval()
+          with wave.open('prova.wav', 'rb') as f:
+              assert (f.getnchannels(), f.getframerate(), f.getsampwidth()) == (1, 16000, 2)
+              raw = f.readframes(f.getnframes())
+          audio = np.frombuffer(raw, dtype='<i2').astype(np.float32) / 32768
+          inputs = p(audio, sampling_rate=16000, return_tensors='pt')
+          start = time.monotonic()
+          with torch.inference_mode():
+              logits = m(**inputs).logits
+          assert torch.isfinite(logits).all()
+          decoded = p.batch_decode(logits.argmax(dim=-1))[0]
+          assert decoded.strip(), 'Sortie phonétique vide'
+          print(json.dumps({'model': model_id, 'revision': revision, 'input': 'synthetic_espeak_it', 'audio_sha256': hashlib.sha256(raw).hexdigest(), 'audio_seconds': len(audio)/16000, 'inference_seconds': round(time.monotonic()-start,3), 'phones': decoded, 'pedagogical_validation': False, 'android_validation': False}, ensure_ascii=False))
+          PY
