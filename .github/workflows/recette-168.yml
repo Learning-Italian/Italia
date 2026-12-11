@@ -52,6 +52,28 @@ jobs:
         run: |
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium
+          # Adapter exclusivement le pilote de test, sans modifier la CSP ni les fichiers du site.
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('tools/browser_smoke.py')
+          s = p.read_text()
+          old = "        page.wait_for_function('navigator.serviceWorker && navigator.serviceWorker.controller !== null', timeout=45000)"
+          assert s.count(old) == 1
+          new = """        import time
+                  deadline = time.monotonic() + 45
+                  while not page.evaluate('() => Boolean(navigator.serviceWorker && navigator.serviceWorker.controller)'):
+                      if time.monotonic() >= deadline:
+                          raise AssertionError('Service worker non actif après 45 secondes')
+                      page.wait_for_timeout(250)"""
+          # L'indentation ci-dessus est celle du script Python, non du YAML.
+          new = '\n'.join(['        import time','        deadline = time.monotonic() + 45','        while not page.evaluate("() => Boolean(navigator.serviceWorker && navigator.serviceWorker.controller)"):', '            if time.monotonic() >= deadline:', "                raise AssertionError('Service worker non actif après 45 secondes')", '            page.wait_for_timeout(250)'])
+          s = s.replace(old, new)
+          old = 'context = browser.new_context(viewport=viewport, accept_downloads=True)'
+          assert s.count(old) == 1
+          s = s.replace(old, 'context = browser.new_context(viewport=viewport, accept_downloads=True, is_mobile=True, has_touch=True, device_scale_factor=2)')
+          compile(s, str(p), 'exec')
+          p.write_text(s)
+          PY
           python tools/browser_smoke.py
       - name: Refuser une validation sans archive
         if: steps.archive.outputs.available != 'true'
