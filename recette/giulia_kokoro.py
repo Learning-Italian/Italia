@@ -23,7 +23,7 @@ ROWS=[
  ('it-goodbye','it','Bravissimo! Arrivederci e a presto.'),
  ('fr-end','fr','Nous avons terminé cet exercice. À bientôt pour la prochaine leçon.')]
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-def main():
+def main(expected_count=12):
  torch.set_num_threads(2);torch.manual_seed(42)
  files={n:hf_hub_download(REPO,n,revision=REV) for n in ('config.json','kokoro-v1_0.pth','voices/ff_siwis.pt','voices/if_sara.pt','README.md','VOICES.md')}
  model=KModel(repo_id=REPO,config=files['config.json'],model=files['kokoro-v1_0.pth']).to('cpu').eval()
@@ -57,7 +57,7 @@ def main():
    w.writeframes((np.clip(x,-1,1)*32767).astype('<i2').tobytes())
   row=dict(id=name,language=lang,text=text,phonemes=phones,duration_s=round(len(x)/24000,3),generation_ms=round((time.perf_counter()-start)*1000),rms=round(rms,5),peak=round(peak,5),sha256=sha(dst))
   report['clips'].append(row);print(json.dumps(row,ensure_ascii=False),flush=True)
- assert len(report['clips'])==12
+ assert len(report['clips'])==expected_count
  (root/'rapport.json').write_text(json.dumps(report,indent=2,ensure_ascii=False))
  for n in ['README.md','VOICES.md']:(root/('source-'+n)).write_bytes(Path(files[n]).read_bytes())
  (root/'LIRE.txt').write_text('Prototype de recherche. Voix synthétiques Kokoro, ff_siwis et if_sara. Les textes français et italiens sont séparés. Qualité auditive, accent, consonnes doubles et droits de diffusion commerciale restent à vérifier. Aucun son ne sert de référence de correction phonétique sans validation humaine. Source : https://huggingface.co/'+REPO+'/tree/'+REV+'\n')
