@@ -1,0 +1,32 @@
+name: GEMMA — toutes les classes consonantiques, exploration
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/gemma_classes.py'
+      - '.github/workflows/gemma-classes.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances locales
+        run: python -m pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2
+      - name: Comparaison acoustique et référence de durées annotées
+        run: python recette/gemma_classes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-gemma-classes
+          path: resultat-gemma-classes.json
+          if-no-files-found: warn
+          retention-days: 7
