@@ -69,22 +69,27 @@ class Contrast:
               ctc_cost_a=round(a,4),ctc_cost_b=round(b,4),
               margin=round(abs(a-b),4),seconds=round(seconds,4))
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path,required=True);args=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path,required=True);ap.add_argument('--carrier',action='store_true');args=ap.parse_args()
  engine=Contrast();rows=[]
  with tempfile.TemporaryDirectory() as d:
   d=Path(d)
   for a,fa,b,fb in PAIRS:
    for label,word in [('a',a),('b',b)]:
     for rate in (130,175):
-     subprocess.run(['espeak-ng','-v','it','-s',str(rate),'-w',str(d/'src.wav'),word],check=True)
+     utterance='Dico '+word+' adesso.' if args.carrier else word
+     subprocess.run(['espeak-ng','-v','it','-s',str(rate),'-w',str(d/'src.wav'),utterance],check=True)
      subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(d/'src.wav'),'-ac','1','-ar','16000','-c:a','pcm_s16le',str(d/'audio.wav')],check=True)
-     row=engine.compare(audio(d/'audio.wav'),fa,fb)
+     def candidates(forms):
+      if not args.carrier: return forms
+      return [prefix+' '+f+' '+suffix for prefix in ('diko','diːko','d̪iko','d̪iːko') for f in forms for suffix in ('adɛsːo','adɛsso','adesːo','adesso')]
+     row=engine.compare(audio(d/'audio.wav'),candidates(fa),candidates(fb))
+     row['no_feedback_reason']='no_human_calibration' if row['greedy'] else 'empty_decoding'
      row.update(pair=[a,b],word=word,expected=label,rate=rate)
      rows.append(row)
  # Silence must be refused before inference; no learner feedback is generated.
  summary=dict(samples=len(rows),greedy_matches=sum(r['greedy_choice']==r['expected'] for r in rows),
               ctc_matches=sum(r['ctc_choice']==r['expected'] for r in rows))
- report=dict(model=MODEL,revision=REV,synthetic_only=True,pedagogical_validation=False,android_validation=False,summary=summary,rows=rows)
+ report=dict(model=MODEL,revision=REV,synthetic_only=True,pedagogical_validation=False,android_validation=False,carrier_sentence=args.carrier,summary=summary,rows=rows)
  args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__': main()

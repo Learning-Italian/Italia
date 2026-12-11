@@ -29,9 +29,13 @@ jobs:
         env:
           HF_HUB_DISABLE_TELEMETRY: '1'
           HF_HUB_DISABLE_XET: '1'
-        run: python recette/cnam_contrastes.py --output resultat-contrastes.json
+        run: |
+          python recette/cnam_contrastes.py --output resultat-contrastes.json
+          python recette/cnam_contrastes.py --carrier --output resultat-phrases.json
       - uses: actions/upload-artifact@v4
         with:
           name: rapport-contrastes-synthetiques
-          path: resultat-contrastes.json
+          path: |
+            resultat-contrastes.json
+            resultat-phrases.json
           retention-days: 7
