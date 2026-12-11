@@ -1,5 +1,7 @@
 import contextlib,functools,http.server,json,pathlib,shutil,tempfile,threading,time,subprocess
 from playwright.sync_api import sync_playwright,expect
+from urllib.parse import urlsplit,unquote
+import mimetypes
 R=pathlib.Path.cwd()
 class RecipeServer(http.server.ThreadingHTTPServer):
  request_queue_size=256
@@ -35,10 +37,30 @@ def run(browser,source,version):
    cdp.on('ServiceWorker.workerErrorReported',lambda e:print('WORKER_ERROR',json.dumps(e),flush=True))
    cdp.on('ServiceWorker.workerVersionUpdated',lambda e:print('WORKER_STATE',json.dumps(e),flush=True))
    cdp.send('ServiceWorker.enable')
+   fulfilled=[]
+   def original_fixture(route):
+    req=route.request;u=urlsplit(req.url)
+    # Only the historical install's resource requests are fulfilled from exact repository bytes.
+    if not u.path.startswith('/Italia/') or u.path.endswith('/service-worker.js'):
+     route.continue_();return
+    rel=unquote(u.path[len('/Italia/'):]) or 'index.html'
+    target=(source/rel).resolve()
+    if not target.is_relative_to(source.resolve()) or not target.is_file():
+     route.continue_();return
+    body=target.read_bytes()
+    mime=mimetypes.guess_type(str(target))[0] or 'application/octet-stream'
+    route.fulfill(status=200,body=body,content_type=mime,headers={'Cache-Control':'no-store'})
+    fulfilled.append({'path':rel,'worker':req.service_worker is not None})
+   c.route(base+'**',original_fixture)
    p.evaluate("async()=>{const r=await navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'});return r.scope}")
    # Install the exact old worker without simultaneous course-page fetches.
    until(lambda:p.evaluate("async()=> (await navigator.serviceWorker.getRegistration())?.active?.state==='activated'"),45)
-   print('BOOTSTRAP_INSTALLED',p.evaluate('()=>caches.keys()'),flush=True)
+   print('BOOTSTRAP_INSTALLED',p.evaluate('()=>caches.keys()'),'exact_fixture_responses',len(fulfilled),'worker_requests',sum(x['worker'] for x in fulfilled),flush=True)
+   assert sum(x['worker'] for x in fulfilled)>=40,fulfilled
+   old_count=p.evaluate("async()=> (await (await caches.open('italia:'+new URL('./',location.href).href+':v1.5.2')).keys()).length")
+   assert old_count>=43,old_count
+   print('OLD_CACHE_ENTRIES',old_count,flush=True)
+   c.unroute(base+'**',original_fixture)
    p.goto(base,wait_until='domcontentloaded');expect(p.locator('footer')).to_contain_text('V'+version);expect(p.locator('#content h1')).to_have_text('Buongiorno !')
    print('TRANSPORT',p.evaluate('()=>({secure:isSecureContext,protocol:performance.getEntriesByType("navigation")[0].nextHopProtocol})'),flush=True)
    assert p.evaluate('()=>isSecureContext && performance.getEntriesByType("navigation")[0].nextHopProtocol==="h2"')
