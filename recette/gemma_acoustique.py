@@ -12,6 +12,9 @@ from scipy.signal import resample_poly
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+from sklearn.svm import SVC
+from sklearn.ensemble import ExtraTreesClassifier
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 
 BASE='https://data.mendeley.com/public-api/datasets/dm5n5dzrp2'
 LIMIT=350*1024*1024
@@ -105,6 +108,27 @@ def features(raw):
   out.extend([len(best)*.005,len(best)/n,float(np.mean(mask)),(float(np.mean(best))/n if len(best) else .5)])
  # Time-normalized envelope; speaker-disjoint model learns only within a known target consonant.
  out.extend(np.interp(np.linspace(0,n-1,24),np.arange(n),levels))
+ local=frames[lo:hi]*np.hanning(200)
+ spectrum=np.abs(np.fft.rfft(local,n=256,axis=1))**2
+ bins=np.fft.rfftfreq(256,1/10000)
+ bands=np.stack([spectrum[:,(bins>=a)&(bins<b)].sum(axis=1) for a,b in [(0,500),(500,1500),(1500,3000),(3000,5001)]],axis=1)
+ band_rel=bands/(bands.sum(axis=1,keepdims=True)+1e-12)
+ periodic=[]
+ for frame in local:
+  corr=np.correlate(frame,frame,mode='full')[199:]
+  periodic.append(float(np.max(corr[22:101])/(corr[0]+1e-12)))
+ periodic=np.asarray(periodic)
+ for curve in [periodic,*band_rel.T]:
+  out.extend(np.interp(np.linspace(0,n-1,16),np.arange(n),curve))
+ for threshold in (.15,.25,.35):
+  low=(levels<threshold)&inside
+  inds=np.flatnonzero(low)
+  runs=np.split(inds,np.where(np.diff(inds)!=1)[0]+1)
+  best=max(runs,key=len)
+  if len(best):
+   first,last=best[0],best[-1]+1
+   out.extend([len(best)/max(first,1),len(best)/max(n-last,1),first/n,last/n])
+  else:out.extend([0.,0.,.5,.5])
  return np.array(out)
 
 def evaluate(samples):
@@ -123,13 +147,33 @@ def evaluate(samples):
    train=[r for r in rows if r['speaker']!=sp and r['consonant']==c]
    test=[r for r in rows if r['speaker']==sp and r['consonant']==c]
    if len(train)<20 or len(test)<6 or len({r['label'] for r in train})!=2:raise ValueError('Incomplete grouped corpus')
-   model=make_pipeline(StandardScaler(),LogisticRegression(C=1,max_iter=1000,random_state=0))
+   def factory(name):
+    if name=='logistic':return make_pipeline(StandardScaler(),LogisticRegression(C=.25,max_iter=1000,random_state=0))
+    if name=='lda':return make_pipeline(StandardScaler(),LinearDiscriminantAnalysis(solver='lsqr',shrinkage='auto'))
+    if name=='rbf':return make_pipeline(StandardScaler(),SVC(C=2,probability=True,random_state=0))
+    return ExtraTreesClassifier(n_estimators=150,max_features=.65,min_samples_leaf=2,random_state=0,n_jobs=2)
+   candidates=[]
+   for modelname in ('logistic','lda','rbf','trees'):
+    inner=[]
+    for validation in sorted({r['speaker'] for r in train}):
+     sub=[r for r in train if r['speaker']!=validation]
+     valid=[r for r in train if r['speaker']==validation]
+     model=factory(modelname)
+     model.fit([r['x'] for r in sub],[r['label'] for r in sub])
+     for r,p in zip(valid,model.predict_proba([r['x'] for r in valid])[:,1]): inner.append((r['label'],float(p)))
+    for threshold in (.5,.55,.6,.65,.7,.75,.8,.85,.9,.95):
+     preds=[(y,1 if p>=threshold else 0 if p<=1-threshold else None) for y,p in inner]
+     correct=sum(y==pred for y,pred in preds)
+     wrong=sum(pred is not None and pred!=y for y,pred in preds)
+     n=len(preds)
+     candidates.append((wrong/n<.05,correct/n,-wrong/n,threshold,modelname))
+   _,_,_,threshold,modelname=max(candidates)
+   model=factory(modelname)
    model.fit([r['x'] for r in train],[r['label'] for r in train])
    probs=model.predict_proba([r['x'] for r in test])[:,1]
    for r,p in zip(test,probs):
-    # Fixed experimental abstention thresholds, not calibrated for learners.
-    pred=1 if p>=.8 else 0 if p<=.2 else None
-    results.append(dict(name=r['name'],speaker=sp,consonant=c,expected=r['label'],prediction=pred,probability=float(p)))
+    pred=1 if p>=threshold else 0 if p<=1-threshold else None
+    results.append(dict(name=r['name'],speaker=sp,consonant=c,expected=r['label'],prediction=pred,probability=float(p),model=modelname,threshold=threshold))
  # Count all failed extractions as unassessed. Don't count abstentions as successes.
  n=len(samples);classified=[r for r in results if r['prediction'] is not None];correct=sum(r['prediction']==r['expected'] for r in classified)
  wrong=len(classified)-correct
@@ -137,7 +181,7 @@ def evaluate(samples):
 def main():
  samples,measurements,hashes=collect()
  result=evaluate(samples)
- report=dict(dataset='GEMMA',doi='10.17632/dm5n5dzrp2.1',license='CC BY 4.0',source='https://data.mendeley.com/datasets/dm5n5dzrp2/1',source_sha256=hashes,measurement_csv=[n for n,_ in measurements],method='speaker-disjoint logistic classifier of energy-envelope stop closure features',native_read_speech_only=True,learner_validation=False,physical_android_validated=False,**result)
+ report=dict(dataset='GEMMA',doi='10.17632/dm5n5dzrp2.1',license='CC BY 4.0',source='https://data.mendeley.com/datasets/dm5n5dzrp2/1',source_sha256=hashes,measurement_csv=[n for n,_ in measurements],method='nested leave-one-speaker-out model selection using energy, periodicity, band energies and closure ratios; development corpus, not independent final validation',native_read_speech_only=True,learner_validation=False,physical_android_validated=False,**result)
  Path('resultat-gemma.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
  print(json.dumps({k:v for k,v in report.items() if k!='rows'},indent=2))
  assert result['correct_all']>=.90 and result['wrong_all']<.05,'Native acoustic benchmark below proposed threshold'
