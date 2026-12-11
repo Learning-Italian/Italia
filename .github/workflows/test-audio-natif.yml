@@ -1,0 +1,39 @@
+name: ITALIA — référence sonore native sans synthèse
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/test-audio-natif.yml'
+permissions:
+  contents: read
+jobs:
+  audio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Extraire deux syllabes natives du corpus GEMMA figé
+        run: |
+          python - <<'PY'
+          import hashlib,urllib.request,zipfile,io,pathlib
+          req=urllib.request.Request('https://data.mendeley.com/public-api/zip/dm5n5dzrp2/download/1',headers={'User-Agent':'ITALIA-research-benchmark/1.0'})
+          with urllib.request.urlopen(req,timeout=60) as f:raw=f.read(350*1024*1024+1)
+          assert hashlib.sha256(raw).hexdigest()=='a877986a07936836741394e18744337d486a8b04e5cd8691f057bf5020e2b8c6'
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              for word in ('ATA1FS1','ATTA1FS1'):
+                  names=[n for n in z.namelist() if pathlib.PurePosixPath(n).name.upper()==word+'.WAV']
+                  assert len(names)==1,names
+                  pathlib.Path(word+'.wav').write_bytes(z.read(names[0]))
+                  print('SOURCE',names[0])
+          PY
+          ffmpeg -nostdin -loglevel error -y -i ATA1FS1.wav -i ATTA1FS1.wav -f lavfi -t 0.7 -i anullsrc=r=24000:cl=mono -filter_complex '[0:a]aresample=24000,aformat=channel_layouts=mono[a];[1:a]aresample=24000,aformat=channel_layouts=mono[b];[a][2:a][b]concat=n=3:v=0:a=1[out]' -map '[out]' -c:a libmp3lame -b:a 64k reference.mp3
+          python - <<'PY'
+          import base64,hashlib
+          from pathlib import Path
+          b=Path('reference.mp3').read_bytes()
+          assert 1000<len(b)<50000
+          print('REFERENCE_SHA256:'+hashlib.sha256(b).hexdigest())
+          s=base64.b64encode(b).decode()
+          for i in range(0,len(s),512):print(f'REFERENCE_PART_{i//512:04d}:'+s[i:i+512])
+          print('REFERENCE_SIZE:'+str(len(b)))
+          PY
