@@ -154,10 +154,11 @@ def main():
       cur=[i]
       for j,y in enumerate(hyp,1): cur.append(min(prev[j]+1,cur[-1]+1,prev[j-1]+(x!=y)))
       prev=cur
-     rows.append({'id':id,'language':lang,'source':'human_fleurs_test' if id.startswith('human_') else 'synthetic','expected':word,'actual':result.get('text'),'ms':result.get('ms'),'word_errors':prev[-1],'reference_words':len(ref),'exact_normalized':ref==hyp})
+     rows.append({'id':id,'language':lang,'source':'human_fleurs_test' if id.startswith('human_') else 'synthetic','expected':word,'actual':result.get('text'),'status':result.get('status'),'ms':result.get('ms'),'word_errors':prev[-1],'reference_words':len(ref),'exact_normalized':bool(ref) and ref==hyp})
+     pathlib.Path('resultat-asr-local.json').write_text(json.dumps({'model':MODEL,'revision':revision,'complete':False,'samples':rows},ensure_ascii=False,indent=2))
     silence=page.evaluate("() => window.recognize('silence','italian')")
-    report={'model':MODEL,'revision':revision,'modelFilesSha256':hashes,'pack_bytes':size,'load_ms':load_ms,'offline_server_stopped':True,'desktop_chromium_mobile_emulation':True,'physical_android_validated':False,'human_dataset':DATASET,'human_dataset_revision':'8e74c3a7c16ffd851ceb9d50012daa64122d6734','samples':rows,'silence':silence}
-    report['by_language']={lang:{'samples':len(g),'exact':sum(r['exact_normalized'] for r in g),'wer':sum(r['word_errors'] for r in g)/sum(r['reference_words'] for r in g),'max_ms':max(r['ms'] for r in g)} for lang in ('french','italian') if (g:=[r for r in rows if r['source']=='human_fleurs_test' and r['language']==lang])}
+    report={'model':MODEL,'revision':revision,'modelFilesSha256':hashes,'pack_bytes':size,'load_ms':load_ms,'offline_server_stopped':True,'desktop_chromium_mobile_emulation':True,'physical_android_validated':False,'complete':True,'human_dataset':DATASET,'human_dataset_revision':'8e74c3a7c16ffd851ceb9d50012daa64122d6734','samples':rows,'silence':silence}
+    report['by_language']={lang:{'samples':len(g),'exact':sum(r['exact_normalized'] for r in g),'wer':sum(r['word_errors'] for r in g)/sum(r['reference_words'] for r in g),'rejected':sum(r['status']!='transcribed' for r in g),'max_ms':max((r['ms'] for r in g if isinstance(r['ms'],(int,float))),default=None)} for lang in ('french','italian') if (g:=[r for r in rows if r['source']=='human_fleurs_test' and r['language']==lang])}
     pathlib.Path('resultat-asr-local.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(json.dumps(report,ensure_ascii=False,indent=2))
     assert silence['status']=='rejected_silence'
