@@ -1,0 +1,29 @@
+name: ITALIA — accès au test hors périmètre de l'application
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/test-hors-scope.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Vérifier les adresses hors scope, sans redirection
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.error, hashlib, ssl
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*a,**kw): return None
+          op=urllib.request.build_opener(NoRedirect())
+          for u in ['https://learning-italian.github.io/%49talia/test-29-8.html','https://learning-italian.github.io/Itali%61/test-29-8.html','https://learning-italian.github.io/italia/test-29-8.html','https://learning-italian.github.io//Italia/test-29-8.html','https://learning-italian.github.io./Italia/test-29-8.html']:
+              try:
+                  with op.open(u,timeout=12) as r:
+                      b=r.read(1000000)
+                      print(u,r.status,hashlib.sha256(b).hexdigest(),r.headers.get('Content-Type'),flush=True)
+              except urllib.error.HTTPError as e: print(u,e.code,e.headers.get('Location'),flush=True)
+              except Exception as e: print(u,type(e).__name__,str(e),flush=True)
+          PY
