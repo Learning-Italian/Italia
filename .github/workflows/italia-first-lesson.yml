@@ -1,0 +1,40 @@
+name: ITALIA — première leçon accessible
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - 'recette/italia-ce-soir.html'
+      - 'recette/build_first_lesson.py'
+      - '.github/workflows/italia-first-lesson.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recette/italia-1.6.8
+      - uses: actions/download-artifact@v4
+        with:
+          name: giulia-lecon-pilote-recherche
+          path: giulia-voix-pilote
+          run-id: 48786657583
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python recette/build_first_lesson.py
+      - name: Conserver le fichier autonome sur la branche de recette
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add italia-premiere-lecon.html
+          git commit -m "Préparer la leçon autonome : fichiers audio intégrés et auto-correction guidée"
+          git push origin HEAD:recette/italia-1.6.8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: italia-premiere-lecon
+          path: italia-premiere-lecon.html
+          retention-days: 30
