@@ -7,13 +7,18 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 MODEL='onnx-community/whisper-tiny'
 SAMPLES=[('it','italian','Buongiorno, mi chiamo Marco.'),('fr','french',"Bonjour, je m'appelle Marie."),('itcmd','italian','Ripeti.'),('frcmd','french','Pause.')]
 HTML='''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'"><title>Laboratoire vocal isolé</title></head><body><h1>Laboratoire vocal local</h1><script type="module" src="/lab.js"></script></body></html>'''
-JS='''import {pipeline, env} from '/lib/transformers.web.min.js';
-env.allowRemoteModels=false; env.allowLocalModels=true;
-env.localModelPath='/models/'; env.useBrowserCache=false;
-env.backends.onnx.wasm.wasmPaths='/lib/';
-env.backends.onnx.wasm.numThreads=1;
-let asr;
-window.prepare=async()=>{const t=performance.now();asr=await pipeline('automatic-speech-recognition','onnx-community/whisper-tiny',{device:'wasm',dtype:'q8'});return performance.now()-t};
+JS='''let asr;
+window.prepare=async()=>{
+ const t=performance.now();
+ const {pipeline,env}=await import('/lib/transformers.web.min.js');
+ env.allowRemoteModels=false; env.allowLocalModels=true;
+ env.localModelPath='/models/'; env.useBrowserCache=false;
+ if(!env.backends?.onnx?.wasm)throw Error('Moteur WASM non initialisé');
+ env.backends.onnx.wasm.wasmPaths='/lib/';
+ env.backends.onnx.wasm.numThreads=1;
+ asr=await pipeline('automatic-speech-recognition','onnx-community/whisper-tiny',{device:'wasm',dtype:'q8'});
+ return performance.now()-t;
+};
 window.recognize=async (id,language)=>{
   const raw=await (await fetch('/audio/'+id+'.f32')).arrayBuffer();
   const audio=new Float32Array(raw);
@@ -74,6 +79,7 @@ def wait(page,expression,seconds=180):
 def main():
  with tempfile.TemporaryDirectory() as d:
   root=pathlib.Path(d); revision,hashes,size=prepare(root)
+  print('PACK',revision,size,flush=True)
   server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=d))
   thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
   base=f'http://127.0.0.1:{server.server_port}/'
@@ -83,15 +89,20 @@ def main():
     browser=pw.chromium.launch(headless=True)
     ctx=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True,device_scale_factor=2)
     ctx.set_default_timeout(180000)
-    page=ctx.new_page()
-    page.goto(base);wait(page,"() => typeof window.installPack==='function'")
+    def new_page():
+     page=ctx.new_page()
+     page.on('pageerror',lambda e: print('PAGE ERROR',e,flush=True))
+     page.on('console',lambda m: print('BROWSER',m.type,m.text,flush=True) if m.type in ('error','warning') else None)
+     return page
+    page=new_page()
+    page.goto(base);wait(page,"() => typeof window.installPack==='function'",20)
     page.evaluate('() => window.installPack()')
     wait(page,'() => Boolean(navigator.serviceWorker.controller)')
     # No model session is loaded before this point. Remove the server and use offline mode.
     page.close();server.shutdown();server.server_close();thread.join();stopped=True
     ctx.set_offline(True)
-    page=ctx.new_page()
-    page.goto(base,wait_until='domcontentloaded');wait(page,"() => typeof window.prepare==='function'")
+    page=new_page()
+    page.goto(base,wait_until='domcontentloaded');wait(page,"() => typeof window.prepare==='function'",20)
     load_ms=page.evaluate('() => window.prepare()')
     rows=[]
     for id,lang,word in SAMPLES:
