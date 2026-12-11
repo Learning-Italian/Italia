@@ -1,0 +1,45 @@
+name: ITALIA — contrôle navigateur hors scope
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/test-hors-scope-browser.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - name: Vérifier avec le service worker réel activé
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json,hashlib
+          base='https://learning-italian.github.io'
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(headless=True)
+              ctx=browser.new_context(viewport={'width':393,'height':852},is_mobile=True,has_touch=True)
+              page=ctx.new_page()
+              page.goto(base+'/Italia/',wait_until='domcontentloaded',timeout=45000)
+              page.evaluate("async () => { const r = await navigator.serviceWorker.register('./service-worker.js'); await navigator.serviceWorker.ready; return r.scope; }")
+              page.reload(wait_until='domcontentloaded')
+              before=page.evaluate("() => ({scope: navigator.serviceWorker.controller?.scriptURL || null,url:location.href})")
+              assert before['scope'] and '/Italia/service-worker.js' in before['scope'],before
+              # First prove the exact existing issue, then navigate outside its scope.
+              page.goto(base+'/Italia/test-29-8.html',wait_until='domcontentloaded')
+              old=page.evaluate("() => ({title:document.title,controller:!!navigator.serviceWorker.controller})")
+              page.goto(base+'//Italia/test-29-8.html',wait_until='domcontentloaded')
+              after=page.evaluate("() => ({url:location.href,title:document.title,heading:document.querySelector('h1')?.textContent,controller:!!navigator.serviceWorker.controller,secure:isSecureContext,microphone:!!navigator.mediaDevices?.getUserMedia})")
+              print(json.dumps({'before':before,'old_address':old,'new_address':after},ensure_ascii=False),flush=True)
+              assert after['url']==base+'//Italia/test-29-8.html',after
+              assert not after['controller'] and after['secure'] and after['microphone'],after
+              assert after['heading']=='ITALIA — test 29.8',after
+              assert page.locator('#consent').count()==1
+              browser.close()
+          PY
