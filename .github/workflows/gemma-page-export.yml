@@ -1,0 +1,33 @@
+name: ITALIA — préparer la publication isolée du test
+on:
+  push:
+    branches:
+      - recette/italia-1.6.8
+    paths:
+      - '.github/workflows/gemma-page-export.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ITALIA-29.8-prototype-local
+          path: prototype-gemma
+          run-id: 48765037711
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Exporter uniquement la page HTML publique déjà testée
+        run: |
+          python - <<'PY'
+          import hashlib,base64
+          from pathlib import Path
+          p=Path('prototype-gemma/ITALIA_29.8_Test_local.html')
+          b=p.read_bytes()
+          assert hashlib.sha256(b).hexdigest()=='7c67447715ebd5505a7ae2357db73140630008354c2728a5b0c9b4c6333058db'
+          s=base64.b64encode(b).decode()
+          for i in range(0,len(s),512): print(f'PUBLIC_HTML_PART_{i//512:04d}:'+s[i:i+512])
+          print('PUBLIC_HTML_SIZE:'+str(len(b)))
+          PY
