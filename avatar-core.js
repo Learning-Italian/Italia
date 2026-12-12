@@ -10,7 +10,7 @@
   if(!enabled||!frames.length||elapsed>frames.at(-1).at+180)return 'rest';
   const target=frameAt(frames,elapsed)==='rest'?'rest':'small';
   const stable=current==='small'?'small':'rest';
-  return held<170?stable:target;
+  return held<240?stable:target;
  }
  // Word boundaries can arrive late or repeat. Nudge the estimated clock rather than jumping.
  function alignClock(frames,text,index,at,clock,lastIndex=-1){
