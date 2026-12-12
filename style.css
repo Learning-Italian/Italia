@@ -54,3 +54,13 @@
 .giulia-avatar[data-motion=on][data-state=talk] .giulia-picture{animation:none}
 .giulia-avatar[data-motion=on][data-state=feedback] .giulia-picture{animation:none}
 @media(prefers-reduced-motion:reduce){.giulia-pose[data-pose=small]{transition:none!important}}
+
+/* Phase 23 : classe pilote, indépendante du rendu animé existant. */
+.pilot-classroom{display:grid;gap:12px;min-width:0}.pilot-portrait{display:flex;align-items:center;gap:14px;padding:12px}.pilot-portrait img{display:block;width:90px;height:auto;max-width:100%;border-radius:12px}.pilot-portrait p{margin:4px 0 0}.pilot-classroom #p23-answer{width:100%;min-height:44px;background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px}.pilot-classroom #p23-form{display:grid;gap:12px}
+@media (min-width:760px) and (orientation:landscape){.pilot-classroom.pilot-has-portrait{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start}.pilot-portrait{display:block;text-align:center}.pilot-portrait img{width:100%;margin-bottom:12px}}
+
+.adaptive-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.adaptive-counts>div{border:1px solid rgba(160,170,170,.25);border-radius:12px;padding:.7rem;display:grid;gap:.2rem}.adaptive-counts strong{font-size:1.55rem}.adaptive-counts small{line-height:1.3}#adaptive-panel summary{cursor:pointer;padding:.6rem 0}#adaptive-panel{scroll-margin-top:1rem}
+
+/* Phase 29 : transitions douces, sans prétention de synchronisation phonétique. */
+.giulia-pose[data-pose=small]{transition:opacity 190ms ease-in-out}
+@media(prefers-reduced-motion:reduce){.giulia-pose[data-pose=small]{transition:none!important}}

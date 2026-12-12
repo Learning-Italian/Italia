@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' http://127.0.0.1:11434; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#101619">
   <meta name="description" content="ITALIA, votre parcours d'italien à votre rythme, sans obligation.">
@@ -14,6 +16,7 @@
   <script src="./voice-core.js" defer></script>
   <script src="./avatar-core.js" defer></script>
   <script src="./avatar.js" defer></script>
+  <script src="./online-core.js" defer></script>
   <script src="./voice.js" defer></script>
   <script src="./audit-compat.js" defer></script>
   <script src="./study-core.js" defer></script>
@@ -37,6 +40,26 @@
   <script src="./solidity.js" defer></script>
   <script src="./autonomy.js" defer></script>
   <script src="./autonomy-ui.js" defer></script>
+  <script src="./adaptive-core.js" defer></script>
+  <script src="./giulia-audio-data.js" defer></script>
+  <script src="./giulia-audio.js" defer></script>
+  <script src="./pilot-core.js" defer></script>
+  <script src="./pilot.js" defer></script>
+  <script src="./adaptive-ui.js" defer></script>
+  <script src="./phase26-core.js" defer></script>
+  <script src="./phase26-ui.js" defer></script>
+  <script src="./phase27-core.js" defer></script>
+  <script src="./phase27-ui.js" defer></script>
+  <script src="./phase27plus-core.js" defer></script>
+  <script src="./phase27plus-bank.js" defer></script>
+  <script src="./phase28-core.js" defer></script>
+  <script src="./phase27plus-ui.js" defer></script>
+  <script src="./phase29-core.js" defer></script>
+  <script src="./phase29-ui.js" defer></script>
+  <script src="./phase29plus-core.js" defer></script>
+  <script src="./phase29plus-ui.js" defer></script>
+  <script src="./phase298-core.js" defer></script>
+  <script src="./phase298-ui.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -58,7 +81,7 @@
       <button type="button" data-route="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16v-5m6 5V4m6 12V8"/></svg><span>Progression</span></button>
       <button type="button" data-route="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><span>Réglages</span></button>
     </nav>
-    <footer>ITALIA · V1.5.2 <span>·</span> Rythme libre</footer>
+    <footer>ITALIA · V1.6.11 · Suivi adaptatif <span>·</span> Rythme libre</footer>
   </div>
   <input id="import-file" type="file" accept="application/json,.json" hidden>
   <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
