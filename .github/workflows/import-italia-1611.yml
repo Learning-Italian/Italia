@@ -1,0 +1,61 @@
+name: Import ITALIA 1.6.11 (recette)
+on:
+  push:
+    branches:
+      - recette/italia-1.6.11
+    paths:
+      - ITALIA_1.6.11_Site_Web_PWA.zip
+permissions:
+  contents: write
+concurrency:
+  group: italia-import-1611
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Verify and extract exact release
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, stat, subprocess, zipfile
+          name = 'ITALIA_1.6.11_Site_Web_PWA.zip'
+          archive = pathlib.Path(name)
+          expected = '585792551bba39a18da2c9a84a7278a448b062395120bfca8e3bdbab3dccab7d'
+          if hashlib.sha256(archive.read_bytes()).hexdigest() != expected:
+              raise SystemExit('Incorrect archive SHA-256; no extraction performed.')
+          root = pathlib.Path.cwd().resolve()
+          with zipfile.ZipFile(archive) as z:
+              entries = z.infolist()
+              if z.testzip() is not None:
+                  raise SystemExit('Invalid ZIP CRC')
+              if len({x.filename for x in entries}) != len(entries):
+                  raise SystemExit('Duplicate paths')
+              for item in entries:
+                  p = pathlib.PurePosixPath(item.filename)
+                  if item.is_dir() or p.is_absolute() or '..' in p.parts or '.git' in p.parts or '.github' in p.parts or stat.S_ISLNK(item.external_attr >> 16):
+                      raise SystemExit('Unexpected archive path')
+                  target = root.joinpath(*p.parts)
+                  if not target.resolve().is_relative_to(root) or target.is_symlink() or any(parent.is_symlink() for parent in target.parents if parent != root):
+                      raise SystemExit('Unsafe destination')
+              for item in entries:
+                  target = root.joinpath(*pathlib.PurePosixPath(item.filename).parts)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  data = z.read(item)
+                  target.write_bytes(data)
+                  if target.read_bytes() != data:
+                      raise SystemExit('File verification failed')
+                  subprocess.run(['git', 'add', '--', item.filename], check=True)
+          subprocess.run(['git', 'rm', '--', name], check=True)
+          print('Verified exact release archive and staged all files.')
+          PY
+      - name: Commit only on recipe branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import verified ITALIA 1.6.11 release"
+          git push origin HEAD:refs/heads/recette/italia-1.6.11
