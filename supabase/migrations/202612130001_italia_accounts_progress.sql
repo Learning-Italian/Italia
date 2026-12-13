@@ -24,13 +24,24 @@ alter table public.italia_profiles enable row level security;
 alter table public.italia_progress enable row level security;
 revoke all on public.italia_memberships, public.italia_profiles, public.italia_progress from public, anon, authenticated;
 grant select on public.italia_memberships, public.italia_profiles, public.italia_progress to authenticated;
+-- Auth identity guard used for reads as well as writes; the browser cannot execute arbitrary SQL.
+create schema italia_private;
+revoke all on schema italia_private from public, anon, authenticated;
+grant usage on schema italia_private to authenticated;
+create function italia_private.verified_identity() returns boolean
+language sql stable security definer set search_path = '' as $
+ select exists(select 1 from auth.users u where u.id=auth.uid()
+ and u.email_confirmed_at is not null and not coalesce(u.is_anonymous,false));
+$;
+revoke all on function italia_private.verified_identity() from public, anon, authenticated;
+grant execute on function italia_private.verified_identity() to authenticated;
 create policy italia_own_membership on public.italia_memberships for select to authenticated
-using (user_id = (select auth.uid()));
+using ((select italia_private.verified_identity()) and user_id = (select auth.uid()));
 create policy italia_own_profile on public.italia_profiles for select to authenticated
-using (user_id = (select auth.uid()) and exists (
+using ((select italia_private.verified_identity()) and user_id = (select auth.uid()) and exists (
  select 1 from public.italia_memberships m where m.user_id = (select auth.uid()) and m.status='active'));
 create policy italia_own_progress on public.italia_progress for select to authenticated
-using (user_id = (select auth.uid()) and exists (
+using ((select italia_private.verified_identity()) and user_id = (select auth.uid()) and exists (
  select 1 from public.italia_memberships m where m.user_id = (select auth.uid()) and m.status='active'));
 
 -- Require a verified, non-anonymous active identity. No auto-approval or auto-promotion.
