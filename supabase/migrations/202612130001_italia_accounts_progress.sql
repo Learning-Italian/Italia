@@ -29,10 +29,10 @@ create schema italia_private;
 revoke all on schema italia_private from public, anon, authenticated;
 grant usage on schema italia_private to authenticated;
 create function italia_private.verified_identity() returns boolean
-language sql stable security definer set search_path = '' as $
+language sql stable security definer set search_path = '' as $$
  select exists(select 1 from auth.users u where u.id=auth.uid()
  and u.email_confirmed_at is not null and not coalesce(u.is_anonymous,false));
-$;
+$$;
 revoke all on function italia_private.verified_identity() from public, anon, authenticated;
 grant execute on function italia_private.verified_identity() to authenticated;
 create policy italia_own_membership on public.italia_memberships for select to authenticated
