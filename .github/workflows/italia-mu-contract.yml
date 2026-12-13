@@ -4,6 +4,13 @@ on:
     branches: ['develop/italia-2.0-multi-utilisateur']
     paths:
       - 'account/**'
+      - 'local-profile*.js'
+      - 'tests/local-profile-core.test.cjs'
+      - 'index.html'
+      - 'app.js'
+      - 'daily.js'
+      - 'service-worker.js'
+      - 'mise-a-jour*'
       - 'supabase/**'
       - 'tests/account-core.test.cjs'
       - 'tests/mu/**'
@@ -33,6 +40,13 @@ jobs:
         run: |
           node --check account/account-core.js
           node tests/account-core.test.cjs
+          node --check local-profile-core.js
+          node --check local-profile-ui.js
+          node --check app.js
+          node --check daily.js
+          node --check service-worker.js
+          node tests/local-profile-core.test.cjs
+          node tests/mu/release-integrity.cjs
       - name: Installer le client PostgreSQL si absent
         run: command -v psql || (sudo apt-get update && sudo apt-get install -y postgresql-client)
       - name: RLS et CAS sur PostgreSQL isolé (identités auth simulées)
@@ -46,3 +60,14 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f tests/mu/auth-fixture.sql
           psql -v ON_ERROR_STOP=1 -f supabase/migrations/202612130001_italia_accounts_progress.sql
           psql -v ON_ERROR_STOP=1 -f tests/mu/rls-cas.sql
+      - name: Installer Chromium de recette
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Réinitialisation réelle dans Chromium tactile
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/italia-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" || true' EXIT
+          for i in {1..20}; do curl --fail --silent http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tests/mu/local-profile-browser.cjs
