@@ -12,6 +12,7 @@ function createLocalProfileScope(storage, base, newId, now=()=>new Date().toISOS
   }
   const baseline=storage.getItem(pointerKey), manifest=parse(baseline);
   const active=manifest.active, key=base+namespace(active);
+  if(active!=="legacy"&&storage.getItem(key)===null)throw Error("Sauvegarde du parcours actif inaccessible ; aucune donnée effacée.");
   function assertCurrent(){
     if(storage.getItem(pointerKey)!==baseline)throw Error("Le parcours actif a changé dans une autre fenêtre. Rechargez ITALIA.");
   }
