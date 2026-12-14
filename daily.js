@@ -2,7 +2,7 @@
 // Interface quotidienne et moteur de séance. Les API vocales restent celles de V0.2.
 const S=ItaliaStudy, P=ItaliaPlanner;
 let courses=[], dailyEngine, simulation=null;
-const SIMKEY='italia.sim.v1:'+new URL('./',location.href).pathname;
+const SIMKEY='italia.sim.v1:'+new URL('./',location.href).pathname+(localProfileScope?.suffix||'');
 const study=()=>simulation?simulation.study:state.study;
 const studyDay=()=>simulation?simulation.day:S.day();
 const cat=()=>S.catalogue(courses);
